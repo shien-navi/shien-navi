@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-11-29T23:00:00+09:00",
+    "approval_status": "approved",
+    "default_area": {
+      "prefecture": "兵庫県",
+      "municipality": "神戸市",
+      "wards": ["須磨区", "長田区"]
+    }
+  },
+  "facilities": [
+    {
+      "resource_id": "facility_000012",
+      "facility_no": "2850700150",
+      "corporation_no": "1234567890123",
+      "domain": "disability",
+      "name": "児童発達支援専門 レプタⅡ",
+      "kana": "ジドウハッタツシエンセンモン レプタツー",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市",
+      "ward": "須磨区",
+      "address": "兵庫県神戸市須磨区高倉台1丁目",
+      "phone": "078-739-5541",
+      "services": ["児童発達支援"],
+      "quick_info": {
+        "transport": "あり",
+        "transport_detail": "須磨区周辺（要相談）",
+        "wheelchair": "対応可",
+        "staff_types": ["PT", "保育士", "児童指導員"],
+        "open_days": ["月", "火", "水", "木", "金", "土"],
+        "vacancy_status": "要問い合わせ"
+      },
+      "message": "一人ひとりの発達段階とペースに寄り添った個別・小集団療育を行っています。地域の暮らしにつながる支援を大切にしています。",
+      "tags": ["送迎あり", "車いす対応", "専門職配置", "土曜開所"],
+      "geo": {
+        "lat": 34.66805,
+        "lng": 135.12095,
+        "source": "mymap_geocoded"
+      },
+      "official": {
+        "wam_url": "https://www.wam.go.jp/",
+        "capacity": 10,
+        "wam_updated_at": "2026-09-15"
+      },
+      "source_flags": {
+        "has_provider_input": true,
+        "has_wam_sync": true,
+        "last_approved_at": "2026-11-29"
+      }
+    },
+    {
+      "resource_id": "facility_000036",
+      "facility_no": "2850600350",
+      "corporation_no": "2345678901234",
+      "domain": "disability",
+      "name": "スカイきっず新長田校",
+      "kana": "スカイキッズシンナガタコウ",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市",
+      "ward": "長田区",
+      "address": "兵庫県神戸市長田区腕塚町5丁目",
+      "phone": "078-611-2233",
+      "services": ["放課後等デイサービス"],
+      "quick_info": {
+        "transport": "あり",
+        "transport_detail": "学校・自宅送迎（長田区・須磨区一部）",
+        "wheelchair": "要相談",
+        "staff_types": ["児童指導員", "看護師"],
+        "open_days": ["月", "火", "水", "木", "金", "土"],
+        "vacancy_status": "空きあり（要相談）"
+      },
+      "message": "安心できる居場所づくりと日常の自立支援を両立。放課後や休日の過ごし方を一緒に広げていきます。",
+      "tags": ["送迎あり", "専門職配置", "土曜開所", "医療的ケア"],
+      "geo": {
+        "lat": 34.6565,
+        "lng": 135.1442,
+        "source": "mymap_geocoded"
+      },
+      "official": {
+        "wam_url": "https://www.wam.go.jp/",
+        "capacity": 10,
+        "wam_updated_at": "2026-08-20"
+      },
+      "source_flags": {
+        "has_provider_input": true,
+        "has_wam_sync": true,
+        "last_approved_at": "2026-11-29"
+      }
+    }
+  ]
+}
