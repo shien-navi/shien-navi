@@ -1,0 +1,14 @@
+{
+  "siteName": "支援ナビ（shien-navi）",
+  "subtitle": "神戸市 須磨区・長田区 地域資源ガイド",
+  "defaultWards": ["須磨区", "長田区"],
+  "defaultMyMapUrl": "https://www.google.com/maps/d/u/3/edit?mid=1h_iaCfmGFlmql9pt2lcDGuigiwAnh3s&ll=34.668056801423184%2C135.1209519&z=13",
+  "noticeBanner": "※表示情報はWAM公表データ・独自調査・事業者入力をもとに整理しています。最新空き状況や利用条件は各事業所へご確認ください。",
+  "quickTags": [
+    "送迎あり",
+    "車いす対応",
+    "専門職配置",
+    "土曜開所",
+    "医療的ケア"
+  ]
+}
