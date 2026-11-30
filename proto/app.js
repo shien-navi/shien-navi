@@ -1,0 +1,391 @@
+const STORAGE_KEYS = {
+  favorites: "shien_navi_favorites_v1",
+  customKml: "shien_navi_custom_kml_v1"
+};
+
+const state = {
+  config: {},
+  meta: {},
+  facilities: [],
+  activeTab: "list",
+  keyword: "",
+  selectedWards: new Set(),
+  selectedServices: new Set(),
+  selectedTags: new Set(),
+  favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
+  customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
+  largeFont: false
+};
+
+async function init() {
+  const [configRes, dataRes] = await Promise.all([
+    fetch("./data/config.json"),
+    fetch("./data/facilities.json")
+  ]);
+  state.config = await configRes.json();
+  const payload = await dataRes.json();
+  state.meta = payload.meta || {};
+  state.facilities = payload.facilities || [];
+
+  applyConfigToHeader();
+  buildFilterChips();
+  bindEvents();
+  render();
+}
+
+function applyConfigToHeader() {
+  document.getElementById("siteTitle").textContent = state.config.siteName || "支援ナビ";
+  document.getElementById("siteSubtitle").textContent = state.config.subtitle || "";
+  document.getElementById("noticeBanner").textContent = state.config.noticeBanner || "";
+  const mapLink = document.getElementById("myMapLink");
+  if (state.config.defaultMyMapUrl) {
+    mapLink.href = state.config.defaultMyMapUrl;
+  } else {
+    mapLink.classList.add("hidden");
+  }
+  if (state.meta.generated_at) {
+    document.getElementById("syncMetaText").textContent = `更新: ${state.meta.generated_at.slice(0, 10)}`;
+  }
+}
+
+function buildFilterChips() {
+  const wards = [...new Set(state.facilities.map((f) => f.ward).filter(Boolean))];
+  const services = [...new Set(state.facilities.flatMap((f) => f.services || []).filter(Boolean))];
+  const tags = [
+    ...new Set([
+      ...(state.config.quickTags || []),
+      ...state.facilities.flatMap((f) => f.tags || [])
+    ])
+  ];
+
+  renderChipGroup("wardChips", wards, state.selectedWards);
+  renderChipGroup("serviceChips", services, state.selectedServices);
+  renderChipGroup("tagChips", tags, state.selectedTags);
+}
+
+function renderChipGroup(containerId, items, targetSet) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = "";
+  items.forEach((item) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-chip" + (targetSet.has(item) ? " selected" : "");
+    btn.textContent = item;
+    btn.addEventListener("click", () => {
+      if (targetSet.has(item)) {
+        targetSet.delete(item);
+      } else {
+        targetSet.add(item);
+      }
+      btn.classList.toggle("selected");
+      render();
+    });
+    el.appendChild(btn);
+  });
+}
+
+function getFilteredFacilities() {
+  const kw = state.keyword.trim().toLowerCase();
+  return state.facilities.filter((f) => {
+    if (state.activeTab === "favorites" && !state.favorites.has(f.resource_id)) {
+      return false;
+    }
+    if (state.selectedWards.size > 0 && !state.selectedWards.has(f.ward)) {
+      return false;
+    }
+    if (state.selectedServices.size > 0) {
+      const hasSvc = (f.services || []).some((s) => state.selectedServices.has(s));
+      if (!hasSvc) return false;
+    }
+    if (state.selectedTags.size > 0) {
+      const fTags = new Set(f.tags || []);
+      const matchesAll = [...state.selectedTags].every((t) => fTags.has(t));
+      if (!matchesAll) return false;
+    }
+    if (kw) {
+      const hay = [
+        f.name,
+        f.kana,
+        f.ward,
+        f.address,
+        f.message,
+        ...(f.services || []),
+        ...(f.tags || []),
+        ...(f.quick_info?.staff_types || [])
+      ]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase();
+      if (!hay.includes(kw)) return false;
+    }
+    return true;
+  });
+}
+
+function buildMapUrl(f) {
+  if (f.geo && typeof f.geo.lat === "number" && typeof f.geo.lng === "number") {
+    return `https://www.google.com/maps/search/?api=1&query=${f.geo.lat},${f.geo.lng}`;
+  }
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(f.address || f.name)}`;
+}
+
+function buildStreetViewUrl(f) {
+  if (f.geo && typeof f.geo.lat === "number" && typeof f.geo.lng === "number") {
+    return `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${f.geo.lat},${f.geo.lng}`;
+  }
+  return buildMapUrl(f);
+}
+
+function buildLineShareUrl(f) {
+  const text = `${f.name}（${f.ward}）\n住所: ${f.address || ""}\n電話: ${f.phone || ""}\n地図: ${buildMapUrl(f)}`;
+  return `https://line.me/R/msg/text/?${encodeURIComponent(text)}`;
+}
+
+function render() {
+  document.getElementById("favCount").textContent = state.favorites.size;
+  document.getElementById("customCount").textContent = state.customPlaces.length;
+
+  const cardsView = document.getElementById("cardsView");
+  const myMapView = document.getElementById("myMapView");
+
+  if (state.activeTab === "mymap") {
+    cardsView.classList.add("hidden");
+    myMapView.classList.remove("hidden");
+    document.getElementById("resultCountText").textContent = `独自取り込み地点: ${state.customPlaces.length}件`;
+    document.getElementById("bottomCountBadge").textContent = `${state.customPlaces.length}件`;
+    renderCustomKmlList();
+    return;
+  }
+
+  myMapView.classList.add("hidden");
+  cardsView.classList.remove("hidden");
+
+  const list = getFilteredFacilities();
+  document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
+  document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
+
+  if (list.length === 0) {
+    cardsView.innerHTML = `<div class="panel-card">条件に一致する事業所が見つかりませんでした。条件をリセットしてお試しください。</div>`;
+    return;
+  }
+
+  cardsView.innerHTML = "";
+  list.forEach((f) => {
+    const isFav = state.favorites.has(f.resource_id);
+    const qi = f.quick_info || {};
+    const staffText = (qi.staff_types && qi.staff_types.length > 0) ? qi.staff_types.join("・") : "—";
+    const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
+
+    const card = document.createElement("article");
+    card.className = "facility-card";
+    card.innerHTML = `
+      <div>
+        <div class="card-top-badges">
+          ${f.ward ? `<span class="badge">${escapeHtml(f.ward)}</span>` : ""}
+          ${(f.services || []).map((s) => `<span class="badge badge-sub">${escapeHtml(s)}</span>`).join("")}
+        </div>
+        <h3 class="card-title">${escapeHtml(f.name)}</h3>
+        <div class="quick-grid">
+          <div class="quick-item"><strong>送迎</strong>${escapeHtml(qi.transport || "—")}</div>
+          <div class="quick-item"><strong>車いす</strong>${escapeHtml(qi.wheelchair || "—")}</div>
+          <div class="quick-item"><strong>専門職</strong>${escapeHtml(staffText)}</div>
+        </div>
+        <p class="card-message">${escapeHtml(f.message || "")}</p>
+      </div>
+      <div class="card-actions">
+        ${
+          telHref
+            ? `<a href="${telHref}" class="action-btn action-call">📞 電話</a>`
+            : `<button type="button" class="action-btn" disabled>電話なし</button>`
+        }
+        <button type="button" class="action-btn detail-trigger">詳細・地図</button>
+        <button type="button" class="action-btn action-fav ${isFav ? "active" : ""}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
+      </div>
+    `;
+
+    card.querySelector(".card-title").addEventListener("click", () => openDetailModal(f));
+    card.querySelector(".card-message").addEventListener("click", () => openDetailModal(f));
+    card.querySelector(".detail-trigger").addEventListener("click", () => openDetailModal(f));
+    card.querySelector(".action-fav").addEventListener("click", () => {
+      if (state.favorites.has(f.resource_id)) {
+        state.favorites.delete(f.resource_id);
+      } else {
+        state.favorites.add(f.resource_id);
+      }
+      localStorage.setItem(STORAGE_KEYS.favorites, JSON.stringify([...state.favorites]));
+      render();
+    });
+
+    cardsView.appendChild(card);
+  });
+}
+
+function openDetailModal(f) {
+  const qi = f.quick_info || {};
+  const official = f.official || {};
+  document.getElementById("modalFacilityNo").textContent = f.facility_no ? `事業所番号: ${f.facility_no}` : `ID: ${f.resource_id}`;
+  document.getElementById("modalTitle").textContent = f.name;
+
+  const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
+  document.getElementById("modalBody").innerHTML = `
+    <p>${escapeHtml(f.message || "")}</p>
+    <div class="modal-actions-row">
+      ${telHref ? `<a href="${telHref}" class="action-btn action-call">📞 電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
+      <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ</a>
+      <a href="${buildStreetViewUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">👁 ストリートビュー</a>
+      <a href="${buildLineShareUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">💬 LINE共有</a>
+    </div>
+    <dl class="detail-dl">
+      <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
+      <dt>サービス種別</dt><dd>${escapeHtml((f.services || []).join("、") || "—")}</dd>
+      <dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
+      <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>
+      <dt>在籍専門職</dt><dd>${escapeHtml((qi.staff_types || []).join("、") || "—")}</dd>
+      <dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
+      <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>
+      <dt>タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
+      <dt>WAM情報</dt><dd>${
+        official.wam_url
+          ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
+          : "—"
+      }</dd>
+    </dl>
+  `;
+
+  document.getElementById("detailModal").classList.remove("hidden");
+}
+
+function parseKmlText(kmlText) {
+  const parser = new DOMParser();
+  const xml = parser.parseFromString(kmlText, "text/xml");
+  const placemarks = [...xml.getElementsByTagName("Placemark")];
+  return placemarks.map((pm, idx) => {
+    const name = pm.getElementsByTagName("name")[0]?.textContent?.trim() || `地点 ${idx + 1}`;
+    const desc = pm.getElementsByTagName("description")[0]?.textContent?.trim() || "";
+    const coordsRaw = pm.getElementsByTagName("coordinates")[0]?.textContent?.trim() || "";
+    const parts = coordsRaw.split(",").map((v) => parseFloat(v.trim()));
+    const lng = Number.isFinite(parts[0]) ? parts[0] : null;
+    const lat = Number.isFinite(parts[1]) ? parts[1] : null;
+    return {
+      id: `kml_${Date.now()}_${idx}`,
+      name,
+      description: desc,
+      lat,
+      lng
+    };
+  });
+}
+
+function renderCustomKmlList() {
+  const container = document.getElementById("kmlList");
+  if (state.customPlaces.length === 0) {
+    container.innerHTML = `<p class="meta-muted">取り込まれた独自地点はありません。</p>`;
+    return;
+  }
+  container.innerHTML = state.customPlaces
+    .map((p) => {
+      const hasGeo = typeof p.lat === "number" && typeof p.lng === "number";
+      const mapUrl = hasGeo
+        ? `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`
+        : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name)}`;
+      const svUrl = hasGeo
+        ? `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${p.lat},${p.lng}`
+        : mapUrl;
+      return `
+        <div class="kml-item">
+          <strong>${escapeHtml(p.name)}</strong>
+          ${p.description ? `<p class="card-message" style="-webkit-line-clamp:none;">${escapeHtml(p.description)}</p>` : ""}
+          <div style="display:flex;gap:8px;margin-top:6px;">
+            <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 地図</a>
+            <a href="${svUrl}" target="_blank" rel="noopener noreferrer" class="action-btn">👁 ストリートビュー</a>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+function bindEvents() {
+  document.querySelectorAll(".tab-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.activeTab = btn.dataset.tab;
+      render();
+    });
+  });
+
+  document.getElementById("keywordInput").addEventListener("input", (e) => {
+    state.keyword = e.target.value;
+    render();
+  });
+
+  document.getElementById("openFilterBtn").addEventListener("click", () => {
+    document.getElementById("filterDrawer").classList.add("open");
+  });
+
+  document.getElementById("closeDrawerBtn").addEventListener("click", () => {
+    document.getElementById("filterDrawer").classList.remove("open");
+  });
+
+  document.getElementById("applyFilterBtn").addEventListener("click", () => {
+    document.getElementById("filterDrawer").classList.remove("open");
+  });
+
+  document.getElementById("resetFilterBtn").addEventListener("click", () => {
+    state.keyword = "";
+    state.selectedWards.clear();
+    state.selectedServices.clear();
+    state.selectedTags.clear();
+    document.getElementById("keywordInput").value = "";
+    buildFilterChips();
+    render();
+  });
+
+  document.getElementById("fontSizeBtn").addEventListener("click", (e) => {
+    state.largeFont = !state.largeFont;
+    document.body.classList.toggle("font-large", state.largeFont);
+    e.target.textContent = state.largeFont ? "文字：大きめ" : "文字：標準";
+    e.target.setAttribute("aria-pressed", String(state.largeFont));
+  });
+
+  document.getElementById("closeModalBtn").addEventListener("click", () => {
+    document.getElementById("detailModal").classList.add("hidden");
+  });
+
+  document.getElementById("detailModal").addEventListener("click", (e) => {
+    if (e.target.id === "detailModal") {
+      e.target.classList.add("hidden");
+    }
+  });
+
+  document.getElementById("kmlFileInput").addEventListener("change", async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const text = await file.text();
+    const parsed = parseKmlText(text);
+    state.customPlaces = parsed;
+    localStorage.setItem(STORAGE_KEYS.customKml, JSON.stringify(state.customPlaces));
+    render();
+  });
+
+  document.getElementById("clearKmlBtn").addEventListener("click", () => {
+    state.customPlaces = [];
+    localStorage.removeItem(STORAGE_KEYS.customKml);
+    document.getElementById("kmlFileInput").value = "";
+    render();
+  });
+}
+
+function escapeHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+init().catch((err) => {
+  document.getElementById("resultCountText").textContent = "データの読み込みに失敗しました";
+  console.error(err);
+});
