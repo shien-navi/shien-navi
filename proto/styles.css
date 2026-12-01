@@ -500,3 +500,53 @@ input[type="search"] {
     border-radius: var(--radius);
   }
 }
+.card-address-inline {
+  font-size: calc(0.75rem * var(--font-scale));
+  color: var(--muted);
+  align-self: center;
+}
+
+.card-service-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: calc(0.83rem * var(--font-scale));
+}
+
+.service-label {
+  flex-shrink: 0;
+  font-size: calc(0.72rem * var(--font-scale));
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.service-names {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.card-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 8px;
+}
+
+.tag-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: calc(0.72rem * var(--font-scale));
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+.tag-specialist {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #bfdbfe;
+  font-weight: 700;
+}
