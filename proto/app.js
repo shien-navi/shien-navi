@@ -3,6 +3,29 @@ const STORAGE_KEYS = {
   customKml: "shien_navi_custom_kml_v1"
 };
 
+const SERVICE_LABEL_MAP = {
+  "児": "児童発達支援",
+  "放": "放課後等デイサービス",
+  "保": "保育所等訪問支援",
+  "居": "居宅訪問型児童発達支援",
+  "医": "医療型児童発達支援",
+  "児童発達支援": "児童発達支援",
+  "医療型児童発達支援": "医療型児童発達支援",
+  "放課後等デイ": "放課後等デイサービス",
+  "放課後等デイサービス": "放課後等デイサービス",
+  "居宅訪問型児童発達支援": "居宅訪問型児童発達支援",
+  "保育所等訪問": "保育所等訪問支援",
+  "保育所等訪問支援": "保育所等訪問支援"
+};
+
+const SPECIALIST_KEYWORDS = [
+  "PT", "OT", "ST",
+  "理学療法士", "作業療法士", "言語聴覚士",
+  "看護師", "保健師", "保育士", "児童指導員",
+  "公認心理師", "臨床心理士", "心理士", "心理担当職員",
+  "社会福祉士", "精神保健福祉士", "医師", "嘱託医"
+];
+
 const state = {
   config: {},
   meta: {},
@@ -17,6 +40,60 @@ const state = {
   largeFont: false
 };
 
+function normalizeServiceNames(f) {
+  const raw = Array.isArray(f.services) ? f.services : (f.service_type ? [f.service_type] : []);
+  const expanded = [];
+  raw.forEach((item) => {
+    const str = String(item || "").trim();
+    if (!str) return;
+    if (SERVICE_LABEL_MAP[str]) {
+      expanded.push(SERVICE_LABEL_MAP[str]);
+      return;
+    }
+    // 「児・放・保」「児・放（重心）」などの複合表記を展開
+    let matched = false;
+    if (str.includes("医療型児童発達支援")) {
+      expanded.push("医療型児童発達支援");
+      matched = true;
+    } else if (str.includes("児童発達支援") || /(^|[・／/])児($|[・／/（(])/.test(str)) {
+      expanded.push("児童発達支援");
+      matched = true;
+    }
+    if (str.includes("放課後等デイ") || /(^|[・／/])放($|[・／/（(])/.test(str)) {
+      expanded.push("放課後等デイサービス");
+      matched = true;
+    }
+    if (str.includes("居宅訪問型児童発達支援") || /(^|[・／/])居($|[・／/（(])/.test(str)) {
+      expanded.push("居宅訪問型児童発達支援");
+      matched = true;
+    }
+    if (str.includes("保育所等訪問") || /(^|[・／/])保($|[・／/（(])/.test(str)) {
+      expanded.push("保育所等訪問支援");
+      matched = true;
+    }
+    if (!matched) {
+      expanded.push(str);
+    }
+  });
+  return [...new Set(expanded)];
+}
+
+function getSpecialistTags(f) {
+  const qi = f.quick_info || {};
+  const fromStaff = Array.isArray(qi.staff_types)
+    ? qi.staff_types
+    : (f.staff ? String(f.staff).split(/[・,、／/]/).map((s) => s.trim()) : []);
+  const fromTags = (f.tags || []).filter((t) =>
+    SPECIALIST_KEYWORDS.some((kw) => t === kw || t.includes(kw))
+  );
+  return [...new Set([...fromStaff, ...fromTags].filter(Boolean))];
+}
+
+function getFeatureTags(f, specialistSet) {
+  const serviceSet = new Set(Object.keys(SERVICE_LABEL_MAP));
+  return [...new Set((f.tags || []).filter((t) => t && !specialistSet.has(t) && !serviceSet.has(t)))];
+}
+
 async function init() {
   const [configRes, dataRes] = await Promise.all([
     fetch("./data/config.json"),
@@ -25,7 +102,10 @@ async function init() {
   state.config = await configRes.json();
   const payload = await dataRes.json();
   state.meta = payload.meta || {};
-  state.facilities = payload.facilities || [];
+  state.facilities = (payload.facilities || []).map((f) => ({
+    ...f,
+    _normalizedServices: normalizeServiceNames(f)
+  }));
 
   applyConfigToHeader();
   buildFilterChips();
@@ -50,10 +130,11 @@ function applyConfigToHeader() {
 
 function buildFilterChips() {
   const wards = [...new Set(state.facilities.map((f) => f.ward).filter(Boolean))];
-  const services = [...new Set(state.facilities.flatMap((f) => f.services || []).filter(Boolean))];
+  const services = [...new Set(state.facilities.flatMap((f) => f._normalizedServices || []).filter(Boolean))];
   const tags = [
     ...new Set([
       ...(state.config.quickTags || []),
+      ...state.facilities.flatMap((f) => getSpecialistTags(f)),
       ...state.facilities.flatMap((f) => f.tags || [])
     ])
   ];
@@ -94,11 +175,11 @@ function getFilteredFacilities() {
       return false;
     }
     if (state.selectedServices.size > 0) {
-      const hasSvc = (f.services || []).some((s) => state.selectedServices.has(s));
+      const hasSvc = (f._normalizedServices || []).some((s) => state.selectedServices.has(s));
       if (!hasSvc) return false;
     }
     if (state.selectedTags.size > 0) {
-      const fTags = new Set(f.tags || []);
+      const fTags = new Set([...(f.tags || []), ...getSpecialistTags(f)]);
       const matchesAll = [...state.selectedTags].every((t) => fTags.has(t));
       if (!matchesAll) return false;
     }
@@ -109,9 +190,9 @@ function getFilteredFacilities() {
         f.ward,
         f.address,
         f.message,
-        ...(f.services || []),
+        ...(f._normalizedServices || []),
         ...(f.tags || []),
-        ...(f.quick_info?.staff_types || [])
+        ...getSpecialistTags(f)
       ]
         .filter(Boolean)
         .join(" ")
@@ -137,7 +218,8 @@ function buildStreetViewUrl(f) {
 }
 
 function buildLineShareUrl(f) {
-  const text = `${f.name}（${f.ward}）\n住所: ${f.address || ""}\n電話: ${f.phone || ""}\n地図: ${buildMapUrl(f)}`;
+  const serviceText = (f._normalizedServices || []).join("・");
+  const text = `${f.name}（${f.ward}）\nサービス: ${serviceText}\n住所: ${f.address || ""}\n電話: ${f.phone || ""}\n地図: ${buildMapUrl(f)}`;
   return `https://line.me/R/msg/text/?${encodeURIComponent(text)}`;
 }
 
@@ -173,7 +255,11 @@ function render() {
   list.forEach((f) => {
     const isFav = state.favorites.has(f.resource_id);
     const qi = f.quick_info || {};
-    const staffText = (qi.staff_types && qi.staff_types.length > 0) ? qi.staff_types.join("・") : "—";
+    const serviceNames = f._normalizedServices || [];
+    const serviceDisplayText = serviceNames.length > 0 ? serviceNames.join(" ／ ") : "サービス種別未設定";
+    const specialistTags = getSpecialistTags(f);
+    const featureTags = getFeatureTags(f, new Set(specialistTags));
+    const staffText = specialistTags.length > 0 ? specialistTags.join("・") : "—";
     const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
 
     const card = document.createElement("article");
@@ -182,14 +268,26 @@ function render() {
       <div>
         <div class="card-top-badges">
           ${f.ward ? `<span class="badge">${escapeHtml(f.ward)}</span>` : ""}
-          ${(f.services || []).map((s) => `<span class="badge badge-sub">${escapeHtml(s)}</span>`).join("")}
+          ${f.address ? `<span class="card-address-inline">${escapeHtml(f.address)}</span>` : ""}
         </div>
         <h3 class="card-title">${escapeHtml(f.name)}</h3>
+        <div class="card-service-line">
+          <span class="service-label">サービス種類</span>
+          <span class="service-names">${escapeHtml(serviceDisplayText)}</span>
+        </div>
         <div class="quick-grid">
           <div class="quick-item"><strong>送迎</strong>${escapeHtml(qi.transport || "—")}</div>
           <div class="quick-item"><strong>車いす</strong>${escapeHtml(qi.wheelchair || "—")}</div>
           <div class="quick-item"><strong>専門職</strong>${escapeHtml(staffText)}</div>
         </div>
+        ${
+          (specialistTags.length > 0 || featureTags.length > 0)
+            ? `<div class="card-tags-row">
+                ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
+                ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
+              </div>`
+            : ""
+        }
         <p class="card-message">${escapeHtml(f.message || "")}</p>
       </div>
       <div class="card-actions">
@@ -223,6 +321,8 @@ function render() {
 function openDetailModal(f) {
   const qi = f.quick_info || {};
   const official = f.official || {};
+  const serviceNames = f._normalizedServices || [];
+  const specialistTags = getSpecialistTags(f);
   document.getElementById("modalFacilityNo").textContent = f.facility_no ? `事業所番号: ${f.facility_no}` : `ID: ${f.resource_id}`;
   document.getElementById("modalTitle").textContent = f.name;
 
@@ -237,10 +337,10 @@ function openDetailModal(f) {
     </div>
     <dl class="detail-dl">
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
-      <dt>サービス種別</dt><dd>${escapeHtml((f.services || []).join("、") || "—")}</dd>
+      <dt>サービス種類</dt><dd>${escapeHtml(serviceNames.join("、") || "—")}</dd>
       <dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
       <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>
-      <dt>在籍専門職</dt><dd>${escapeHtml((qi.staff_types || []).join("、") || "—")}</dd>
+      <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
       <dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
       <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>
       <dt>タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
