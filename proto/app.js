@@ -80,9 +80,12 @@ function normalizeServiceNames(f) {
 
 function getSpecialistTags(f) {
   const qi = f.quick_info || {};
-  const fromStaff = Array.isArray(qi.staff_types)
+  const staffRaw = Array.isArray(qi.staff_types)
     ? qi.staff_types
-    : (f.staff ? String(f.staff).split(/[・,、／/]/).map((s) => s.trim()) : []);
+    : (qi.staff || f.staff
+        ? String(qi.staff || f.staff).split(/[・,、／/]/).map((s) => s.trim())
+        : []);
+  const fromStaff = staffRaw;
   const fromTags = (f.tags || []).filter((t) =>
     SPECIALIST_KEYWORDS.some((kw) => t === kw || t.includes(kw))
   );
@@ -264,6 +267,7 @@ function render() {
 
     const card = document.createElement("article");
     card.className = "facility-card";
+    card.dataset.resourceId = f.resource_id;
     card.innerHTML = `
       <div>
         <div class="card-top-badges">
@@ -289,6 +293,16 @@ function render() {
             : ""
         }
         <p class="card-message">${escapeHtml(f.message || "")}</p>
+        ${
+          Array.isArray(f.related_services) && f.related_services.length > 0
+            ? `<div class="related-services">
+                <span class="related-label">併設・同一事業所の他サービス</span>
+                <div class="related-buttons">
+                  ${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
+                </div>
+              </div>`
+            : ""
+        }
       </div>
       <div class="card-actions">
         ${
@@ -300,6 +314,10 @@ function render() {
         <button type="button" class="action-btn action-fav ${isFav ? "active" : ""}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
       </div>
     `;
+
+    card.querySelectorAll(".related-btn").forEach((btn) => {
+      btn.addEventListener("click", () => goToRelated(btn.dataset.targetId));
+    });
 
     card.querySelector(".card-title").addEventListener("click", () => openDetailModal(f));
     card.querySelector(".card-message").addEventListener("click", () => openDetailModal(f));
@@ -315,6 +333,54 @@ function render() {
     });
 
     cardsView.appendChild(card);
+  });
+}
+
+function relatedBtnLabel(current, rel) {
+  // 同一サービス種別のリンクが複数あるときだけ、遷移先の住所の要点を添えて判別できるようにする
+  const sameType = (current.related_services || []).filter((r) => r.service_type === rel.service_type);
+  if (sameType.length <= 1) return rel.service_type;
+  const target = state.facilities.find((x) => x.resource_id === rel.resource_id);
+  const addr = String((target && target.address) || "");
+  const m = addr.match(/(須磨区|長田区)(.*)/);
+  const place = m ? m[1] + m[2].slice(0, 12).replace(/[^0-9]*$/, "") : "";
+  return place ? `${rel.service_type}（${place}）` : rel.service_type;
+}
+
+function goToRelated(targetId) {
+  const target = state.facilities.find((x) => x.resource_id === targetId);
+  if (!target) return;
+
+  const visibleNow =
+    state.activeTab === "list" &&
+    getFilteredFacilities().some((x) => x.resource_id === targetId);
+
+  if (!visibleNow) {
+    // 絞り込みで非表示の場合はフィルタを解除して一覧に戻す
+    state.keyword = "";
+    state.selectedWards.clear();
+    state.selectedServices.clear();
+    state.selectedTags.clear();
+    document.getElementById("keywordInput").value = "";
+    state.activeTab = "list";
+    document.querySelectorAll(".tab-btn").forEach((b) =>
+      b.classList.toggle("active", b.dataset.tab === "list")
+    );
+    buildFilterChips();
+    render();
+  }
+
+  requestAnimationFrame(() => {
+    setTimeout(() => {
+      const el = document.querySelector(`[data-resource-id="${targetId}"]`);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+        el.classList.add("card-highlight");
+        setTimeout(() => el.classList.remove("card-highlight"), 2200);
+      } else {
+        openDetailModal(target);
+      }
+    }, 60);
   });
 }
 
@@ -344,6 +410,11 @@ function openDetailModal(f) {
       <dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
       <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>
       <dt>タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
+      ${
+        Array.isArray(f.related_services) && f.related_services.length > 0
+          ? `<dt>他サービス</dt><dd><div class="related-buttons">${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}">${escapeHtml(rel.service_type)}</button>`).join("")}</div></dd>`
+          : ""
+      }
       <dt>WAM情報</dt><dd>${
         official.wam_url
           ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
@@ -351,6 +422,13 @@ function openDetailModal(f) {
       }</dd>
     </dl>
   `;
+
+  document.querySelectorAll("#modalBody .related-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.getElementById("detailModal").classList.add("hidden");
+      goToRelated(btn.dataset.targetId);
+    });
+  });
 
   document.getElementById("detailModal").classList.remove("hidden");
 }
