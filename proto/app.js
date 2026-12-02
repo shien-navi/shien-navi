@@ -393,6 +393,10 @@ function openDetailModal(f) {
   document.getElementById("modalTitle").textContent = f.name;
 
   const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
+  const hours = f.hours || {};
+  const hoursText = [
+    ["平日", hours.weekday], ["土曜", hours.saturday], ["日曜", hours.sunday], ["祝日", hours.holiday],
+  ].filter(([, v]) => v).map(([k, v]) => `${k} ${v}`).join(" / ");
   document.getElementById("modalBody").innerHTML = `
     <p>${escapeHtml(f.message || "")}</p>
     <div class="modal-actions-row">
@@ -404,6 +408,9 @@ function openDetailModal(f) {
     <dl class="detail-dl">
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
       <dt>サービス種類</dt><dd>${escapeHtml(serviceNames.join("、") || "—")}</dd>
+      ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
+      ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
+      ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
       <dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
       <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
@@ -415,6 +422,7 @@ function openDetailModal(f) {
           ? `<dt>他サービス</dt><dd><div class="related-buttons">${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}">${escapeHtml(rel.service_type)}</button>`).join("")}</div></dd>`
           : ""
       }
+      ${f.url ? `<dt>ホームページ</dt><dd><a href="${escapeHtml(f.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(f.url)}</a></dd>` : ""}
       <dt>WAM情報</dt><dd>${
         official.wam_url
           ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
