@@ -301,7 +301,7 @@ function render() {
                   ${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
                 </div>
               </div>`
-            : ""
+            : `<div class="related-services related-empty" aria-hidden="true"></div>`
         }
       </div>
       <div class="card-actions">
@@ -407,6 +407,8 @@ function openDetailModal(f) {
     </div>
     <dl class="detail-dl">
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
+      <dt>電話番号</dt><dd>${escapeHtml(f.phone || "—")}</dd>
+      ${f.fax ? `<dt>FAX</dt><dd>${escapeHtml(f.fax)}</dd>` : ""}
       <dt>サービス種類</dt><dd>${escapeHtml(serviceNames.join("、") || "—")}</dd>
       ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}

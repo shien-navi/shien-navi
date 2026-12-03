@@ -560,6 +560,11 @@ input[type="search"] {
   background: #f0fdf4;
 }
 
+/* 併設がない事業所も同じ大きさの枠を確保する（A-2: 文言なしの空枠） */
+.related-empty {
+  min-height: 70px;
+}
+
 .related-label {
   display: block;
   margin-bottom: 6px;
