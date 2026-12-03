@@ -97,18 +97,98 @@ function getFeatureTags(f, specialistSet) {
   return [...new Set((f.tags || []).filter((t) => t && !specialistSet.has(t) && !serviceSet.has(t)))];
 }
 
+// ---- 行政処分チェック ----
+// 神戸市の行政処分ページ（介護保険サービス・障害福祉サービス事業者に対する
+// 行政処分）の掲載分を data/dispositions.json に保持し、読み込み時に照合して
+// 該当する事業所を表示から外す。元データ側（GAS）で除外済みでも、アプリ側で
+// 二重にチェックする（多重防御）。
+function normalizeForMatch_(s) {
+  return String(s || "").normalize("NFKC").replace(/\s+/g, "").toLowerCase();
+}
+
+const SERVICE_PREFIXES_ = [
+  "放課後等デイサービス",
+  "児童発達支援",
+  "保育所等訪問支援",
+  "居宅訪問型児童発達支援",
+  "医療型児童発達支援",
+  "事業所"
+];
+
+function coreName_(s) {
+  let t = normalizeForMatch_(s);
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const p of SERVICE_PREFIXES_) {
+      const np = normalizeForMatch_(p);
+      if (t.startsWith(np)) {
+        t = t.slice(np.length);
+        changed = true;
+      }
+    }
+  }
+  return t;
+}
+
+function matchDisposition_(facility, dispositions) {
+  const fno = String(facility.facility_no || "");
+  const fcore = coreName_(facility.name);
+  for (const d of dispositions) {
+    if (d.facility_no && fno && String(d.facility_no) === fno) return d;
+    const names = [d.name, ...((d && d.aliases) || [])];
+    for (const n of names) {
+      const dcore = coreName_(n);
+      // 事業所側の名称が処分リストの名称を含む場合のみ一致とする。
+      // 逆向き（リスト側が事業所名を含む）で照合すると、処分された
+      // 「ウィズ・ユー妙法寺サード」に「ウィズ・ユー妙法寺」（別事業所）が
+      // 巻き込まれるため、双方向の包含は使わない。
+      if (dcore && fcore && fcore.includes(dcore)) return d;
+    }
+  }
+  return null;
+}
+
 async function init() {
-  const [configRes, dataRes] = await Promise.all([
+  const [configRes, dataRes, dispRes] = await Promise.all([
     fetch("./data/config.json"),
-    fetch("./data/facilities.json")
+    fetch("./data/facilities.json"),
+    fetch("./data/dispositions.json").catch(() => null)
   ]);
   state.config = await configRes.json();
   const payload = await dataRes.json();
   state.meta = payload.meta || {};
-  state.facilities = (payload.facilities || []).map((f) => ({
+  let facilities = (payload.facilities || []).map((f) => ({
     ...f,
     _normalizedServices: normalizeServiceNames(f)
   }));
+
+  state.dispositions = null;
+  state.dispositionExcluded = [];
+  if (dispRes && dispRes.ok) {
+    try {
+      const disp = await dispRes.json();
+      state.dispositions = disp;
+      const list = disp.dispositions || [];
+      facilities = facilities.filter((f) => {
+        const hit = matchDisposition_(f, list);
+        if (hit) {
+          state.dispositionExcluded.push({
+            name: f.name,
+            disposition: hit.name,
+            notified_on: hit.notified_on
+          });
+        }
+        return !hit;
+      });
+      if (state.dispositionExcluded.length) {
+        console.warn("行政処分リストにより除外:", state.dispositionExcluded);
+      }
+    } catch (e) {
+      console.warn("dispositions.json の読み込みに失敗:", e);
+    }
+  }
+  state.facilities = facilities;
 
   applyConfigToHeader();
   buildFilterChips();
@@ -128,6 +208,13 @@ function applyConfigToHeader() {
   }
   if (state.meta.generated_at) {
     document.getElementById("syncMetaText").textContent = `更新: ${state.meta.generated_at.slice(0, 10)}`;
+  }
+  if (state.dispositions && state.dispositions.meta && state.dispositions.meta.checked_at) {
+    const el = document.getElementById("syncMetaText");
+    el.textContent += ` / 処分情報確認: ${state.dispositions.meta.checked_at}`;
+    if (state.dispositionExcluded && state.dispositionExcluded.length) {
+      el.textContent += `（${state.dispositionExcluded.length}件を除外）`;
+    }
   }
 }
 
