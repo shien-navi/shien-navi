@@ -2264,53 +2264,6 @@
       "ward": "長田区"
     },
     {
-      "address": "兵庫県神戸市長田区戸崎通2丁目8-12",
-      "capacity": 10,
-      "category": "児童福祉",
-      "closed_days": "土曜日・日曜日・国民の祝日・8月13日〜8月16日・12月29日〜翌1月4日",
-      "corporation_no": "2140001133989",
-      "facility_no": "2850600327",
-      "fax": "078-647-8531",
-      "geo": {
-        "lat": 34.66142953,
-        "lng": 135.13747737,
-        "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%90%E7%AB%A5%E3%83%87%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%82%E3%82%8B%E3%81%B5%E3%81%81%E3%83%BC%E3%80%80%E6%9D%BF%E5%AE%BF%20%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%A5%9E%E6%88%B8%E5%B8%82%E9%95%B7%E7%94%B0%E5%8C%BA%E6%88%B8%E5%B4%8E%E9%80%9A2%E4%B8%81%E7%9B%AE8-12",
-        "source": "opendata"
-      },
-      "hours": {
-        "holiday": "",
-        "saturday": "",
-        "sunday": "",
-        "weekday": "13:30-18:30"
-      },
-      "message": "",
-      "name": "児童デイサービスあるふぁー　板宿",
-      "official": {
-        "corporation_no": "2140001133989",
-        "wam_no": "2850600327",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
-      },
-      "phone": "078-647-8530",
-      "quick_info": {
-        "staff": "",
-        "transport": "",
-        "wheelchair": ""
-      },
-      "resource_id": "2850600327_63",
-      "resource_type": "facility",
-      "service_type": "放課後等デイサービス",
-      "source_flags": {
-        "manual_survey": false,
-        "mymap": false,
-        "source": "opendata_only",
-        "status": "active",
-        "wam": true
-      },
-      "tags": [],
-      "url": "https://alpha-kobe.biz",
-      "ward": "長田区"
-    },
-    {
       "address": "兵庫県神戸市長田区若松町3丁目1番1号グループ長田松104",
       "capacity": null,
       "category": "児童福祉",
@@ -7440,14 +7393,14 @@
   ],
   "meta": {
     "area": "神戸市（須磨区・長田区）",
-    "count": 129,
-    "generated_at": "2026-12-04T07:57:04+09:00",
+    "count": 128,
+    "generated_at": "2026-12-04T08:09:22+09:00",
     "schema_version": "2.0.0",
     "source": "統合配信マスタ"
   },
   "retrieved_at": {
-    "user_local": "2026-12-04T07:57:50.203+09:00",
+    "user_local": "2026-12-04T08:10:11.877+09:00",
     "user_timezone": "Asia/Tokyo",
-    "utc": "2026-12-03T22:57:50.203Z"
+    "utc": "2026-12-03T23:10:11.877Z"
   }
 }
