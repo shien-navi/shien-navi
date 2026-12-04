@@ -7,13 +7,91 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="app-header">
+  <!-- 冒頭の説明画面 (C-1) -->
+  <section id="introView" class="intro-view" aria-label="このサイトについて">
+    <div class="intro-hero">
+      <h1>地域支援ナビ</h1>
+      <p class="intro-subtitle">― 神戸市須磨区・長田区で、支援を受けられる場所をさがす ―</p>
+    </div>
+
+    <div class="news-box">
+      <h2>新着情報</h2>
+      <ul id="newsList">
+        <li>2026-12-04：掲載データを更新しました（事業所×サービスで128件）。WAM NET の公表情報から、専門職・送迎・利用時間などを補いました。</li>
+      </ul>
+    </div>
+
+    <div class="intro-cta">
+      <a class="btn-primary btn-large" href="#appView">支援先を探す</a>
+      <p class="intro-note">掲載中の支援先一覧へ進みます</p>
+    </div>
+
+    <section class="intro-section">
+      <h2>このアプリについて</h2>
+      <p>病気や障害、介護、子育てなどで支援が必要になったとき、「地域のどこに行けばいいのか」「どんな事業所があるのか」が、なかなか一度に見られません。</p>
+      <p>地域支援ナビは、神戸市須磨区と長田区にある福祉の事業所・サービスを、サービス種別や専門職、送迎の有無などの「タグ」で横断的に探せる検索ページです。障害福祉から始めて、高齢・児童・医療・住まいなど、暮らしの支援全般へ広げていくことを目指しています（現在は児童通所支援を掲載しています）。</p>
+      <p>掲載情報は、障害福祉サービス等情報公表システム（WAM NET）などの公的データと、地域での調査をもとに整理しています。このページは相談支援専門員など専門職の判断に代わるものではありません。支援先選びや相談の入口としてご利用ください。</p>
+    </section>
+
+    <section class="intro-section">
+      <h2>使い方</h2>
+      <ol>
+        <li><strong>キーワードで探す</strong>：事業所名や地名の一部を入力してください。</li>
+        <li><strong>条件でしぼる</strong>：区（須磨区・長田区）、サービス種別、タグを組み合わせて絞り込めます。</li>
+        <li><strong>カードを見る</strong>：事業所ごとに、サービス種別・専門職・特徴タグが表示されます。同じ事業所の別のサービスは、カード内の「併設・同一事業所の他サービス」から移動できます。</li>
+        <li><strong>詳細を見る</strong>：カードを開くと、住所・電話番号・利用時間・定休日・定員・ホームページなどが確認できます。</li>
+      </ol>
+    </section>
+
+    <section class="intro-section">
+      <h2>タグの凡例</h2>
+      <p>現在の掲載分＝児童通所支援のタグです。掲載範囲の拡大に合わせて増えていきます。</p>
+      <h3>専門職（在籍している職種）</h3>
+      <p><strong>PT</strong>：理学療法士 ／ <strong>OT</strong>：作業療法士 ／ <strong>ST</strong>：言語聴覚士<br />
+      <strong>看護師</strong>、<strong>保育士</strong>、<strong>児童指導員</strong>、<strong>心理士</strong>、<strong>精神保健福祉士</strong>、<strong>医師</strong></p>
+      <h3>支援の内容・特徴</h3>
+      <p><strong>医療的ケア</strong>：たんの吸引や経管栄養など、医療的なケアに対応 ／ <strong>重症心身障害</strong>：重症心身障害児の受け入れに対応<br />
+      <strong>学習支援</strong>、<strong>運動療育</strong>、<strong>個別療育</strong>、<strong>感覚統合</strong>、<strong>音楽療法</strong>、<strong>SST</strong>（ソーシャルスキルトレーニング）、<strong>言語支援</strong>、<strong>プログラミング</strong>、<strong>少人数</strong>、<strong>入浴支援</strong></p>
+      <h3>利用の条件</h3>
+      <p><strong>送迎あり</strong>：利用者の送迎を実施 ／ <strong>車いす対応</strong>：車いすでの利用やリフト車両などに対応 ／ <strong>土日祝開所</strong>：土曜・日曜・祝日も開所</p>
+    </section>
+
+    <section class="intro-section">
+      <h2>掲載地域とサービスの区分</h2>
+      <ul>
+        <li>掲載地域：兵庫県神戸市 須磨区・長田区</li>
+        <li>現在の掲載：児童通所支援 <span data-intro-count>128</span>件（1事業所 × 1サービス種別 ＝ 1件として数えています）</li>
+      </ul>
+      <p>児童通所支援には、次の区分があります（現在掲載があるのは1・3・5です）。</p>
+      <ul>
+        <li><strong>児童発達支援</strong>：未就学のお子さんが通い、日常生活や集団生活の力を育てる支援</li>
+        <li><strong>医療型児童発達支援</strong>：医療的ケアが必要なお子さんのための児童発達支援</li>
+        <li><strong>放課後等デイサービス</strong>：就学中のお子さんが、放課後や長期休みに通う支援</li>
+        <li><strong>居宅訪問型児童発達支援</strong>：外出が難しいお子さんの居宅を訪問する支援</li>
+        <li><strong>保育所等訪問支援</strong>：保育所などを訪問し、お子さんと訪問先の双方を支える支援</li>
+      </ul>
+      <p>今後は、障害福祉の他のサービスや、高齢・医療などの分野にも掲載を広げていく予定です。</p>
+    </section>
+
+    <section class="intro-section">
+      <h2>ご利用にあたって</h2>
+      <ul>
+        <li>掲載情報は公表データ等をもとにした時点のもので、最新の受け入れ状況とは異なる場合があります。利用の可否や空き状況は、各事業所へ直接ご確認ください。</li>
+        <li>情報の誤りに気づかれた場合は、管理者までお知らせください。</li>
+      </ul>
+    </section>
+
+    <p class="intro-footer"><a href="./admin.html">管理者画面</a></p>
+  </section>
+
+  <header class="app-header" id="appView">
     <div class="header-inner">
       <div class="brand-block">
         <h1 id="siteTitle">支援ナビ（shien-navi）</h1>
         <p id="siteSubtitle" class="subtitle">神戸市 須磨区・長田区 地域資源ガイド</p>
       </div>
       <div class="header-actions">
+        <a href="#introView" class="chip-btn">このサイトについて</a>
         <button type="button" id="fontSizeBtn" class="chip-btn" aria-pressed="false">文字：標準</button>
         <a id="myMapLink" href="#" target="_blank" rel="noopener noreferrer" class="chip-btn chip-accent">🗺 マイマップ</a>
       </div>

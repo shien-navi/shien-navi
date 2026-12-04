@@ -599,3 +599,95 @@ input[type="search"] {
   outline-offset: 2px;
   transition: outline-color 0.3s ease;
 }
+
+/* ---- 冒頭の説明画面 (C-1) ---- */
+html {
+  scroll-behavior: smooth;
+}
+
+.intro-view {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 16px 8px;
+}
+
+.intro-hero h1 {
+  font-size: calc(1.6rem * var(--font-scale));
+  color: var(--primary);
+}
+
+.intro-subtitle {
+  margin: 6px 0 0;
+  font-size: calc(1rem * var(--font-scale));
+  font-weight: 600;
+}
+
+.news-box {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.news-box h2 {
+  margin: 0 0 6px;
+  font-size: calc(0.95rem * var(--font-scale));
+}
+
+.news-box ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: calc(0.85rem * var(--font-scale));
+}
+
+.intro-cta {
+  margin: 20px 0 4px;
+  text-align: center;
+}
+
+.btn-large {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: calc(1rem * var(--font-scale));
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.intro-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: calc(0.78rem * var(--font-scale));
+}
+
+.intro-section {
+  margin-top: 26px;
+}
+
+.intro-section h2 {
+  font-size: calc(1.05rem * var(--font-scale));
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary-light);
+  padding-bottom: 4px;
+}
+
+.intro-section h3 {
+  font-size: calc(0.92rem * var(--font-scale));
+  margin: 14px 0 4px;
+}
+
+.intro-section p,
+.intro-section li {
+  font-size: calc(0.88rem * var(--font-scale));
+}
+
+.intro-footer {
+  margin: 28px 0 8px;
+  text-align: center;
+  font-size: calc(0.78rem * var(--font-scale));
+  color: var(--muted);
+}
+
+#appView {
+  scroll-margin-top: 8px;
+}

@@ -190,10 +190,37 @@ async function init() {
   }
   state.facilities = facilities;
 
+  fillIntro();
   applyConfigToHeader();
   buildFilterChips();
   bindEvents();
   render();
+}
+
+// 冒頭の説明画面 (C-1) の動的部分：新着情報と掲載件数を掲載データから補う。
+function fillIntro() {
+  const count = state.facilities.length;
+  const newsList = document.getElementById("newsList");
+  if (newsList) {
+    const items = [];
+    if (state.meta.generated_at) {
+      items.push(`${state.meta.generated_at.slice(0, 10)}：掲載データを更新しました（事業所×サービスで${count}件）。WAM NET の公表情報から、専門職・送迎・利用時間などを補いました。`);
+    }
+    if (state.dispositions && state.dispositions.meta && state.dispositions.meta.checked_at) {
+      items.push(`${state.dispositions.meta.checked_at}：神戸市の行政処分情報を確認しました。`);
+    }
+    if (items.length) {
+      newsList.innerHTML = "";
+      items.forEach((t) => {
+        const li = document.createElement("li");
+        li.textContent = t;
+        newsList.appendChild(li);
+      });
+    }
+  }
+  document.querySelectorAll("[data-intro-count]").forEach((el) => {
+    el.textContent = String(count);
+  });
 }
 
 function applyConfigToHeader() {
