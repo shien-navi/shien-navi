@@ -84,13 +84,15 @@ h1 {
   font-weight: 600;
 }
 
-.notice-banner {
-  margin: 4px 16px 8px;
-  padding: 6px 10px;
+/* ※注意書きはナビトップ画面（intro）へ移動した */
+.intro-notice {
+  margin: 14px 0 0;
+  padding: 8px 12px;
   border-radius: 8px;
   background: #f8fafc;
+  border: 1px solid var(--border);
   color: var(--muted);
-  font-size: calc(0.76rem * var(--font-scale));
+  font-size: calc(0.8rem * var(--font-scale));
 }
 
 .tab-bar {
@@ -212,16 +214,28 @@ h1 {
   font-size: calc(0.68rem * var(--font-scale));
 }
 
-/* 2〜3行で要点が収まるコンパクト表示。B-2：紹介文がない場合も2行分の高さを確保 */
-.card-message {
+/* 事業所からのコメント：見出し付きで、3行まで入る枠にする。ない場合も3行分の高さを確保 */
+.card-comment {
   margin: 0 0 10px;
+}
+
+.comment-heading {
+  display: block;
+  margin-bottom: 2px;
+  font-size: calc(0.72rem * var(--font-scale));
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.card-message {
+  margin: 0;
   font-size: calc(0.84rem * var(--font-scale));
   color: #334155;
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  min-height: 3em;
+  min-height: 4.5em;
 }
 
 .card-actions {
@@ -585,24 +599,9 @@ input[type="search"] {
   font-weight: 700;
 }
 
-/* 同一事業所の他サービスリンク（related_services）
-   B-2：併設の有無にかかわらず、ラベルと枠を常時表示し、同じ大きさを確保する */
-.related-services {
-  margin: 0 0 10px;
-  padding: 8px 10px;
-  border: 1px dashed var(--border);
-  border-radius: 10px;
-  background: #f0fdf4;
-  min-height: 78px;
-  box-sizing: border-box;
-}
-
-.related-label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: calc(0.72rem * var(--font-scale));
-  font-weight: 700;
-  color: var(--primary);
+/* 併設サービス：サービス種類の直下に、同じパターン（見出し＋並び）でボタンを置く */
+.related-line {
+  align-items: center;
 }
 
 .related-buttons {

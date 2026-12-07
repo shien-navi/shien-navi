@@ -226,7 +226,11 @@ function fillIntro() {
 function applyConfigToHeader() {
   document.getElementById("siteTitle").textContent = state.config.siteName || "支援ナビ";
   document.getElementById("siteSubtitle").textContent = state.config.subtitle || "";
-  document.getElementById("noticeBanner").textContent = state.config.noticeBanner || "";
+  const introNotice = document.getElementById("introNotice");
+  if (introNotice) {
+    introNotice.textContent = state.config.noticeBanner || "";
+    introNotice.classList.toggle("hidden", !state.config.noticeBanner);
+  }
   const mapLink = document.getElementById("myMapLink");
   if (state.config.defaultMyMapUrl) {
     mapLink.href = state.config.defaultMyMapUrl;
@@ -393,6 +397,16 @@ function render() {
           <span class="service-label">サービス種類</span>
           <span class="service-names">${escapeHtml(serviceDisplayText)}</span>
         </div>
+        ${
+          Array.isArray(f.related_services) && f.related_services.length > 0
+            ? `<div class="card-service-line related-line">
+                <span class="service-label">併設サービス</span>
+                <span class="related-buttons">
+                  ${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
+                </span>
+              </div>`
+            : ""
+        }
         <div class="quick-grid">
           <div class="quick-item"><strong>送迎</strong>${escapeHtml(qi.transport || "—")}</div>
           <div class="quick-item"><strong>車いす</strong>${escapeHtml(qi.wheelchair || "—")}</div>
@@ -402,20 +416,10 @@ function render() {
           ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
           ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
         </div>
-        <p class="card-message">${escapeHtml(f.message || "")}</p>
-        ${
-          Array.isArray(f.related_services) && f.related_services.length > 0
-            ? `<div class="related-services">
-                <span class="related-label">併設・同一事業所の他サービス</span>
-                <div class="related-buttons">
-                  ${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
-                </div>
-              </div>`
-            : `<div class="related-services related-empty">
-                <span class="related-label">併設・同一事業所の他サービス</span>
-                <div class="related-buttons"></div>
-              </div>`
-        }
+        <div class="card-comment">
+          <span class="comment-heading">事業所からのコメント</span>
+          <p class="card-message">${escapeHtml(f.message || "")}</p>
+        </div>
       </div>
       <div class="card-actions">
         ${
@@ -595,7 +599,7 @@ function renderCustomKmlList() {
       return `
         <div class="kml-item">
           <strong>${escapeHtml(p.name)}</strong>
-          ${p.description ? `<p class="card-message" style="-webkit-line-clamp:none;">${escapeHtml(p.description)}</p>` : ""}
+          ${p.description ? `<p class="card-message" style="-webkit-line-clamp:none;min-height:0;">${escapeHtml(p.description)}</p>` : ""}
           <div style="display:flex;gap:8px;margin-top:6px;">
             <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 地図</a>
             <a href="${svUrl}" target="_blank" rel="noopener noreferrer" class="action-btn">👁 ストリートビュー</a>
