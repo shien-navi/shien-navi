@@ -97,6 +97,32 @@ function getFeatureTags(f, specialistSet) {
   return [...new Set((f.tags || []).filter((t) => t && !specialistSet.has(t) && !serviceSet.has(t)))];
 }
 
+// タグの並び（ニーズ・種類別）：利用条件 → 専門職 → 特徴 の順にそろえる
+function getConditionTags(f) {
+  const qi = f.quick_info || {};
+  const tags = new Set(f.tags || []);
+  const out = [];
+  if (tags.has("送迎あり") || String(qi.transport || "").includes("あり")) out.push("送迎あり");
+  if (tags.has("車いす対応") || String(qi.wheelchair || "").includes("あり")) out.push("車いす対応");
+  if (tags.has("土日祝開所")) out.push("土日祝開所");
+  return out;
+}
+
+function orderSpecialistTags(tags) {
+  const rank = (t) => {
+    const r = SPECIALIST_KEYWORDS.findIndex((kw) => t === kw || t.includes(kw));
+    return r < 0 ? SPECIALIST_KEYWORDS.length : r;
+  };
+  return [...tags].sort((a, b) => rank(a) - rank(b));
+}
+
+const FEATURE_PRIORITY = ["医療的ケア", "重症心身障害"];
+function orderFeatureTags(tags) {
+  const head = FEATURE_PRIORITY.filter((t) => tags.includes(t));
+  const rest = tags.filter((t) => !FEATURE_PRIORITY.includes(t));
+  return [...head, ...rest];
+}
+
 // ---- 行政処分チェック ----
 // 神戸市の行政処分ページ（介護保険サービス・障害福祉サービス事業者に対する
 // 行政処分）の掲載分を data/dispositions.json に保持し、読み込み時に照合して
@@ -300,7 +326,7 @@ function getFilteredFacilities() {
       if (!hasSvc) return false;
     }
     if (state.selectedTags.size > 0) {
-      const fTags = new Set([...(f.tags || []), ...getSpecialistTags(f)]);
+      const fTags = new Set([...(f.tags || []), ...getSpecialistTags(f), ...getConditionTags(f)]);
       const matchesAll = [...state.selectedTags].every((t) => fTags.has(t));
       if (!matchesAll) return false;
     }
@@ -375,12 +401,13 @@ function render() {
   cardsView.innerHTML = "";
   list.forEach((f) => {
     const isFav = state.favorites.has(f.resource_id);
-    const qi = f.quick_info || {};
     const serviceNames = f._normalizedServices || [];
     const serviceDisplayText = serviceNames.length > 0 ? serviceNames.join(" ／ ") : "サービス種別未設定";
-    const specialistTags = getSpecialistTags(f);
-    const featureTags = getFeatureTags(f, new Set(specialistTags));
-    const staffText = specialistTags.length > 0 ? specialistTags.join("・") : "—";
+    const conditionTags = getConditionTags(f);
+    const specialistTags = orderSpecialistTags(getSpecialistTags(f));
+    const featureTags = orderFeatureTags(
+      getFeatureTags(f, new Set(getSpecialistTags(f))).filter((t) => !conditionTags.includes(t))
+    );
     const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
 
     const card = document.createElement("article");
@@ -407,12 +434,9 @@ function render() {
               </div>`
             : ""
         }
-        <div class="quick-grid">
-          <div class="quick-item"><strong>送迎</strong>${escapeHtml(qi.transport || "—")}</div>
-          <div class="quick-item"><strong>車いす</strong>${escapeHtml(qi.wheelchair || "—")}</div>
-          <div class="quick-item"><strong>専門職</strong>${escapeHtml(staffText)}</div>
-        </div>
+        <span class="comment-heading">特徴</span>
         <div class="card-tags-row">
+          ${conditionTags.map((t) => `<span class="tag-pill tag-condition">${escapeHtml(t)}</span>`).join("")}
           ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
           ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
         </div>

@@ -197,23 +197,6 @@ h1 {
   line-height: 1.35;
 }
 
-.quick-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  margin-bottom: 8px;
-  padding: 8px;
-  border-radius: 10px;
-  background: #f8fafc;
-  font-size: calc(0.76rem * var(--font-scale));
-}
-
-.quick-item strong {
-  display: block;
-  color: var(--muted);
-  font-size: calc(0.68rem * var(--font-scale));
-}
-
 /* 事業所からのコメント：見出し付きで、3行まで入る枠にする。ない場合も3行分の高さを確保 */
 .card-comment {
   margin: 0 0 10px;
@@ -568,9 +551,14 @@ input[type="search"] {
   color: var(--primary);
 }
 
+/* サービス種類はカードの中で併設サービスより目立たせる */
 .service-names {
-  font-weight: 600;
-  color: var(--text);
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: calc(0.9rem * var(--font-scale));
 }
 
 /* B-2：タグがない場合も同じ高さの枠を確保する */
@@ -599,6 +587,14 @@ input[type="search"] {
   font-weight: 700;
 }
 
+/* 利用条件（送迎・車いす・土日祝）のタグ */
+.tag-condition {
+  background: #f0fdf4;
+  color: var(--primary);
+  border-color: #bbf7d0;
+  font-weight: 700;
+}
+
 /* 併設サービス：サービス種類の直下に、同じパターン（見出し＋並び）でボタンを置く */
 .related-line {
   align-items: center;
@@ -611,13 +607,13 @@ input[type="search"] {
 }
 
 .related-btn {
-  padding: 6px 10px;
+  padding: 4px 8px;
   border-radius: 999px;
-  border: 1px solid var(--primary);
+  border: 1px solid var(--border);
   background: var(--surface);
-  color: var(--primary);
-  font-size: calc(0.78rem * var(--font-scale));
-  font-weight: 600;
+  color: var(--muted);
+  font-size: calc(0.72rem * var(--font-scale));
+  font-weight: 500;
   cursor: pointer;
 }
 
