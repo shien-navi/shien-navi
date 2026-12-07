@@ -484,7 +484,7 @@ function relatedBtnLabel(current, rel) {
   if (sameType.length <= 1) return rel.service_type;
   const target = state.facilities.find((x) => x.resource_id === rel.resource_id);
   const addr = String((target && target.address) || "");
-  const m = addr.match(/(須磨区|長田区)(.*)/);
+  const m = addr.match(/(須磨区|長田区|兵庫区)(.*)/);
   const place = m ? m[1] + m[2].slice(0, 12).replace(/[^0-9]*$/, "") : "";
   return place ? `${rel.service_type}（${place}）` : rel.service_type;
 }
