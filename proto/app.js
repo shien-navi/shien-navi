@@ -683,6 +683,21 @@ function bindEvents() {
     document.getElementById("detailModal").classList.add("hidden");
   });
 
+  const openAboutBtn = document.getElementById("openAboutBtn");
+  if (openAboutBtn) {
+    openAboutBtn.addEventListener("click", () => {
+      document.getElementById("aboutModal").classList.remove("hidden");
+    });
+  }
+  document.getElementById("closeAboutBtn").addEventListener("click", () => {
+    document.getElementById("aboutModal").classList.add("hidden");
+  });
+  document.getElementById("aboutModal").addEventListener("click", (e) => {
+    if (e.target.id === "aboutModal") {
+      e.target.classList.add("hidden");
+    }
+  });
+
   document.getElementById("detailModal").addEventListener("click", (e) => {
     if (e.target.id === "detailModal") {
       e.target.classList.add("hidden");
