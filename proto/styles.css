@@ -162,7 +162,16 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
+  min-height: 24px;
+}
+
+/* B-4：住所は区バッジの次の行に固定し、全カードで並びをそろえる */
+.card-address-line {
+  margin: 0 0 6px;
+  font-size: calc(0.78rem * var(--font-scale));
+  color: var(--muted);
+  min-height: 1.25em;
 }
 
 .badge {
@@ -203,7 +212,7 @@ h1 {
   font-size: calc(0.68rem * var(--font-scale));
 }
 
-/* 2〜3行で要点が収まるコンパクト表示 */
+/* 2〜3行で要点が収まるコンパクト表示。B-2：紹介文がない場合も2行分の高さを確保 */
 .card-message {
   margin: 0 0 10px;
   font-size: calc(0.84rem * var(--font-scale));
@@ -212,6 +221,7 @@ h1 {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  min-height: 3em;
 }
 
 .card-actions {
@@ -233,7 +243,16 @@ h1 {
   font-size: calc(0.82rem * var(--font-scale));
   font-weight: 600;
   text-decoration: none;
+  text-align: center;
   cursor: pointer;
+}
+
+/* B-3：電話アイコンは絵文字でなくSVGにし、文字色（電話ボタンでは白）にそろえる */
+.btn-icon {
+  width: 1.05em;
+  height: 1.05em;
+  fill: currentColor;
+  flex-shrink: 0;
 }
 
 .action-call {
@@ -461,6 +480,19 @@ input[type="search"] {
   cursor: pointer;
 }
 
+/* B-1：スマホではタイトルと右ボタンを縦に積み、タイトルを圧迫しない */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header-actions {
+    flex-wrap: wrap;
+    margin-top: 6px;
+  }
+}
+
 /* PCレスポンシブ（1024px以上：左サイドバー＋2列グリッド） */
 @media (min-width: 1024px) {
   body {
@@ -527,11 +559,13 @@ input[type="search"] {
   color: var(--text);
 }
 
+/* B-2：タグがない場合も同じ高さの枠を確保する */
 .card-tags-row {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
   margin: 0 0 8px;
+  min-height: 24px;
 }
 
 .tag-pill {
@@ -551,18 +585,16 @@ input[type="search"] {
   font-weight: 700;
 }
 
-/* 同一事業所の他サービスリンク（related_services） */
+/* 同一事業所の他サービスリンク（related_services）
+   B-2：併設の有無にかかわらず、ラベルと枠を常時表示し、同じ大きさを確保する */
 .related-services {
   margin: 0 0 10px;
   padding: 8px 10px;
   border: 1px dashed var(--border);
   border-radius: 10px;
   background: #f0fdf4;
-}
-
-/* 併設がない事業所も同じ大きさの枠を確保する（A-2: 文言なしの空枠） */
-.related-empty {
-  min-height: 70px;
+  min-height: 78px;
+  box-sizing: border-box;
 }
 
 .related-label {

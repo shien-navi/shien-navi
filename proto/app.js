@@ -386,8 +386,8 @@ function render() {
       <div>
         <div class="card-top-badges">
           ${f.ward ? `<span class="badge">${escapeHtml(f.ward)}</span>` : ""}
-          ${f.address ? `<span class="card-address-inline">${escapeHtml(f.address)}</span>` : ""}
         </div>
+        <div class="card-address-line">${f.address ? escapeHtml(f.address) : ""}</div>
         <h3 class="card-title">${escapeHtml(f.name)}</h3>
         <div class="card-service-line">
           <span class="service-label">サービス種類</span>
@@ -398,14 +398,10 @@ function render() {
           <div class="quick-item"><strong>車いす</strong>${escapeHtml(qi.wheelchair || "—")}</div>
           <div class="quick-item"><strong>専門職</strong>${escapeHtml(staffText)}</div>
         </div>
-        ${
-          (specialistTags.length > 0 || featureTags.length > 0)
-            ? `<div class="card-tags-row">
-                ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
-                ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
-              </div>`
-            : ""
-        }
+        <div class="card-tags-row">
+          ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
+          ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
+        </div>
         <p class="card-message">${escapeHtml(f.message || "")}</p>
         ${
           Array.isArray(f.related_services) && f.related_services.length > 0
@@ -415,13 +411,16 @@ function render() {
                   ${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
                 </div>
               </div>`
-            : `<div class="related-services related-empty" aria-hidden="true"></div>`
+            : `<div class="related-services related-empty">
+                <span class="related-label">併設・同一事業所の他サービス</span>
+                <div class="related-buttons"></div>
+              </div>`
         }
       </div>
       <div class="card-actions">
         ${
           telHref
-            ? `<a href="${telHref}" class="action-btn action-call">📞 電話</a>`
+            ? `<a href="${telHref}" class="action-btn action-call"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>電話</a>`
             : `<button type="button" class="action-btn" disabled>電話なし</button>`
         }
         <button type="button" class="action-btn detail-trigger">詳細・地図</button>
@@ -514,7 +513,7 @@ function openDetailModal(f) {
   document.getElementById("modalBody").innerHTML = `
     <p>${escapeHtml(f.message || "")}</p>
     <div class="modal-actions-row">
-      ${telHref ? `<a href="${telHref}" class="action-btn action-call">📞 電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
+      ${telHref ? `<a href="${telHref}" class="action-btn action-call"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
       <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ</a>
       <a href="${buildStreetViewUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">👁 ストリートビュー</a>
       <a href="${buildLineShareUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">💬 LINE共有</a>
