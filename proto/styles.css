@@ -587,6 +587,14 @@ input[type="search"] {
   font-weight: 700;
 }
 
+/* ニーズが特に高い印（医療的ケア・重症心身障害）：先頭に、目立つ色で */
+.tag-need {
+  background: #fff1f2;
+  color: #be123c;
+  border-color: #fda4af;
+  font-weight: 700;
+}
+
 /* 利用条件（送迎・車いす・土日祝）のタグ */
 .tag-condition {
   background: #f0fdf4;

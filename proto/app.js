@@ -116,11 +116,11 @@ function orderSpecialistTags(tags) {
   return [...tags].sort((a, b) => rank(a) - rank(b));
 }
 
-const FEATURE_PRIORITY = ["医療的ケア", "重症心身障害"];
-function orderFeatureTags(tags) {
-  const head = FEATURE_PRIORITY.filter((t) => tags.includes(t));
-  const rest = tags.filter((t) => !FEATURE_PRIORITY.includes(t));
-  return [...head, ...rest];
+// ニーズが特に高い印（収載方針でも特別扱い）：タグの先頭に、目立つ色で置く
+const NEED_TAGS = ["医療的ケア", "重症心身障害"];
+function getNeedTags(f) {
+  const tags = new Set(f.tags || []);
+  return NEED_TAGS.filter((t) => tags.has(t));
 }
 
 // ---- 行政処分チェック ----
@@ -403,11 +403,11 @@ function render() {
     const isFav = state.favorites.has(f.resource_id);
     const serviceNames = f._normalizedServices || [];
     const serviceDisplayText = serviceNames.length > 0 ? serviceNames.join(" ／ ") : "サービス種別未設定";
+    const needTags = getNeedTags(f);
     const conditionTags = getConditionTags(f);
     const specialistTags = orderSpecialistTags(getSpecialistTags(f));
-    const featureTags = orderFeatureTags(
-      getFeatureTags(f, new Set(getSpecialistTags(f))).filter((t) => !conditionTags.includes(t))
-    );
+    const featureTags = getFeatureTags(f, new Set(getSpecialistTags(f)))
+      .filter((t) => !conditionTags.includes(t) && !needTags.includes(t));
     const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
 
     const card = document.createElement("article");
@@ -436,6 +436,7 @@ function render() {
         }
         <span class="comment-heading">特徴</span>
         <div class="card-tags-row">
+          ${needTags.map((t) => `<span class="tag-pill tag-need">${escapeHtml(t)}</span>`).join("")}
           ${conditionTags.map((t) => `<span class="tag-pill tag-condition">${escapeHtml(t)}</span>`).join("")}
           ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
           ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
