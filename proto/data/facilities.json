@@ -500,7 +500,21 @@
         "車いす対応"
       ],
       "url": "https://plast-project.jp/service/himitsukichi",
-      "ward": "兵庫区"
+      "ward": "兵庫区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plastkids_himitsukichi/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Plast%E3%83%97%E3%83%A9%E3%82%B9%E3%83%88%E6%83%B3%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%82%8B%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%81%A8%E7%9C%8B%E8%AD%B7-672313096201137/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@plast2346/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市兵庫区水木通4-2-22 第一金光ビル1階",
@@ -564,7 +578,21 @@
         "車いす対応"
       ],
       "url": "https://plast-project.jp/service/himitsukichi",
-      "ward": "兵庫区"
+      "ward": "兵庫区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plastkids_himitsukichi/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Plast%E3%83%97%E3%83%A9%E3%82%B9%E3%83%88%E6%83%B3%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%82%8B%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%81%A8%E7%9C%8B%E8%AD%B7-672313096201137/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@plast2346/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区水笠通一丁目1番21号",
@@ -928,7 +956,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "8140005019411",
-      "email": "kodomo.fukurou@gmail.com",
+      "email": "info@hyoufuku.main.jp",
       "facility_no": "2850600129",
       "fax": "078-798-7941",
       "geo": {
@@ -992,7 +1020,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "kodomo.fukurou@gmail.com",
+      "email": "info@hyoufuku.main.jp",
       "facility_no": "2850600129",
       "fax": "",
       "geo": {
@@ -2265,6 +2293,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/kobekeakea/"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/Y3J62xM"
         }
       ]
     },
@@ -2289,7 +2321,7 @@
         "sunday": "",
         "weekday": ""
       },
-      "message": "",
+      "message": "神戸市内でトップレベルの広さを誇る、放課後等デイサービス Hope Liveでは、新しくリフォームした綺麗な空間で、ベテランスタッフが温かくお子さまを迎えます。個性を伸ばすためのSST（ソーシャルスキルトレーニング）を活用した支援を行い、自己肯定感を高めることを大切にしています。また、学習支援だけでは得られない、生きていくための大切なスキルも訓練するなど、お子さまの成長を多角的にサポートする環境を整えています。",
       "name": "Hope Live",
       "official": {
         "corporation_no": "2140002025104",
@@ -2326,8 +2358,13 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/kobekeakea/"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/Y3J62xM"
         }
-      ]
+      ],
+      "message_source_note": "※このコメントは、Hope Live公式ホームページの紹介文をもとに作成したものです。"
     },
     {
       "address": "兵庫県神戸市長田区若松町3-1-1　フレールアスタ若松104",
@@ -5925,7 +5962,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、祝日、年末年始、お盆",
       "corporation_no": "7140002025479",
-      "email": "",
+      "email": "links-info@exe-group.com",
       "facility_no": "2850700226",
       "fax": "078-797-9118",
       "geo": {
@@ -5972,7 +6009,13 @@
       ],
       "url": "https://links.kyoiku-kukan-exe.jp",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/sodachinokuukanlinks/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区清水台一丁目8-5　グレーシィ須磨アルテピア1番街1Ｆ1号",
@@ -6100,7 +6143,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "9140003019437",
-      "email": "",
+      "email": "kobe01.granny@gmail.com",
       "facility_no": "2850700242",
       "fax": "078-600-0347",
       "geo": {
@@ -6154,8 +6197,18 @@
         "看護師",
         "重症心身障害"
       ],
-      "url": "http://www.grannykobe.wordpress.com",
-      "ward": "須磨区"
+      "url": "https://carekobe.wordpress.com/",
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/granny_kobe01/"
+        },
+        {
+          "type": "TikTok",
+          "url": "https://www.tiktok.com/@kobe_granny01"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区南落合1丁目19-6",
@@ -6163,7 +6216,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "9140003019437",
-      "email": "",
+      "email": "kobe01.granny@gmail.com",
       "facility_no": "2850700242",
       "fax": "078-600-0347",
       "geo": {
@@ -6217,8 +6270,18 @@
         "看護師",
         "重症心身障害"
       ],
-      "url": "http://www.grannykobe.wordpress.com",
-      "ward": "須磨区"
+      "url": "https://carekobe.wordpress.com/",
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/granny_kobe01/"
+        },
+        {
+          "type": "TikTok",
+          "url": "https://www.tiktok.com/@kobe_granny01"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区須磨寺町4-3-28",
@@ -7231,7 +7294,7 @@
       "category": "児童福祉",
       "closed_days": "祝日・土曜日・日曜日",
       "corporation_no": "4140001094321",
-      "email": "",
+      "email": "info@milky-day.jp",
       "facility_no": "2850700598",
       "fax": "078-794-3213",
       "geo": {
@@ -7278,7 +7341,13 @@
       ],
       "url": "http://milky-day.jp",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/hokagodaymilky/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区北落合６丁目１−２フォーラム城ケ岡１番館１階",
