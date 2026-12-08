@@ -541,7 +541,7 @@ function openDetailModal(f) {
   ].filter(([, v]) => v).map(([k, v]) => `${k} ${v}`).join(" / ");
   document.getElementById("modalBody").innerHTML = `
     <p>${escapeHtml(f.message || "")}</p>
-    ${f.message_source === "wam" ? `<p class="message-source-note">※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。</p>` : ""}
+    ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
     <div class="modal-actions-row">
       ${telHref ? `<a href="${telHref}" class="action-btn action-call"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
       <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ</a>
