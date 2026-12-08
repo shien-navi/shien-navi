@@ -10484,7 +10484,7 @@
     "holiday": ""
    },
    "closed_days": "",
-   "message": "保育所等の「すこやか保育」（障害のある子どもの保育サポート）の相談窓口。北須磨支所のこども福祉担当は支所4階（078-793-1212）。",
+   "message": "保育所等の「すこやか保育」（障害のある子どもの保育サポート）の相談窓口。",
    "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
    "tags": [
     "相談・申請（行政）",
@@ -12221,6 +12221,61 @@
     "特別支援学校",
     "分教室",
     "院内学級"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-037",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "北須磨支所 保健福祉課 こども福祉担当",
+   "service_type": "相談・申請（行政）",
+   "services": [
+    "相談・申請（行政）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル4階",
+   "phone": "078-793-1212",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.678098,
+    "lng": 135.09318,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "保育所等の「すこやか保育」（障害のある子どもの保育サポート）の相談窓口。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・申請（行政）",
+    "すこやか保育",
+    "保育相談"
    ],
    "quick_info": {
     "staff": "",
