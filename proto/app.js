@@ -15,7 +15,8 @@ const SERVICE_LABEL_MAP = {
   "放課後等デイサービス": "放課後等デイサービス",
   "居宅訪問型児童発達支援": "居宅訪問型児童発達支援",
   "保育所等訪問": "保育所等訪問支援",
-  "保育所等訪問支援": "保育所等訪問支援"
+  "保育所等訪問支援": "保育所等訪問支援",
+  "障害児相談支援": "障害児相談支援"
 };
 
 const SPECIALIST_KEYWORDS = [
@@ -117,7 +118,7 @@ function orderSpecialistTags(tags) {
 }
 
 // ニーズが特に高い印（収載方針でも特別扱い）：タグの先頭に、目立つ色で置く
-const NEED_TAGS = ["医療的ケア", "重症心身障害"];
+const NEED_TAGS = ["医療的ケア", "重症心身障害", "医療的ケア児等コーディネーター配置"];
 function getNeedTags(f) {
   const tags = new Set(f.tags || []);
   return NEED_TAGS.filter((t) => tags.has(t));
@@ -434,6 +435,15 @@ function render() {
               </div>`
             : ""
         }
+        ${
+          f.service_type === "障害児相談支援"
+            ? `<div class="card-service-line acceptance-line">
+                <span class="service-label">受け入れ状況</span>
+                <span class="acceptance-pill ${f.acceptance && f.acceptance.status === "可能" ? "acc-ok" : f.acceptance && f.acceptance.status === "要相談" ? "acc-consult" : f.acceptance && f.acceptance.status === "困難" ? "acc-hard" : "acc-unknown"}">${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}</span>
+                <span class="acceptance-asof">（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点）</span>
+              </div>`
+            : ""
+        }
         <span class="comment-heading">特徴</span>
         <div class="card-tags-row">
           ${needTags.map((t) => `<span class="tag-pill tag-need">${escapeHtml(t)}</span>`).join("")}
@@ -557,11 +567,18 @@ function openDetailModal(f) {
       ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
       ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
-      <dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
-      <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>
+      ${
+        f.service_type === "障害児相談支援"
+          ? `<dt>受け入れ状況</dt><dd>${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点・神戸市公表一覧）${f.acceptance && f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>
+      <dt>対象エリア</dt><dd>${escapeHtml(((f.soudan_detail || {}).service_areas || []).join("、") || "—")}</dd>
+      <dt>相談支援専門員</dt><dd>${escapeHtml((f.soudan_detail || {}).staff_count != null ? String((f.soudan_detail || {}).staff_count) + "人" : "—")}</dd>
+      ${(f.soudan_detail || {}).business_hours_text ? `<dt>営業時間</dt><dd>${escapeHtml((f.soudan_detail || {}).business_hours_text)}</dd>` : ""}`
+          : `<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
+      <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>`
+      }
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
-      <dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
-      <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>
+      ${f.service_type === "障害児相談支援" ? "" : `<dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
+      <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>`}
       <dt>タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
       ${
         Array.isArray(f.related_services) && f.related_services.length > 0

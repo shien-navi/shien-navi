@@ -733,3 +733,10 @@ html {
 #appView {
   scroll-margin-top: 8px;
 }
+
+.acceptance-pill { display:inline-block; padding:1px 10px; border-radius:999px; font-weight:700; font-size:.92em; }
+.acceptance-pill.acc-ok { background:#e2f3e5; color:#146c2e; }
+.acceptance-pill.acc-consult { background:#fdf0d5; color:#8a5a00; }
+.acceptance-pill.acc-hard { background:#f3e2e2; color:#8a2b2b; }
+.acceptance-pill.acc-unknown { background:#eee; color:#666; }
+.acceptance-asof { color:#666; font-size:.85em; }
