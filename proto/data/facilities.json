@@ -928,7 +928,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "8140005019411",
-      "email": "",
+      "email": "kodomo.fukurou@gmail.com",
       "facility_no": "2850600129",
       "fax": "078-798-7941",
       "geo": {
@@ -977,8 +977,14 @@
         "保育所等訪問",
         "放課後等デイ"
       ],
-      "url": "http://hyoufuku.main.jp/houjin/",
-      "ward": "長田区"
+      "url": "https://hyoufuku.main.jp/index.html",
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/fukurou.2004"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区神楽町5丁目3番14-1号",
@@ -986,7 +992,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "",
+      "email": "kodomo.fukurou@gmail.com",
       "facility_no": "2850600129",
       "fax": "",
       "geo": {
@@ -1002,7 +1008,7 @@
         "weekday": ""
       },
       "message": "手話など視覚的コミュニケーションを軸とした支援を大切に、ひとり一人が安心して成長できる居場所づくりを目指します",
-      "name": "ふくろうっこ",
+      "name": "多機能型神戸長田ふくろうの杜　ふくろうっこプラス",
       "official": {
         "corporation_no": null,
         "wam_no": "2850600129",
@@ -1035,8 +1041,14 @@
         "保育所等訪問",
         "放課後等デイ"
       ],
-      "url": "",
-      "ward": "長田区"
+      "url": "https://hyoufuku.main.jp/index.html",
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/fukurou.2004"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区大橋町５丁目３番１アスタプラザイースト地下１階010号",
@@ -1044,7 +1056,7 @@
       "category": "児童福祉",
       "closed_days": "土曜日、日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
-      "email": "",
+      "email": "emma02012021@gmail.com",
       "facility_no": "2850600137",
       "fax": "078-798-5628",
       "geo": {
@@ -1113,7 +1125,7 @@
       "category": "児童福祉",
       "closed_days": "土曜日、日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
-      "email": "",
+      "email": "emma02012021@gmail.com",
       "facility_no": "2850600137",
       "fax": "078-798-5628",
       "geo": {
@@ -1228,7 +1240,7 @@
         "児童指導員",
         "送迎あり"
       ],
-      "url": "",
+      "url": "https://ippo-kobe.jp/",
       "ward": "長田区",
       "related_services": [],
       "sns": [
@@ -1252,7 +1264,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日　お盆　年末年始",
       "corporation_no": "6140001115975",
-      "email": "",
+      "email": "fam.ryouiku@gmail.com",
       "facility_no": "2850600160",
       "fax": "078-754-5319",
       "geo": {
@@ -1315,7 +1327,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、お盆、年末年始",
       "corporation_no": "6140001115975",
-      "email": "",
+      "email": "fam.ryouiku@gmail.com",
       "facility_no": "2850600160",
       "fax": "078-754-5319",
       "geo": {
@@ -1421,7 +1433,7 @@
         "放課後等デイ",
         "運動療育"
       ],
-      "url": "",
+      "url": "https://ippo-kobe.jp/",
       "ward": "長田区",
       "related_services": [],
       "sns": [
@@ -1602,7 +1614,7 @@
       "tags": [
         "保育所等訪問"
       ],
-      "url": "",
+      "url": "https://co-workthrough.com/",
       "ward": "長田区",
       "related_services": []
     },
@@ -1864,7 +1876,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "7140001096546",
-      "email": "",
+      "email": "irodoriplast@gmail.com",
       "facility_no": "2850600269",
       "fax": "078-641-0270",
       "geo": {
@@ -1918,7 +1930,21 @@
         "重症心身障害"
       ],
       "url": "https://plast-project.jp/",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plast.project/"
+        },
+        {
+          "type": "note",
+          "url": "https://note.com/plast"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@plast2346/featured"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区細田町1-4-17",
@@ -1926,7 +1952,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "7140001096546",
-      "email": "",
+      "email": "irodoriplast@gmail.com",
       "facility_no": "2850600269",
       "fax": "078-641-0270",
       "geo": {
@@ -1980,7 +2006,21 @@
         "重症心身障害"
       ],
       "url": "https://plast-project.jp/",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plast.project/"
+        },
+        {
+          "type": "note",
+          "url": "https://note.com/plast"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@plast2346/featured"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区西尻池町1丁目2-23暁星あかつきビル4F",
@@ -2104,7 +2144,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、月曜日",
       "corporation_no": "8080401001549",
-      "email": "",
+      "email": "shinnagata@copel.info",
       "facility_no": "2850600293",
       "fax": "078-798-7946",
       "geo": {
@@ -2173,7 +2213,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "2140002025104",
-      "email": "",
+      "email": "kobekea@qc4.so-net.ne.jp",
       "facility_no": "2850600319",
       "fax": "078-671-9112",
       "geo": {
@@ -2188,7 +2228,7 @@
         "sunday": "",
         "weekday": ""
       },
-      "message": "",
+      "message": "お子さまの成長を家族と共に見守り、一人ひとりの個性や成長スピードに合わせた療育プログラムを提供しています。少人数制のリラックスできる環境で、安心して過ごせる場を大切にしています。毎日異なる日替わりプログラムや、土曜日のSST（ソーシャルスキルトレーニング）では、野外活動や調理実習などを通じて実践的な学びを支援。新しく整った設備のもと、お子さまが「第2のおうち」のように安心して成長できるようサポートします。また、安全な送迎サービスもご利用いただけます。",
       "name": "Hope Live Little",
       "official": {
         "corporation_no": "2140002025104",
@@ -2220,7 +2260,13 @@
       },
       "tags": [],
       "url": "https://kea-ace.com/",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobekeakea/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区東尻池町1丁目3-2-201",
@@ -2228,7 +2274,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "2140002025104",
-      "email": "",
+      "email": "kobekea@qc4.so-net.ne.jp",
       "facility_no": "2850600319",
       "fax": "078-671-9112",
       "geo": {
@@ -2275,7 +2321,13 @@
       },
       "tags": [],
       "url": "https://kea-ace.com/",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobekeakea/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区若松町3-1-1　フレールアスタ若松104",
@@ -2283,7 +2335,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日・祝日",
       "corporation_no": "9140001135913",
-      "email": "",
+      "email": "kanshin2024@gmail.com",
       "facility_no": "2850600335",
       "fax": "",
       "geo": {
@@ -2349,7 +2401,7 @@
       "category": "児童福祉",
       "closed_days": "日・祝、12月29日から翌1月3日を除く",
       "corporation_no": "6140005002261",
-      "email": "",
+      "email": "kirin@chikata.ed.jp",
       "facility_no": "2850600343",
       "fax": "078-611-7931",
       "geo": {
@@ -2408,7 +2460,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "6140005002261",
-      "email": "",
+      "email": "kirin@chikata.ed.jp",
       "facility_no": "2850600343",
       "fax": "078-611-7931",
       "geo": {
@@ -2467,7 +2519,7 @@
       "category": "児童福祉",
       "closed_days": "日・祝",
       "corporation_no": "1140003012861",
-      "email": "",
+      "email": "skykids.shinnagata@gmail.com",
       "facility_no": "2850600350",
       "fax": "078-778-8018",
       "geo": {
@@ -2580,6 +2632,14 @@
           "type": "LINE公式",
           "url": "",
           "label": "@401zmxiy"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/wavycrayon/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@最強の療育法くれよん方式"
         }
       ]
     },
@@ -2647,6 +2707,14 @@
           "type": "LINE公式",
           "url": "",
           "label": "@401zmxiy"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/wavycrayon/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@最強の療育法くれよん方式"
         }
       ]
     },
@@ -2697,7 +2765,7 @@
       "tags": [
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "https://www.shinryoku.or.jp/index.html",
       "ward": "長田区",
       "related_services": []
     },
@@ -2707,7 +2775,7 @@
       "category": "児童福祉",
       "closed_days": "土曜　日曜　祝日",
       "corporation_no": "1140005003834",
-      "email": "",
+      "email": "korisu.withus@gmail.com",
       "facility_no": "2850600384",
       "fax": "078-642-0788",
       "geo": {
@@ -2769,7 +2837,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "7140005005271",
-      "email": "",
+      "email": "treppen@npo-treppen.com",
       "facility_no": "2850600525",
       "fax": "078-647-7859",
       "geo": {
@@ -2824,7 +2892,7 @@
       "category": "児童福祉",
       "closed_days": "日曜、祝日（8/11〜8/15）（12/29〜翌1/4）",
       "corporation_no": "7140005004637",
-      "email": "",
+      "email": "wadati@abeam.ocn.ne.jp",
       "facility_no": "2850600533",
       "fax": "078-579-8311",
       "geo": {
@@ -2937,7 +3005,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "1140005020961",
-      "email": "",
+      "email": "kogumakoguma@gaia.eonet.ne.jp",
       "facility_no": "2850600624",
       "fax": "078-647-7718",
       "geo": {
@@ -3175,7 +3243,7 @@
       "category": "児童福祉",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
-      "email": "",
+      "email": "pitagora.kobe@gmail.com",
       "facility_no": "2850600707",
       "fax": "078-330-3639",
       "geo": {
@@ -3239,7 +3307,7 @@
       "category": "児童福祉",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
-      "email": "",
+      "email": "pitagora.kobe@gmail.com",
       "facility_no": "2850600707",
       "fax": "078-330-3639",
       "geo": {
@@ -3420,7 +3488,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
-      "email": "",
+      "email": "info@epoch-life.co.jp",
       "facility_no": "2850600780",
       "fax": "078-742-7082",
       "geo": {
@@ -3488,7 +3556,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
-      "email": "",
+      "email": "info@epoch-life.co.jp",
       "facility_no": "2850600780",
       "fax": "078-742-7082",
       "geo": {
@@ -3611,7 +3679,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日・お盆・年末年始",
       "corporation_no": "5140003012040",
-      "email": "",
+      "email": "nagatasuma.with@gmail.com",
       "facility_no": "2850600806",
       "fax": "078-742-6449",
       "geo": {
@@ -3749,7 +3817,7 @@
       "category": "児童福祉",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
-      "email": "",
+      "email": "suma.pitagora@gmail.com",
       "facility_no": "2850700010",
       "fax": "078-330-3639",
       "geo": {
@@ -3812,7 +3880,7 @@
       "category": "児童福祉",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
-      "email": "",
+      "email": "suma.pitagora@gmail.com",
       "facility_no": "2850700010",
       "fax": "078-330-3639",
       "geo": {
