@@ -213,7 +213,7 @@
       "official": {
         "corporation_no": "9000020281000",
         "wam_no": "2850600012",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000823&facilityNumber=2850600012&bunjoNumber=000000&serviceType=67&serviceSubNumber=E0000130130"
       },
       "phone": "078-646-5293",
       "quick_info": {
@@ -236,7 +236,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問",
@@ -336,7 +336,7 @@
       "official": {
         "corporation_no": "9000020281000",
         "wam_no": "2850600020",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000824&facilityNumber=2850600020&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130132"
       },
       "phone": "078-646-5295",
       "quick_info": {
@@ -364,7 +364,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問",
@@ -400,7 +400,7 @@
       "official": {
         "corporation_no": "9000020281000",
         "wam_no": "2850600020",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000824&facilityNumber=2850600020&bunjoNumber=000000&serviceType=67&serviceSubNumber=E0000130131"
       },
       "phone": "078-646-5295",
       "quick_info": {
@@ -428,7 +428,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問",
@@ -466,7 +466,7 @@
       "official": {
         "corporation_no": "7140001096546",
         "wam_no": "2850500303",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000008&facilityNumber=2850500303&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000154639"
       },
       "phone": "078-958-9211",
       "quick_info": {
@@ -530,7 +530,7 @@
       "official": {
         "corporation_no": "7140001096546",
         "wam_no": "2850500303",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000008&facilityNumber=2850500303&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000154641"
       },
       "phone": "078-958-9211",
       "quick_info": {
@@ -592,7 +592,7 @@
       "official": {
         "corporation_no": "1140003012861",
         "wam_no": "2850600061",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000010&facilityNumber=2850600061&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000023580"
       },
       "phone": "078-641-7810",
       "quick_info": {
@@ -649,7 +649,7 @@
       "official": {
         "corporation_no": "1140003013538",
         "wam_no": "2850600079",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000013&facilityNumber=2850600079&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000028714"
       },
       "phone": "078-786-3535",
       "quick_info": {
@@ -702,7 +702,7 @@
       "official": {
         "corporation_no": "4140005022501",
         "wam_no": "2850600087",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000775&facilityNumber=2850600087&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000029555"
       },
       "phone": "078-647-6680",
       "quick_info": {
@@ -718,7 +718,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "PT",
@@ -769,7 +769,7 @@
       "official": {
         "corporation_no": "6140002022956",
         "wam_no": "2850600103",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000623&facilityNumber=2850600103&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000039335"
       },
       "phone": "078-786-3255",
       "quick_info": {
@@ -948,7 +948,7 @@
       "official": {
         "corporation_no": "8140005019411",
         "wam_no": "2850600129",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000731&facilityNumber=2850600129&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000052726"
       },
       "phone": "078-798-7940",
       "quick_info": {
@@ -971,7 +971,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問",
@@ -1202,7 +1202,7 @@
       "official": {
         "corporation_no": "4140005022501",
         "wam_no": "2850600145",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000775&facilityNumber=2850600145&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000056277"
       },
       "phone": "078-747-0606",
       "quick_info": {
@@ -1398,7 +1398,7 @@
       "official": {
         "corporation_no": "4140005022501",
         "wam_no": "2850600194",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000775&facilityNumber=2850600194&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000095654"
       },
       "phone": "078-754-7991",
       "quick_info": {
@@ -1465,7 +1465,7 @@
       "official": {
         "corporation_no": "8140003018902",
         "wam_no": "2850600210",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2811000000094&facilityNumber=2850600210&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000101000"
       },
       "phone": "078-754-9311",
       "quick_info": {
@@ -1488,7 +1488,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "児童発達支援",
@@ -1523,7 +1523,7 @@
       "official": {
         "corporation_no": "8140003018902",
         "wam_no": "2850600210",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2811000000094&facilityNumber=2850600210&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000101003"
       },
       "phone": "078-754-9311",
       "quick_info": {
@@ -1546,7 +1546,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "児童発達支援",
@@ -1581,7 +1581,7 @@
       "official": {
         "corporation_no": "3140005025918",
         "wam_no": "2850600236",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000051&facilityNumber=2850600236&bunjoNumber=000000&serviceType=67&serviceSubNumber=A0000111855"
       },
       "phone": "078-611-8030",
       "quick_info": {
@@ -1597,7 +1597,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問"
@@ -2008,7 +2008,7 @@
       "official": {
         "corporation_no": "7370001013965",
         "wam_no": "2850600285",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000258&facilityNumber=2850600285&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000126606"
       },
       "phone": "078-646-3706",
       "quick_info": {
@@ -2031,7 +2031,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問",
@@ -2066,7 +2066,7 @@
       "official": {
         "corporation_no": "7370001013965",
         "wam_no": "2850600285",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000258&facilityNumber=2850600285&bunjoNumber=000000&serviceType=67&serviceSubNumber=A0000126607"
       },
       "phone": "078-646-3706",
       "quick_info": {
@@ -2089,7 +2089,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "保育所等訪問",
@@ -2124,7 +2124,7 @@
       "official": {
         "corporation_no": "8080401001549",
         "wam_no": "2850600293",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2213800000032&facilityNumber=2850600293&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000128851"
       },
       "phone": "078-798-7945",
       "quick_info": {
@@ -2140,7 +2140,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "児童発達支援"
@@ -2303,7 +2303,7 @@
       "official": {
         "corporation_no": "9140001135913",
         "wam_no": "2850600335",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000060&facilityNumber=2850600335&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000170552"
       },
       "phone": "090-9677-7180",
       "quick_info": {
@@ -2487,7 +2487,7 @@
       "official": {
         "corporation_no": "1140003012861",
         "wam_no": "2850600350",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000010&facilityNumber=2850600350&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000170192"
       },
       "phone": "078-274-2787",
       "quick_info": {
@@ -2676,7 +2676,7 @@
       "official": {
         "corporation_no": "4140005002354",
         "wam_no": "2850600376",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000376&facilityNumber=2850600376&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000172327"
       },
       "phone": "078-515-5256",
       "quick_info": {
@@ -2728,7 +2728,7 @@
       "official": {
         "corporation_no": "1140005003834",
         "wam_no": "2850600384",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000425&facilityNumber=2850600384&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000172490"
       },
       "phone": "078-642-0799",
       "quick_info": {
@@ -2789,7 +2789,7 @@
       "official": {
         "corporation_no": "7140005005271",
         "wam_no": "2850600525",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000837&facilityNumber=2850600525&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130133"
       },
       "phone": "078-647-7809",
       "quick_info": {
@@ -2846,7 +2846,7 @@
       "official": {
         "corporation_no": "7140005004637",
         "wam_no": "2850600533",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000514&facilityNumber=2850600533&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130134"
       },
       "phone": "078-579-8310",
       "quick_info": {
@@ -2903,7 +2903,7 @@
       "official": {
         "corporation_no": "2140001088944",
         "wam_no": "2850600566",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000781&facilityNumber=2850600566&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130137"
       },
       "phone": "078-797-5933",
       "quick_info": {
@@ -2959,7 +2959,7 @@
       "official": {
         "corporation_no": "1140005020961",
         "wam_no": "2850600624",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000445&facilityNumber=2850600624&bunjoNumber=000000&serviceType=63&serviceSubNumber=E0000130144"
       },
       "phone": "078-642-9067",
       "quick_info": {
@@ -3015,7 +3015,7 @@
       "official": {
         "corporation_no": "9140005005311",
         "wam_no": "2850600657",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000430&facilityNumber=2850600657&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130147"
       },
       "phone": "078-766-5132",
       "quick_info": {
@@ -3070,7 +3070,7 @@
       "official": {
         "corporation_no": "4140005022501",
         "wam_no": "2850600665",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000775&facilityNumber=2850600665&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130148"
       },
       "phone": "078-642-1666",
       "quick_info": {
@@ -3142,7 +3142,7 @@
       "official": {
         "corporation_no": "2140001088944",
         "wam_no": "2850600673",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000781&facilityNumber=2850600673&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130149"
       },
       "phone": "078-691-2121",
       "quick_info": {
@@ -3325,7 +3325,7 @@
       "official": {
         "corporation_no": "2140001088944",
         "wam_no": "2850600749",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000781&facilityNumber=2850600749&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130156"
       },
       "phone": "078-611-1515",
       "quick_info": {
@@ -3380,7 +3380,7 @@
       "official": {
         "corporation_no": "6140002022956",
         "wam_no": "2850600764",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000623&facilityNumber=2850600764&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130158"
       },
       "phone": "078-621-4838",
       "quick_info": {
@@ -3578,7 +3578,7 @@
       "official": {
         "corporation_no": "2140005021439",
         "wam_no": "2850600798",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000829&facilityNumber=2850600798&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130162"
       },
       "phone": "078-754-5641",
       "quick_info": {
@@ -3631,7 +3631,7 @@
       "official": {
         "corporation_no": "5140003012040",
         "wam_no": "2850600806",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000809&facilityNumber=2850600806&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130163"
       },
       "phone": "078-742-6441",
       "quick_info": {
@@ -3706,7 +3706,7 @@
       "official": {
         "corporation_no": "1140003012341",
         "wam_no": "2850600814",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000816&facilityNumber=2850600814&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130164"
       },
       "phone": "078-747-0822",
       "quick_info": {
@@ -3895,7 +3895,7 @@
       "official": {
         "corporation_no": "2140001113116",
         "wam_no": "2850700028",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000008&facilityNumber=2850700028&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000035185"
       },
       "phone": "078-739-7575",
       "quick_info": {
@@ -3918,7 +3918,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "児童発達支援",
@@ -4011,7 +4011,7 @@
       "official": {
         "corporation_no": "7140005002311",
         "wam_no": "2850700036",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000014&facilityNumber=2850700036&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000045922"
       },
       "phone": "078-795-5050",
       "quick_info": {
@@ -4027,7 +4027,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "児童発達支援",
@@ -4195,7 +4195,7 @@
       "official": {
         "corporation_no": "4140005002321",
         "wam_no": "2850700051",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000343&facilityNumber=2850700051&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000048732"
       },
       "phone": "078-795-9045",
       "quick_info": {
@@ -4250,7 +4250,7 @@
       "official": {
         "corporation_no": "3140001027133",
         "wam_no": "2850700069",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000790&facilityNumber=2850700069&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000165200"
       },
       "phone": "078-739-1414",
       "quick_info": {
@@ -4278,7 +4278,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "OT",
@@ -4330,7 +4330,7 @@
       "official": {
         "corporation_no": "3140001027133",
         "wam_no": "2850700069",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000790&facilityNumber=2850700069&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000165201"
       },
       "phone": "078-739-1414",
       "quick_info": {
@@ -4358,7 +4358,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "OT",
@@ -4410,7 +4410,7 @@
       "official": {
         "corporation_no": "3140001027133",
         "wam_no": "2850700069",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000790&facilityNumber=2850700069&bunjoNumber=000000&serviceType=67&serviceSubNumber=A0000165202"
       },
       "phone": "078-739-1414",
       "quick_info": {
@@ -4438,7 +4438,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "OT",
@@ -4628,7 +4628,7 @@
       "official": {
         "corporation_no": "1140003015625",
         "wam_no": "2850700085",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000021&facilityNumber=2850700085&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000059722"
       },
       "phone": "078-795-1123",
       "quick_info": {
@@ -4683,7 +4683,7 @@
       "official": {
         "corporation_no": "5140002024648",
         "wam_no": "2850700093",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000022&facilityNumber=2850700093&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000063417"
       },
       "phone": "078-798-5260",
       "quick_info": {
@@ -5060,7 +5060,7 @@
       "official": {
         "corporation_no": "3140001027133",
         "wam_no": "2850700127",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000790&facilityNumber=2850700127&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000165197"
       },
       "phone": "078-739-0175",
       "quick_info": {
@@ -5083,7 +5083,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "OT",
@@ -5136,7 +5136,7 @@
       "official": {
         "corporation_no": "3140001027133",
         "wam_no": "2850700127",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000790&facilityNumber=2850700127&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000165198"
       },
       "phone": "078-739-0175",
       "quick_info": {
@@ -5159,7 +5159,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "OT",
@@ -5350,7 +5350,7 @@
       "official": {
         "corporation_no": "9140001027037",
         "wam_no": "2850700143",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000030&facilityNumber=2850700143&bunjoNumber=000000&serviceType=67&serviceSubNumber=A0000086096"
       },
       "phone": "078-795-4108",
       "quick_info": {
@@ -5648,7 +5648,7 @@
       "official": {
         "corporation_no": "4140005022501",
         "wam_no": "2850700176",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000775&facilityNumber=2850700176&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000095537"
       },
       "phone": "078-742-9650",
       "quick_info": {
@@ -5717,7 +5717,7 @@
       "official": {
         "corporation_no": "2140001087104",
         "wam_no": "2850700184",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810800000080&facilityNumber=2850700184&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000127470"
       },
       "phone": "078-797-5655",
       "quick_info": {
@@ -5769,7 +5769,7 @@
       "official": {
         "corporation_no": "1140001023225",
         "wam_no": "2850700200",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000035&facilityNumber=2850700200&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000102545"
       },
       "phone": "078-735-3533",
       "quick_info": {
@@ -5825,7 +5825,7 @@
       "official": {
         "corporation_no": "9140003015956",
         "wam_no": "2850700218",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000028&facilityNumber=2850700218&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000108289"
       },
       "phone": "078-742-9792",
       "quick_info": {
@@ -5877,7 +5877,7 @@
       "official": {
         "corporation_no": "7140002025479",
         "wam_no": "2850700226",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000844&facilityNumber=2850700226&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000119535"
       },
       "phone": "078-793-8999",
       "quick_info": {
@@ -5932,7 +5932,7 @@
       "official": {
         "corporation_no": "3140001104840",
         "wam_no": "2850700234",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000797&facilityNumber=2850700234&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000125935"
       },
       "phone": "078-742-9828",
       "quick_info": {
@@ -5955,7 +5955,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "PT",
@@ -5992,7 +5992,7 @@
       "official": {
         "corporation_no": "3140001104840",
         "wam_no": "2850700234",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000797&facilityNumber=2850700234&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000125936"
       },
       "phone": "078-742-9828",
       "quick_info": {
@@ -6015,7 +6015,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "PT",
@@ -6308,7 +6308,7 @@
       "official": {
         "corporation_no": "2140001099479",
         "wam_no": "2850700275",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000677&facilityNumber=2850700275&bunjoNumber=000000&serviceType=65&serviceSubNumber=A0000136332"
       },
       "phone": "078-754-6609",
       "quick_info": {
@@ -6755,7 +6755,7 @@
       "official": {
         "corporation_no": "9140002009389",
         "wam_no": "2850700523",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000738&facilityNumber=2850700523&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130165"
       },
       "phone": "078-795-7786",
       "quick_info": {
@@ -6940,7 +6940,7 @@
       "official": {
         "corporation_no": "6140005021170",
         "wam_no": "2850700556",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000838&facilityNumber=2850700556&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130168"
       },
       "phone": "078-735-3536",
       "quick_info": {
@@ -7131,7 +7131,7 @@
       "official": {
         "corporation_no": "9140002009389",
         "wam_no": "2850700580",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000738&facilityNumber=2850700580&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130173"
       },
       "phone": "078-754-5097",
       "quick_info": {
@@ -7183,7 +7183,7 @@
       "official": {
         "corporation_no": "4140001094321",
         "wam_no": "2850700598",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000786&facilityNumber=2850700598&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130174"
       },
       "phone": "078-794-3212",
       "quick_info": {
@@ -7238,7 +7238,7 @@
       "official": {
         "corporation_no": "8140001032252",
         "wam_no": "2850700606",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000789&facilityNumber=2850700606&bunjoNumber=000000&serviceType=63&serviceSubNumber=E0000130175"
       },
       "phone": "078-791-2228",
       "quick_info": {
@@ -7261,7 +7261,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "個別療育",
@@ -7298,7 +7298,7 @@
       "official": {
         "corporation_no": "8140001032252",
         "wam_no": "2850700606",
-        "wam_url": ""
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000789&facilityNumber=2850700606&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130176"
       },
       "phone": "078-791-6760",
       "quick_info": {
@@ -7321,7 +7321,7 @@
         "mymap": false,
         "source": "merged",
         "status": "active",
-        "wam": false
+        "wam": true
       },
       "tags": [
         "個別療育",
@@ -7473,7 +7473,7 @@
       "official": {
         "corporation_no": "4140005022501",
         "wam_no": "2850700705",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000775&facilityNumber=2850700705&bunjoNumber=000000&serviceType=65&serviceSubNumber=E0000130184"
       },
       "phone": "078-732-1990",
       "quick_info": {
@@ -7541,7 +7541,7 @@
       "official": {
         "corporation_no": "8010405003688",
         "wam_no": "2850700739",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP000100E12.do"
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810700000004&facilityNumber=2850700739&bunjoNumber=000000&serviceType=63&serviceSubNumber=A0000013744"
       },
       "phone": "078-791-3570",
       "quick_info": {
