@@ -16,7 +16,14 @@ const SERVICE_LABEL_MAP = {
   "居宅訪問型児童発達支援": "居宅訪問型児童発達支援",
   "保育所等訪問": "保育所等訪問支援",
   "保育所等訪問支援": "保育所等訪問支援",
-  "障害児相談支援": "障害児相談支援"
+  "障害児相談支援": "障害児相談支援",
+  "障害児入所支援": "障害児入所支援",
+  "医療型障害児入所支援": "医療型障害児入所支援",
+  "相談・申請（行政）": "相談・申請（行政）",
+  "相談・判定（行政）": "相談・判定（行政）",
+  "相談（公的機関）": "相談（公的機関）",
+  "教育（学校・相談）": "教育（学校・相談）",
+  "居場所（地域の場）": "居場所（地域の場）"
 };
 
 const SPECIALIST_KEYWORDS = [
@@ -568,7 +575,9 @@ function openDetailModal(f) {
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
       ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
       ${
-        f.service_type === "障害児相談支援"
+        !["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援"].includes(f.service_type)
+          ? ""
+          : f.service_type === "障害児相談支援"
           ? `<dt>受け入れ状況</dt><dd>${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点・神戸市公表一覧）${f.acceptance && f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>
       <dt>対象エリア</dt><dd>${escapeHtml(((f.soudan_detail || {}).service_areas || []).join("、") || "—")}</dd>
       <dt>相談支援専門員</dt><dd>${escapeHtml((f.soudan_detail || {}).staff_count != null ? String((f.soudan_detail || {}).staff_count) + "人" : "—")}</dd>
@@ -577,7 +586,7 @@ function openDetailModal(f) {
       <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>`
       }
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
-      ${f.service_type === "障害児相談支援" ? "" : `<dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
+      ${!["児童発達支援", "放課後等デイサービス", "保育所等訪問支援"].includes(f.service_type) ? "" : `<dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
       <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>`}
       <dt>タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
       ${

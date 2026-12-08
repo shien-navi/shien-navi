@@ -9843,6 +9843,2402 @@
    },
    "email_source": "WAM公表",
    "message_source_note": "※このコメントは、神戸市「【計画相談支援・障害児相談支援】受け入れ状況・事業所一覧」（2026年12月時点）の「事業所の特色」をもとにしています。"
+  },
+  {
+   "resource_id": "2855100182_69",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2855100182",
+   "name": "神戸医療福祉センターひだまり",
+   "service_type": "医療型障害児入所支援",
+   "services": [
+    "医療型障害児入所支援"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区日暮通５丁目５-８（地下１階から地上２階）",
+   "phone": "078-862-1939",
+   "fax": "078-862-1953",
+   "email": "",
+   "url": "http://www.nikonikohouse.or.jp/",
+   "sns": [],
+   "geo": {
+    "lat": 34.698402,
+    "lng": 135.203568,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "医療的ケアを必要とするお子さま一人ひとりに丁寧に寄り添い、健康状態に配慮した安全な環境のもとで生活の支援、療育等を提供します。家庭的な雰囲気の中で、日々の暮らしを大切にするとともに、成長・発達を支える関わりを行います。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "医療型障害児入所支援",
+    "医療的ケア",
+    "重症心身障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000396&facilityNumber=2855100182&bunjoNumber=000000&serviceType=69&serviceSubNumber=A0000095450",
+    "wam_no": "2855100182",
+    "corporation_no": "E2810000000396"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "医療型（主として重症心身障害児）。WAM受入体制欄は全項目「なし」だが運営方針は医療的ケア対応を明記"
+  },
+  {
+   "resource_id": "2855000028_68",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2855000028",
+   "name": "上野丘学園",
+   "service_type": "障害児入所支援",
+   "services": [
+    "障害児入所支援"
+   ],
+   "ward": "北区",
+   "address": "兵庫県神戸市北区淡河町東畑７５番地",
+   "phone": "078-958-0089",
+   "fax": "078-958-0280",
+   "email": "gakuen@uenooka.jp",
+   "url": "https://www.uenooka.jp",
+   "sns": [],
+   "geo": {
+    "lat": 34.811523,
+    "lng": 135.132507,
+    "source": "geocode"
+   },
+   "capacity": 24,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "恵まれた自然環境の中で、精神の安定を図り、利用者の生活の質の向上と生き甲斐作りを行う。働く事を基本に作業を中心とした日中活動を提供し、体力維持と健康の増進、機能訓練を行う。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "障害児入所支援"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000339&facilityNumber=2855000028&bunjoNumber=000000&serviceType=68&serviceSubNumber=E0000130229",
+    "wam_no": "2855000028",
+    "corporation_no": "E2810000000339"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "主として知的障害児。重度障害児支援加算あり"
+  },
+  {
+   "resource_id": "2855200032_68",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2855200032",
+   "name": "おおぞらのいえ",
+   "service_type": "障害児入所支援",
+   "services": [
+    "障害児入所支援"
+   ],
+   "ward": "西区",
+   "address": "兵庫県神戸市西区曙町１０７０",
+   "phone": "078-927-2727",
+   "fax": "078-925-9253",
+   "email": "oozora@hwc.or.jp",
+   "url": "http://www.hwc.or.jp/ozora/",
+   "sns": [],
+   "geo": {
+    "lat": 34.670815,
+    "lng": 134.976166,
+    "source": "geocode"
+   },
+   "capacity": 20,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "利用者の意志及び人格を尊重し、常に利用者およびその家族の立場に立ったサービスの提供に努めます。関係市町村及び地域の保健・医療・福祉サービスとの綿密な連携を図ります。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "障害児入所支援"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000387&facilityNumber=2855200032&bunjoNumber=000000&serviceType=68&serviceSubNumber=E0000130281",
+    "wam_no": "2855200032",
+    "corporation_no": "E2810000000387"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "主として肢体不自由児。導尿・服薬管理の受入体制あり。医師の配置がないため医療行為を必要とする方の入所は不可（冊子）"
+  },
+  {
+   "resource_id": "2850100286_69",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2850100286",
+   "name": "サポートハウス　ココロネ住吉",
+   "service_type": "医療型障害児入所支援",
+   "services": [
+    "医療型障害児入所支援"
+   ],
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区住吉山手７丁目1番1号",
+   "phone": "078-858-7557",
+   "fax": "078-277-0289",
+   "email": "sumiyoshi@cocorone.space",
+   "url": "https://sumiyoshi.cocorone.space/",
+   "sns": [],
+   "geo": {
+    "lat": 34.732925,
+    "lng": 135.25351,
+    "source": "geocode"
+   },
+   "capacity": 100,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "基本方針『絶対に見捨てない医療と支援』を実践します。多職種が連携したチーム医療と支援を実践し、利用者さんとご家族が安心できる良質な療養環境を整えます。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "医療型障害児入所支援",
+    "医療的ケア",
+    "重症心身障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A3620100000037&facilityNumber=2850100286&bunjoNumber=000000&serviceType=69&serviceSubNumber=A0000079872",
+    "wam_no": "2850100286",
+    "corporation_no": "A3620100000037"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "医療型（主として重症心身障害児）。医療的ケア受入体制11項目すべて「あり」、医療的ケア必要利用者18人。冊子には未掲載（指定・WAMから追加）"
+  },
+  {
+   "resource_id": "2855000036_69",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2855000036",
+   "name": "神戸医療福祉センターにこにこハウス",
+   "service_type": "医療型障害児入所支援",
+   "services": [
+    "医療型障害児入所支援"
+   ],
+   "ward": "北区",
+   "address": "兵庫県神戸市北区しあわせの村１番９号",
+   "phone": "078-743-2525",
+   "fax": "078-743-2050",
+   "email": "mail@nikonikohouse.or.jp",
+   "url": "http://www.nikonikohouse.or.jp",
+   "sns": [],
+   "geo": {
+    "lat": 34.709728,
+    "lng": 135.107468,
+    "source": "geocode"
+   },
+   "capacity": 85,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "入院による医療を要し常時介護を要する利用者に対して、身体その他の状況及び置かれている環境に応じて、入浴、排せつ又は食事の介護、創作的活動又は生産活動機会の提供その他の便宜を適切かつ効果的に行います。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "医療型障害児入所支援",
+    "医療的ケア",
+    "重症心身障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000396&facilityNumber=2855000036&bunjoNumber=000000&serviceType=69&serviceSubNumber=E0000130230",
+    "wam_no": "2855000036",
+    "corporation_no": "E2810000000396"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "医療型（主として重症心身障害児）。WAM受入体制欄は全項目「なし」表示"
+  },
+  {
+   "resource_id": "2855000010_68",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2855000010",
+   "name": "おかば学園",
+   "service_type": "障害児入所支援",
+   "services": [
+    "障害児入所支援"
+   ],
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野中町２－５－１９",
+   "phone": "078-981-7271",
+   "fax": "078-981-0825",
+   "email": "okabagakuen@youkikai.or.jp",
+   "url": "http://youkikai.or.jp",
+   "sns": [],
+   "geo": {
+    "lat": 34.825153,
+    "lng": 135.226135,
+    "source": "geocode"
+   },
+   "capacity": 20,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスを提供します。利用者の自己の促進、生活の質の向上を図ることができるようサービスを提供します。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "障害児入所支援"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000408&facilityNumber=2855000010&bunjoNumber=000000&serviceType=68&serviceSubNumber=E0000130228",
+    "wam_no": "2855000010",
+    "corporation_no": "E2810000000408"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "主として知的障害児。看護職員配置加算あり"
+  },
+  {
+   "resource_id": "2855200016_68",
+   "resource_type": "facility",
+   "category": "障害児入所支援",
+   "facility_no": "2855200016",
+   "name": "さわらび学園",
+   "service_type": "障害児入所支援",
+   "services": [
+    "障害児入所支援"
+   ],
+   "ward": "西区",
+   "address": "兵庫県神戸市西区神出町南字美濃谷６１９番地１９",
+   "phone": "078-965-2387",
+   "fax": "078-965-2393",
+   "email": "sawarabi@lagoon.ocn.ne.jp",
+   "url": "https://www.mominoki-kobe.net/",
+   "sns": [],
+   "geo": {
+    "lat": 34.740093,
+    "lng": 134.992523,
+    "source": "geocode"
+   },
+   "capacity": 20,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "関係法令を遵守し、他の社会資源との連携を図った適正且つきめの細やかなサービスの提供を行います。",
+   "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+   "tags": [
+    "障害児入所支援"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000404&facilityNumber=2855200016&bunjoNumber=000000&serviceType=68&serviceSubNumber=E0000130280",
+    "wam_no": "2855200016",
+    "corporation_no": "E2810000000404"
+   },
+   "source_flags": {
+    "source": "designated_list+wam+booklet",
+    "manual_survey": false,
+    "wam": true,
+    "status": "active"
+   },
+   "nyusho_note": "主として知的障害児。看護職員配置加算あり"
+  },
+  {
+   "resource_id": "org-001",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "須磨区役所 保健福祉課 保健担当",
+   "service_type": "相談・申請（行政）",
+   "services": [
+    "相談・申請（行政）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所2階",
+   "phone": "078-731-4341",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.658651,
+    "lng": 135.13367,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "子どもの発達のことで気になることがあったら、まず相談する窓口。保健師が相談に応じ、場合により発達専門相談を紹介します。子育て相談や子ども虐待に関する相談・通告も受けています。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・申請（行政）",
+    "発達相談",
+    "保健師",
+    "子育て相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-002",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "北須磨支所 保健福祉課 保健担当",
+   "service_type": "相談・申請（行政）",
+   "services": [
+    "相談・申請（行政）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル4階",
+   "phone": "078-793-1212",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.678098,
+    "lng": 135.09318,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "子どもの発達のことで気になることがあったら、まず相談する窓口。保健師が相談に応じ、場合により発達専門相談を紹介します。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・申請（行政）",
+    "発達相談",
+    "保健師",
+    "子育て相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-003",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "須磨区役所 保健福祉課 障害福祉担当",
+   "service_type": "相談・申請（行政）",
+   "services": [
+    "相談・申請（行政）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所3階",
+   "phone": "078-731-4341",
+   "fax": "078-735-8159",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.658651,
+    "lng": 135.13367,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "手帳・受給者証・手当の申請窓口。障害福祉サービスの利用相談、計画相談の申請もこちらへ。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・申請（行政）",
+    "手帳申請",
+    "受給者証",
+    "手当申請",
+    "利用相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-004",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "北須磨支所 保健福祉課 障害福祉担当",
+   "service_type": "相談・申請（行政）",
+   "services": [
+    "相談・申請（行政）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル4階",
+   "phone": "078-793-1212",
+   "fax": "078-795-1140",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.678098,
+    "lng": 135.09318,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "手帳・受給者証・手当の申請窓口。障害福祉サービスの利用相談、計画相談の申請もこちらへ。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・申請（行政）",
+    "手帳申請",
+    "受給者証",
+    "手当申請",
+    "利用相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-005",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "須磨区役所 保健福祉課 こども福祉担当",
+   "service_type": "相談・申請（行政）",
+   "services": [
+    "相談・申請（行政）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所3階",
+   "phone": "078-731-4341",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.658651,
+    "lng": 135.13367,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "保育所等の「すこやか保育」（障害のある子どもの保育サポート）の相談窓口。北須磨支所のこども福祉担当は支所4階（078-793-1212）。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・申請（行政）",
+    "すこやか保育",
+    "保育相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-006",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市こども家庭センター",
+   "service_type": "相談・判定（行政）",
+   "services": [
+    "相談・判定（行政）"
+   ],
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区上庄通1丁目1-27",
+   "phone": "078-599-7300",
+   "fax": "078-977-8085",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.659409,
+    "lng": 135.174545,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "児童相談所。療育手帳や施設入所についての判定・相談機関。子どもに関する様々な問題について、電話相談のほか面談や訪問調査も行います。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談・判定（行政）",
+    "療育手帳判定",
+    "施設入所相談",
+    "児童相談所"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-007",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸にし発達障がい相談窓口",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区日向2丁目2-4 垂水日向ビル3階",
+   "phone": "078-708-6078",
+   "fax": "078-704-4040",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.630878,
+    "lng": 135.056641,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "15歳以上（中学卒業後）の発達障害の方とご家族の相談窓口。垂水・西・長田・須磨区在住の方が対象。事前予約制、月〜金9:00–17:00。医療機関の紹介・診断、就職先の紹介・斡旋は行いません。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談（公的機関）",
+    "発達障害",
+    "15歳以上",
+    "予約制"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-008",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市ひきこもり支援室",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区橘通3丁目4-1 神戸市総合福祉センター1階",
+   "phone": "#8900（078-361-3521）",
+   "fax": "078-361-2573",
+   "email": "hikikomori_shien@city.kobe.lg.jp",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "お話を聞きながら、ご自身の目指す「これから」の生き方や社会との関わり方を一緒に考え、探していきます。メール相談 hikikomori_shien@office.city.kobe.lg.jp",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談（公的機関）",
+    "ひきこもり"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-009",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "須磨区社会福祉協議会 ボランティアセンター",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所3階",
+   "phone": "078-731-8922",
+   "fax": "078-733-2533",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.658651,
+    "lng": 135.13367,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "家族・知り合いの手助けが得られない、制度が利用できない場合に、ボランティアを依頼できます。依頼内容を聞き取り、応じてくれるボランティアを紹介します。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談（公的機関）",
+    "ボランティア",
+    "社協"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-010",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市ファミリー・サポート・センター",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区田中町5丁目3-18 コープこうべ生活文化センター2階",
+   "phone": "078-414-3081",
+   "fax": "078-414-3082",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.720829,
+    "lng": 135.267517,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "保護者の外出時などに、協力会員（有償ボランティア）が自宅等で子どもを預かります。対象は月齢3か月〜小学6年生。利用には事前研修（90分）と登録が必要です。運営：生活協同組合コープこうべ。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "相談（公的機関）",
+    "一時預かり",
+    "有償ボランティア"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-011",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立盲学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町1丁目4-2",
+   "phone": "078-360-1133",
+   "fax": "078-360-1136",
+   "email": "",
+   "url": "https://www.kobe-c.ed.jp/mo-se/",
+   "sns": [],
+   "geo": {
+    "lat": 34.677296,
+    "lng": 135.18007,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "視覚障害のある子どものための特別支援学校。幼稚部・小学部・中学部・高等部。校内に弱視通級指導教室「ひとみ教室」があります。見学は各学校へ問い合わせを。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "視覚障害",
+    "特別支援学校",
+    "幼・小・中・高"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-012",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "兵庫県立視覚特別支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区城が山4丁目2-1",
+   "phone": "078-751-3291",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.633228,
+    "lng": 135.06931,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "視覚障害のある子どものための特別支援学校。幼稚部・小学部・中学部・高等部。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "視覚障害",
+    "特別支援学校",
+    "幼・小・中・高"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-013",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "兵庫県立神戸聴覚特別支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区福田1丁目3-1",
+   "phone": "078-709-9301",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.640199,
+    "lng": 135.0635,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "聴覚障害のある子どものための特別支援学校。保育部・幼稚部・小学部・中学部・高等部。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "聴覚障害",
+    "特別支援学校",
+    "保・幼・小・中・高"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-014",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "兵庫県立高等特別支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "三田市",
+   "address": "兵庫県三田市大原梅の木1546-6",
+   "phone": "079-563-0689",
+   "fax": "079-563-5632",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.909515,
+    "lng": 135.225983,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "知的障害のある生徒のための高等部単独の特別支援学校。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "知的障害",
+    "特別支援学校",
+    "高等部"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-015",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "兵庫県立阪神昆陽特別支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "伊丹市",
+   "address": "兵庫県伊丹市池尻7丁目108",
+   "phone": "072-773-5135",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.780255,
+    "lng": 135.37715,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "知的障害のある生徒のための高等部単独の特別支援学校。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "知的障害",
+    "特別支援学校",
+    "高等部"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-016",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "兵庫県立西神戸高等特別支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "西区",
+   "address": "兵庫県神戸市西区秋葉台3丁目",
+   "phone": "078-991-2050",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.733822,
+    "lng": 135.04127,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "知的障害のある生徒のための高等部単独の特別支援学校。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "知的障害",
+    "特別支援学校",
+    "高等部"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-017",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸大学発達科学部附属特別支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "明石市",
+   "address": "兵庫県明石市大久保町大窪2752-4",
+   "phone": "078-936-5683",
+   "fax": "078-936-7114",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.705502,
+    "lng": 134.955658,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "知的障害のある子どものための特別支援学校。小学部・中学部・高等部。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "知的障害",
+    "特別支援学校",
+    "小・中・高"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-018",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立青陽須磨支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区西落合1丁目",
+   "phone": "078-793-1006",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.678925,
+    "lng": 135.08858,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "知的障害あるいは肢体不自由のある子どものための特別支援学校。小学部・中学部・高等部。学校説明会・見学会や就学入学相談があります。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "知的障害",
+    "肢体不自由",
+    "特別支援学校",
+    "小・中・高"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-019",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立いぶき明生支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "西区",
+   "address": "兵庫県神戸市西区井吹台西町7丁目1",
+   "phone": "078-997-6311",
+   "fax": "078-997-6312",
+   "email": "",
+   "url": "https://www.kobe-c.ed.jp/ibk-se",
+   "sns": [],
+   "geo": {
+    "lat": 34.69521,
+    "lng": 135.013382,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "肢体不自由のある子どものための特別支援学校（幼・小・中・高）。在宅肢体不自由児訪問教育（みどり学級）と、分教室のにこにこ学級（北区しあわせの村・医療福祉センター内、078-743-2733）があります。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "肢体不自由",
+    "特別支援学校",
+    "訪問教育"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-020",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立友生支援学校",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区夢野町1丁目1",
+   "phone": "078-576-6120",
+   "fax": "078-576-6061",
+   "email": "",
+   "url": "https://www.kobe-c.ed.jp/yss-se",
+   "sns": [],
+   "geo": {
+    "lat": 34.686371,
+    "lng": 135.160416,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "知的障害・肢体不自由・病弱のある子どものための特別支援学校（幼・小・中・高）。分教室のみなと分教室（県立こども病院内）と在宅病虚弱児訪問教育（わらび学級）があります。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "病弱",
+    "肢体不自由",
+    "特別支援学校",
+    "訪問教育"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-021",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立祇園小学校 難聴学級",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下三条町",
+   "phone": "078-511-2600",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.688032,
+    "lng": 135.16686,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "難聴の特別支援学級（小学校）。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "聴覚障害",
+    "特別支援学級",
+    "小学校"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-022",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立湊翔楠中学校 難聴学級",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区楠町4丁目5",
+   "phone": "078-351-2152",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.683736,
+    "lng": 135.17207,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "難聴の特別支援学級（中学校）。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "聴覚障害",
+    "特別支援学級",
+    "中学校"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-023",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立祇園小学校 なのはな学級",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区楠町7丁目5-1 神戸大学医学部附属病院内",
+   "phone": "078-382-5111",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.685452,
+    "lng": 135.171051,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "病弱の特別支援学級（小・中）。神戸大学医学部附属病院内にあります。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "病弱",
+    "特別支援学級",
+    "院内学級"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-024",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立湊翔楠中学校 ひまわり学級",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区楠町7丁目5-1 神戸大学医学部附属病院内",
+   "phone": "078-382-5111",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.685452,
+    "lng": 135.171051,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "病弱の特別支援学級（小・中）。神戸大学医学部附属病院内にあります。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "病弱",
+    "特別支援学級",
+    "院内学級"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-025",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "そだちとこころの教室（神戸市立竜が台小学校）",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区竜が台（住所は要確認）",
+   "phone": "078-792-2380",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": null,
+    "lng": null,
+    "source": "unconfirmed"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "情緒障害・発達障害の通級指導教室。対象は幼児・小学生・中学生。利用は在籍する園・学校で相談を。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "通級指導教室",
+    "発達障害",
+    "情緒障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-026",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "きこえとことばの教室（神戸市立板宿小学校）",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "長田区",
+   "address": "兵庫県神戸市長田区庄山町4丁目",
+   "phone": "078-732-9541",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.663165,
+    "lng": 135.13347,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "言語・難聴・発達障害の通級指導教室。対象は幼児（3歳児から）・小学生。利用は在籍する園・学校で相談を。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "通級指導教室",
+    "言語障害",
+    "聴覚障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-027",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "きこえとことばの教室（神戸市立西落合小学校）",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区西落合（住所は要確認）",
+   "phone": "078-792-5535",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": null,
+    "lng": null,
+    "source": "unconfirmed"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "言語・難聴・発達障害の通級指導教室。対象は幼児（3歳児から）・小学生。利用は在籍する園・学校で相談を。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "通級指導教室",
+    "言語障害",
+    "聴覚障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-028",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "ひとみ教室（神戸市立盲学校内）",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町1丁目4-2 神戸市立盲学校内",
+   "phone": "078-360-1133",
+   "fax": "",
+   "email": "",
+   "url": "https://www.kobe-c.ed.jp/mo-se/",
+   "sns": [],
+   "geo": {
+    "lat": 34.677296,
+    "lng": 135.18007,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "視覚に障害がある子どものための弱視通級指導教室。補助具の使い方や教材の工夫、日常生活・運動について指導します。利用は在籍する園・学校で相談を。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "通級指導教室",
+    "視覚障害"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-029",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市教育委員会 特別支援教育相談センター",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町1丁目3-2 神戸市総合教育センター5階",
+   "phone": "078-360-2160",
+   "fax": "078-360-2167",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.677273,
+    "lng": 135.179138,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "保護者や学校からの相談に対応。就学相談（5歳児）、学びの場の変更等の相談、中学校進学に向けた個別相談、教育相談。月〜金9:00–17:00。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "就学相談",
+    "教育相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-030",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市総合教育センター 教育相談指導室",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町1丁目3-2 神戸市総合教育センター",
+   "phone": "078-360-3152",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.678281,
+    "lng": 135.18109,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "児童・生徒の教育相談を面接・電話で実施。いじめ、不登校、友人関係、子育て、進路など。電話相談：078-360-3152・3153／0120-790-783（無料）。面接相談（予約制）：078-360-3150・3151。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "教育相談",
+    "不登校",
+    "いじめ"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-031",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "不登校支援相談センター",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "",
+   "address": "",
+   "phone": "078-366-0123",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": null,
+    "lng": null,
+    "source": "unconfirmed"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "不登校に関する悩みの電話相談。専門の相談員が話を聞き、適切な支援につなげます。月〜金9:00–17:00。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "不登校",
+    "電話相談"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-032",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "落合児童館 J-cafe",
+   "service_type": "居場所（地域の場）",
+   "services": [
+    "居場所（地域の場）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区中落合1丁目1-25 落合児童館2階",
+   "phone": "078-791-7644",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.677805,
+    "lng": 135.0978,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "発達がゆっくりな子どもとその保護者が、遊具で遊んだりおしゃべりしたりしながら、のんびりと過ごせる居場所です。毎週木曜日10:00–12:00。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "居場所（地域の場）",
+    "居場所",
+    "保護者",
+    "木曜開催"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-033",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市総合児童センター（こべっこランド）",
+   "service_type": "居場所（地域の場）",
+   "services": [
+    "居場所（地域の場）"
+   ],
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区上庄通1丁目1-43",
+   "phone": "078-958-8011",
+   "fax": "078-958-8177",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.660172,
+    "lng": 135.175156,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "発達がゆっくりな子どもたちへの療育支援を通して、遊び・学び、心身ともに健やかに育つためのサポートを行っています。「きらきらルーム」（自由に参加できる遊び場）、「スマイルクラブ」（小学4年生〜中学生と家族のプログラム）があります。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "居場所（地域の場）",
+    "居場所",
+    "遊び場",
+    "療育支援"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-034",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "ぽっとらっく（神戸大学地域連携事業）",
+   "service_type": "居場所（地域の場）",
+   "services": [
+    "居場所（地域の場）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区橘通3丁目4-1 神戸市総合福祉センター",
+   "phone": "（HPの問い合わせフォーム）",
+   "fax": "",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "神戸大学が地域連携事業として実施。発達が気になる就学前のお子さんを持つ保護者向けの講習会プログラムと、子どもプログラムを行っています。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "居場所（地域の場）",
+    "保護者向け講習",
+    "就学前",
+    "神戸大学"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-035",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "保護者ピアカウンセリング",
+   "service_type": "居場所（地域の場）",
+   "services": [
+    "居場所（地域の場）"
+   ],
+   "ward": "須磨区",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-8 ワコーレ須磨名谷ステーションマークス1階（きたすま障害者相談支援センター）",
+   "phone": "078-795-1453",
+   "fax": "078-795-1454",
+   "email": "",
+   "url": "",
+   "sns": [],
+   "geo": {
+    "lat": 34.678413,
+    "lng": 135.09465,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "発達が気になる子どもを育てる保護者のためのグループピアカウンセリング。同じように頑張っている保護者同士で話し合います。年9回（各月1回・土曜日10:30–12:00）。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "居場所（地域の場）",
+    "保護者",
+    "ピアカウンセリング"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "org-036",
+   "resource_type": "organization",
+   "category": "機関・窓口",
+   "facility_no": "",
+   "name": "神戸市立友生支援学校 みなと分教室",
+   "service_type": "教育（学校・相談）",
+   "services": [
+    "教育（学校・相談）"
+   ],
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区港島南町1丁目6-7 兵庫県立こども病院5階",
+   "phone": "078-381-5366",
+   "fax": "078-381-5366",
+   "email": "",
+   "url": "https://www.kobe-c.ed.jp/yss-se",
+   "sns": [],
+   "geo": {
+    "lat": 34.66172,
+    "lng": 135.217178,
+    "source": "geocode"
+   },
+   "capacity": null,
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "closed_days": "",
+   "message": "病弱のある子どものための分教室（小・中）。兵庫県立こども病院に入院している児童生徒が対象です。",
+   "message_source_note": "※この情報は『すまっこナビ』（須磨区自立支援協議会 親子部会、令和8年7月版）をもとにしています。",
+   "tags": [
+    "教育（学校・相談）",
+    "病弱",
+    "特別支援学校",
+    "分教室",
+    "院内学級"
+   ],
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "official": {
+    "wam_url": "",
+    "wam_no": "",
+    "corporation_no": ""
+   },
+   "source_flags": {
+    "source": "sumakko-navi-2026-07",
+    "manual_survey": false,
+    "wam": false,
+    "status": "active"
+   }
   }
  ]
 }
