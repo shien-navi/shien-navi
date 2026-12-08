@@ -587,6 +587,13 @@ input[type="search"] {
   font-weight: 700;
 }
 
+/* 詳細画面のコメント出典注記（WAM転載分） */
+.message-source-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: -6px;
+}
+
 /* ニーズが特に高い印（医療的ケア・重症心身障害）：先頭に、目立つ色で */
 .tag-need {
   background: #fff1f2;
