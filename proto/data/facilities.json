@@ -1,4 +1,11 @@
 {
+  "meta": {
+    "area": "神戸市（須磨区・長田区）",
+    "count": 130,
+    "generated_at": "2026-12-08T11:54:15+09:00",
+    "schema_version": "2.0.0",
+    "source": "統合配信マスタ"
+  },
   "facilities": [
     {
       "address": "兵庫県神戸市長田区西丸山町2丁目14-3",
@@ -4035,6 +4042,10 @@
         {
           "type": "Facebook",
           "url": "https://www.facebook.com/%E3%83%9D%E3%83%AB%E3%82%AB%E3%83%89%E3%83%83%E3%83%88-%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E6%94%AF%E6%8F%B4-1852635301509568/"
+        },
+        {
+          "type": "ブログ",
+          "url": "http://polkadot-kids.com/blog/"
         }
       ]
     },
@@ -4099,6 +4110,10 @@
         {
           "type": "Facebook",
           "url": "https://www.facebook.com/%E3%83%9D%E3%83%AB%E3%82%AB%E3%83%89%E3%83%83%E3%83%88-%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E6%94%AF%E6%8F%B4-1852635301509568/"
+        },
+        {
+          "type": "ブログ",
+          "url": "http://polkadot-kids.com/blog/"
         }
       ]
     },
@@ -4822,7 +4837,7 @@
         "プログラミング",
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "https://houkagoterasu-orino.com/",
       "ward": "須磨区",
       "related_services": []
     },
@@ -5040,6 +5055,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -5113,6 +5132,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -5186,6 +5209,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -5594,12 +5621,16 @@
         "児童発達支援",
         "土日祝開所"
       ],
-      "url": "",
+      "url": "https://ruolo-kobe.com/",
       "ward": "須磨区",
       "sns": [
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -5660,12 +5691,16 @@
         "土日祝開所",
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "https://ruolo-kobe.com/",
       "ward": "須磨区",
       "sns": [
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -5928,7 +5963,17 @@
       ],
       "url": "https://rainbow-suma.com",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "LINE公式",
+          "url": "https://line.me/ti/p/qdzdyftsrZ"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://www.rainbow-suma.com/blog"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区西須磨字西須磨1-3",
@@ -5983,7 +6028,13 @@
       ],
       "url": "https://hanayagi-kids.com/",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "ブログ",
+          "url": "https://hanayagi-kids.com/blog/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区稲葉町1丁目1-7岡野マンション1F",
@@ -6045,6 +6096,10 @@
         {
           "type": "LINE公式",
           "url": "https://line.me/ti/p/PEXvSwbIJK"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://www.cueu-0222.com/blog"
         }
       ]
     },
@@ -6438,7 +6493,21 @@
         "医療的ケア"
       ],
       "url": "https://ryoiku.dokidokikids.com/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/dokidokikids.115/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://dokidoki-nikoniko.blog.jp/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://dokidokikids.jugem.jp/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区須磨寺町4-3-28",
@@ -6503,7 +6572,21 @@
         "医療的ケア"
       ],
       "url": "https://ryoiku.dokidokikids.com/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/dokidokikids.115/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://dokidoki-nikoniko.blog.jp/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://dokidokikids.jugem.jp/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区大黒町1丁目3-17",
@@ -6762,6 +6845,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -6829,6 +6916,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/ruolo.kobe/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ruolo-kobe.com/blog/"
         }
       ]
     },
@@ -7099,6 +7190,10 @@
         {
           "type": "Facebook",
           "url": "https://www.facebook.com/helpergogo.net/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://helpergogo.or.jp/blog/"
         }
       ]
     },
@@ -7172,6 +7267,10 @@
         {
           "type": "Facebook",
           "url": "https://www.facebook.com/helpergogo.net/"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://helpergogo.or.jp/blog/"
         }
       ]
     },
@@ -7228,7 +7327,13 @@
       ],
       "url": "http://www.akashi.tv/detail/index_190.html",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "ブログ",
+          "url": "http://kitsutsukinomiri.blog.fc2.com/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区大手町6丁目2番11号ＭＥＩＮ　ＨＡＵＳ",
@@ -7304,6 +7409,10 @@
         {
           "type": "Facebook",
           "url": "https://www.facebook.com/profile.php?id=100028982002439"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@MEINHAUSStudio"
         }
       ]
     },
@@ -7381,6 +7490,10 @@
         {
           "type": "Facebook",
           "url": "https://www.facebook.com/profile.php?id=100028982002439"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/@MEINHAUSStudio"
         }
       ]
     },
@@ -7441,6 +7554,10 @@
         {
           "type": "Instagram",
           "url": "https://www.instagram.com/believe20120801"
+        },
+        {
+          "type": "ブログ",
+          "url": "https://ameblo.jp/believe7786"
         }
       ]
     },
@@ -7562,7 +7679,7 @@
         "少人数",
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "http://kl.sukoyaka-life.co.jp/",
       "ward": "須磨区"
     },
     {
@@ -7622,7 +7739,7 @@
         "少人数",
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "http://ks.sukoyaka-life.co.jp/",
       "ward": "須磨区"
     },
     {
@@ -8411,13 +8528,5 @@
         }
       ]
     }
-  ],
-  "meta": {
-    "area": "神戸市（須磨区・長田区）",
-    "count": 130,
-    "generated_at": "2026-12-08T11:54:15+09:00",
-    "schema_version": "2.0.0",
-    "source": "統合配信マスタ"
-  },
-  "retrieved_at": "2026-12-08T01:54:58+09:00"
+  ]
 }
