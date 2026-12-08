@@ -6,7 +6,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "sukuhagu.nagata@gmail.com",
+      "email": "",
       "facility_no": "2850600228",
       "fax": "078-747-0070",
       "geo": {
@@ -56,7 +56,13 @@
         "放課後等デイ"
       ],
       "url": "",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/sukuhagu/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区西丸山町2丁目14-3",
@@ -64,7 +70,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "sukuhagu.nagata@gmail.com",
+      "email": "",
       "facility_no": "2850600228",
       "fax": "078-747-0070",
       "geo": {
@@ -114,7 +120,13 @@
         "放課後等デイ"
       ],
       "url": "",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/sukuhagu/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区丸山町２丁目３−５０神戸市総合療育センター内",
@@ -670,7 +682,7 @@
       "category": "児童福祉",
       "closed_days": "日曜、土曜、祝日、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
-      "email": "",
+      "email": "ask@ippo-kobe.jp",
       "facility_no": "2850600087",
       "fax": "078-647-6681",
       "geo": {
@@ -715,7 +727,21 @@
       ],
       "url": "",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobe_ippo/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/TeDBr3Z"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区大塚町1丁目1-17",
@@ -723,7 +749,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "6140002022956",
-      "email": "",
+      "email": "universalhirohiro@gmail.com",
       "facility_no": "2850600103",
       "fax": "078-786-3286",
       "geo": {
@@ -778,7 +804,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日・年末年始（12月30日〜1月3日）",
       "corporation_no": "1140001096056",
-      "email": "",
+      "email": "sugar.hyogo@gmail.com",
       "facility_no": "2850600111",
       "fax": "078-576-3041",
       "geo": {
@@ -840,7 +866,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "1140001096056",
-      "email": "",
+      "email": "sugar.hyogo@gmail.com",
       "facility_no": "2850600111",
       "fax": "078-576-3041",
       "geo": {
@@ -1144,7 +1170,7 @@
       "category": "児童福祉",
       "closed_days": "日曜、土曜、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
-      "email": "",
+      "email": "ask@ippo-kobe.jp",
       "facility_no": "2850600145",
       "fax": "078-747-0605",
       "geo": {
@@ -1192,7 +1218,21 @@
       ],
       "url": "",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobe_ippo/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/TeDBr3Z"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区長尾町2丁目2-5",
@@ -1326,7 +1366,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "4140005022501",
-      "email": "",
+      "email": "ask@ippo-kobe.jp",
       "facility_no": "2850600194",
       "fax": "078-754-7992",
       "geo": {
@@ -1371,7 +1411,21 @@
       ],
       "url": "",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobe_ippo/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/TeDBr3Z"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区若松町5‐2‐1アスタプラザファースト209",
@@ -1379,7 +1433,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "8140003018902",
-      "email": "",
+      "email": "sobakasu328@gmail.com",
       "facility_no": "2850600210",
       "fax": "078-754-9773",
       "geo": {
@@ -1437,7 +1491,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "8140003018902",
-      "email": "",
+      "email": "sobakasu328@gmail.com",
       "facility_no": "2850600210",
       "fax": "078-754-9773",
       "geo": {
@@ -2428,7 +2482,7 @@
       "category": "児童福祉",
       "closed_days": "事業所規定のカレンダーに基づいて土曜日休み。また日・祝日・年末年始・お盆",
       "corporation_no": "8140005004470",
-      "email": "",
+      "email": "wavycrayon2024@gmail.com",
       "facility_no": "2850600368",
       "fax": "078-786-3551",
       "geo": {
@@ -2480,7 +2534,14 @@
         "医療的ケア"
       ],
       "url": "https://wavycrayon.my.canva.site/wavy",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "LINE公式",
+          "url": "",
+          "label": "@401zmxiy"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区若松町4丁目4番10号アスタクエスタ北棟401号室",
@@ -2488,7 +2549,7 @@
       "category": "児童福祉",
       "closed_days": "事業所規定のカレンダーに基づいて土曜日休み。また日・祝日・年末年始・お盆",
       "corporation_no": "8140005004470",
-      "email": "",
+      "email": "wavycrayon2024@gmail.com",
       "facility_no": "2850600368",
       "fax": "078-786-3551",
       "geo": {
@@ -2540,7 +2601,14 @@
         "医療的ケア"
       ],
       "url": "https://wavycrayon.my.canva.site/wavy",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "LINE公式",
+          "url": "",
+          "label": "@401zmxiy"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区御蔵通 4丁目 205-2育成会会館",
@@ -2647,7 +2715,13 @@
       ],
       "url": "https://npo-withus.org/",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "X",
+          "url": "https://twitter.com/NPO13587084"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区大道通５丁目１０１−１５グランドーレ大道１０２号",
@@ -2879,7 +2953,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、祝日",
       "corporation_no": "9140005005311",
-      "email": "",
+      "email": "ongakudou@maia.eonet.ne.jp",
       "facility_no": "2850600657",
       "fax": "078-766-5132",
       "geo": {
@@ -2936,7 +3010,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
-      "email": "",
+      "email": "ask@ippo-kobe.jp",
       "facility_no": "2850600665",
       "fax": "078-642-1888",
       "geo": {
@@ -2984,7 +3058,21 @@
       ],
       "url": "http://ippo-kobe.jp/",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobe_ippo/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/TeDBr3Z"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区房王寺町4丁目5-8",
@@ -3230,7 +3318,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "6140002022956",
-      "email": "",
+      "email": "universalhirohiro@gmail.com",
       "facility_no": "2850600764",
       "fax": "078-742-8090",
       "geo": {
@@ -3278,7 +3366,13 @@
       ],
       "url": "https://universallife-momiji.com/",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/jidoumomiji/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区二葉町５丁目１番１号アスタくにづか５番館１階１２４区画",
@@ -3340,7 +3434,13 @@
         "送迎あり"
       ],
       "url": "http://mikuri-houkago.com/",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/mikuri.0601/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区二葉町５丁目１番１号アスタくにづか５番館１階１２４区画",
@@ -3402,7 +3502,13 @@
         "送迎あり"
       ],
       "url": "http://www.epoch-life.co.jp/",
-      "ward": "長田区"
+      "ward": "長田区",
+      "sns": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/mikuri.0601/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区水笠通４−５−２",
@@ -3514,7 +3620,25 @@
       ],
       "url": "http://www.with-ac.com/",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/nagatasuma/"
+        },
+        {
+          "type": "X",
+          "url": "https://twitter.com/with_nagatasuma"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区御屋敷通４丁目１番１３号１階",
@@ -3522,7 +3646,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日",
       "corporation_no": "1140003012341",
-      "email": "",
+      "email": "info@houkagoplus.com",
       "facility_no": "2850600814",
       "fax": "078-747-0823",
       "geo": {
@@ -3571,7 +3695,13 @@
       ],
       "url": "http://houkagoplus.com/plus/",
       "ward": "長田区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "X",
+          "url": "https://twitter.com/plushoukago"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区千歳町4丁目１-12　SKビル202",
@@ -3865,7 +3995,13 @@
       ],
       "url": "https://ajisaikai1971.com/hope/",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/swc_ajisaikai_hope"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区大田町二丁目２-1",
@@ -3873,7 +4009,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、12月30日〜翌年1月3日まで",
       "corporation_no": "6140001115975",
-      "email": "",
+      "email": "fam.ryouiku@gmail.com",
       "facility_no": "2850700044",
       "fax": "078-754-8905",
       "geo": {
@@ -3936,7 +4072,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、お盆休み、年末年始",
       "corporation_no": "6140001115975",
-      "email": "",
+      "email": "fam.ryouiku@gmail.com",
       "facility_no": "2850700044",
       "fax": "078-754-8905",
       "geo": {
@@ -3999,7 +4135,7 @@
       "category": "児童福祉",
       "closed_days": "土曜・日曜・祝日",
       "corporation_no": "4140005002321",
-      "email": "",
+      "email": "kitasuma-kids@kitasumahoiku-center.or.jp",
       "facility_no": "2850700051",
       "fax": "078-795-9046",
       "geo": {
@@ -4112,7 +4248,21 @@
         "放課後等デイ"
       ],
       "url": "https://www.reha-reha.jp/office/support_dayservice/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/therapit0325/"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://line.me/R/ti/p/@142hjvbg"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区飛松町2丁目5-17",
@@ -4178,7 +4328,21 @@
         "放課後等デイ"
       ],
       "url": "",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/therapit0325/"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://line.me/R/ti/p/@142hjvbg"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区飛松町2丁目5-17",
@@ -4244,7 +4408,21 @@
         "放課後等デイ"
       ],
       "url": "https://www.reha-reha.jp/office/support_dayservice/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/therapit0325/"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://line.me/R/ti/p/@142hjvbg"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区高倉台6丁目19-1",
@@ -4609,7 +4787,7 @@
       "category": "児童福祉",
       "closed_days": "年末年始、お盆休み",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700119",
       "fax": "078-739-5162",
       "geo": {
@@ -4676,7 +4854,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700119",
       "fax": "078-739-5162",
       "geo": {
@@ -4743,7 +4921,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700119",
       "fax": "",
       "geo": {
@@ -4934,7 +5112,7 @@
       "category": "児童福祉",
       "closed_days": "日曜・祝日",
       "corporation_no": "4140005004796",
-      "email": "",
+      "email": "jidou@kobelighthouse.jp",
       "facility_no": "2850700135",
       "fax": "078-737-1727",
       "geo": {
@@ -4996,7 +5174,7 @@
       "category": "児童福祉",
       "closed_days": "日曜・祝日",
       "corporation_no": "4140005004796",
-      "email": "",
+      "email": "jidou@kobelighthouse.jp",
       "facility_no": "2850700135",
       "fax": "078-737-1727",
       "geo": {
@@ -5104,7 +5282,13 @@
       ],
       "url": "https://smart-hoiku.crayonsite.com",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "LINE公式",
+          "url": "https://page.line.me/932cjrcj"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区菊池町１丁目2-5石津ビル３階",
@@ -5112,7 +5296,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700150",
       "fax": "078-739-5543",
       "geo": {
@@ -5172,7 +5356,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700150",
       "fax": "078-739-5543",
       "geo": {
@@ -5352,7 +5536,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "4140005022501",
-      "email": "",
+      "email": "ask@ippo-kobe.jp",
       "facility_no": "2850700176",
       "fax": "078-742-9651",
       "geo": {
@@ -5399,7 +5583,21 @@
       ],
       "url": "",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobe_ippo/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/TeDBr3Z"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区車字霜ノ下１２７５番地１２",
@@ -6176,7 +6374,7 @@
       "category": "児童福祉",
       "closed_days": "年末年始、お盆休み",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700309",
       "fax": "078-734-0348",
       "geo": {
@@ -6234,7 +6432,7 @@
       "category": "児童福祉",
       "closed_days": "年末年始、お盆休み",
       "corporation_no": "3140001123741",
-      "email": "",
+      "email": "info@ruolo-kobe.com",
       "facility_no": "2850700309",
       "fax": "078-734-0348",
       "geo": {
@@ -6345,7 +6543,17 @@
         "放課後等デイ"
       ],
       "url": "https://www.instagram.com/blossom.kobesuma_oahu/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/blossom.kobesuma_oahu/"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/blossom.kobesuma_oahu/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区前池町4丁目4-1セルブ板宿1階",
@@ -6403,7 +6611,17 @@
         "放課後等デイ"
       ],
       "url": "",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/blossom.kobesuma_oahu/"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/blossom.kobesuma_oahu/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区白川台３−６０−７",
@@ -6458,7 +6676,13 @@
       ],
       "url": "",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/believe20120801/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区天神町4丁目4‐35アスミビル1階",
@@ -7125,7 +7349,7 @@
       "category": "児童福祉",
       "closed_days": "日曜日、土曜日、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
-      "email": "",
+      "email": "ask@ippo-kobe.jp",
       "facility_no": "2850700705",
       "fax": "078-732-1995",
       "geo": {
@@ -7171,7 +7395,21 @@
       ],
       "url": "",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobe_ippo/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://lin.ee/TeDBr3Z"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区竜が台５丁目１６名谷南会館101",
@@ -7235,7 +7473,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "7140001096546",
-      "email": "info@plast-project.jp",
+      "email": "",
       "facility_no": "2850700358",
       "fax": "",
       "geo": {
@@ -7301,7 +7539,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "7140001096546",
-      "email": "info@plast-project.jp",
+      "email": "",
       "facility_no": "2850700358",
       "fax": "",
       "geo": {
@@ -7367,7 +7605,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": "7140001096546",
-      "email": "info@plast-project.jp",
+      "email": "",
       "facility_no": "2850700358",
       "fax": "",
       "geo": {
@@ -7433,7 +7671,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "withyoutakatori@gmail.com",
+      "email": "",
       "facility_no": "2850600392",
       "fax": "",
       "geo": {
@@ -7492,7 +7730,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "withyoutakatori@gmail.com",
+      "email": "",
       "facility_no": "2850600392",
       "fax": "",
       "geo": {
@@ -7602,7 +7840,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "color7path7@gmail.com",
+      "email": "",
       "facility_no": "2850700366",
       "fax": "",
       "geo": {
@@ -7661,7 +7899,7 @@
       "category": "児童福祉",
       "closed_days": "",
       "corporation_no": null,
-      "email": "color7path7@gmail.com",
+      "email": "",
       "facility_no": "2850700366",
       "fax": "",
       "geo": {

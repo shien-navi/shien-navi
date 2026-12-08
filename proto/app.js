@@ -551,6 +551,7 @@ function openDetailModal(f) {
     <dl class="detail-dl">
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
       <dt>電話番号</dt><dd>${escapeHtml(f.phone || "—")}</dd>
+      ${f.email ? `<dt>メール</dt><dd><a href="mailto:${escapeHtml(f.email)}">${escapeHtml(f.email)}</a></dd>` : ""}
       ${f.fax ? `<dt>FAX</dt><dd>${escapeHtml(f.fax)}</dd>` : ""}
       <dt>サービス種類</dt><dd>${escapeHtml(serviceNames.join("、") || "—")}</dd>
       ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
@@ -568,6 +569,7 @@ function openDetailModal(f) {
           : ""
       }
       ${f.url ? `<dt>ホームページ</dt><dd><a href="${escapeHtml(f.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(f.url)}</a></dd>` : ""}
+      ${Array.isArray(f.sns) && f.sns.length > 0 ? `<dt>SNS</dt><dd>${f.sns.map((s) => s.url ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.type)}</a>` : `${escapeHtml(s.type)}（${escapeHtml(s.label || "")}）`).join(" / ")}</dd>` : ""}
       <dt>WAM情報</dt><dd>${
         official.wam_url
           ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
