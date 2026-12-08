@@ -4029,8 +4029,14 @@
         "児童発達支援",
         "放課後等デイ"
       ],
-      "url": "",
-      "ward": "須磨区"
+      "url": "http://polkadot-kids.com/",
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/%E3%83%9D%E3%83%AB%E3%82%AB%E3%83%89%E3%83%83%E3%83%88-%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E6%94%AF%E6%8F%B4-1852635301509568/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区須磨本町1丁目1番1号1階",
@@ -4087,8 +4093,14 @@
         "児童発達支援",
         "放課後等デイ"
       ],
-      "url": "",
-      "ward": "須磨区"
+      "url": "http://polkadot-kids.com/",
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/%E3%83%9D%E3%83%AB%E3%82%AB%E3%83%89%E3%83%83%E3%83%88-%E5%85%90%E7%AB%A5%E7%99%BA%E9%81%94%E6%94%AF%E6%8F%B4-1852635301509568/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区白川台３丁目67-19",
@@ -4874,7 +4886,17 @@
         "送迎あり"
       ],
       "url": "https://www.with-ac.com/shisetu/myohoji/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区多井畑東町19番地の7サンビレッジ北須磨101号",
@@ -4936,7 +4958,17 @@
         "送迎あり"
       ],
       "url": "https://www.with-ac.com/shisetu/myohoji/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区前池町２丁目2-2MARUIビル１階",
@@ -5003,7 +5035,13 @@
         "放課後等デイ"
       ],
       "url": "https://ruolo-kobe.com/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区前池町２丁目2-2MARUIビル１階",
@@ -5070,7 +5108,13 @@
         "放課後等デイ"
       ],
       "url": "https://ruolo-kobe.com/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区前池町２丁目2-2 MARUIビル１階",
@@ -5137,7 +5181,13 @@
         "放課後等デイ"
       ],
       "url": "",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区高倉台1丁目1番2号テラスマ施設内",
@@ -5545,7 +5595,13 @@
         "土日祝開所"
       ],
       "url": "",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区菊池町１丁目2-5石津ビル2階",
@@ -5605,7 +5661,13 @@
         "放課後等デイ"
       ],
       "url": "",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区白川台6丁目23-2ルナドーム1D",
@@ -5665,7 +5727,17 @@
         "送迎あり"
       ],
       "url": "https://www.with-ac.com/shisetu/myohoji2/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区白川台6丁目23-2ルナドーム1D",
@@ -5725,7 +5797,17 @@
         "送迎あり"
       ],
       "url": "https://www.with-ac.com/shisetu/myohoji2/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区道正台1-1-1須磨パークヒルズA棟２号",
@@ -5954,7 +6036,17 @@
       ],
       "url": "https://www.cueu-0222.com/",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/cueu0222/"
+        },
+        {
+          "type": "LINE公式",
+          "url": "https://line.me/ti/p/PEXvSwbIJK"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区北落合2丁目１1-39エグゼガーデン2階",
@@ -6465,7 +6557,13 @@
       ],
       "url": "https://syocacu.com/",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/pinoguru2025/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区衣掛町4-1-9-1Fエトワール須磨１F",
@@ -6659,7 +6757,13 @@
         "送迎あり"
       ],
       "url": "https://ruolo-kobe.com/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区飛松町3丁目5番18号　フジヤビル2階",
@@ -6720,7 +6824,13 @@
         "送迎あり"
       ],
       "url": "https://ruolo-kobe.com/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/ruolo.kobe/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区前池町4丁目4-1セルブ板宿1階",
@@ -6980,7 +7090,17 @@
         "医療的ケア"
       ],
       "url": "https://helpergogo.or.jp/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/helpergogo/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/helpergogo.net/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区天神町4丁目4‐35アスミビル1階",
@@ -7043,7 +7163,17 @@
         "医療的ケア"
       ],
       "url": "https://helpergogo.or.jp/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/helpergogo/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/helpergogo.net/"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区西須磨字西須磨１−３",
@@ -7165,7 +7295,17 @@
         "車いす対応"
       ],
       "url": "https://meinhaus1001.com",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/mein_haus1001/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/profile.php?id=100028982002439"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区大手町6丁目2番11号ＭＥＩＮ　ＨＡＵＳ",
@@ -7232,7 +7372,17 @@
         "車いす対応"
       ],
       "url": "http://www43.tok2.com/home/hospice/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/mein_haus1001/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/profile.php?id=100028982002439"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区白川台６丁目１７−８−１０３",
@@ -7286,7 +7436,13 @@
       ],
       "url": "https://profile.ameba.jp/ameba/believe7786",
       "ward": "須磨区",
-      "related_services": []
+      "related_services": [],
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/believe20120801"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区北落合２丁目１１番地５",
@@ -7772,7 +7928,21 @@
         "重症心身障害"
       ],
       "url": "https://plast-project.jp/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plast.project/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Plast%E3%83%97%E3%83%A9%E3%82%B9%E3%83%88%E6%83%B3%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%82%8B%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%81%A8%E7%9C%8B%E8%AD%B7-672313096201137/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCSUL8PUgd7jp29E0AaQemQQ"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区戎町5丁目3-13",
@@ -7838,7 +8008,21 @@
         "重症心身障害"
       ],
       "url": "https://plast-project.jp/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plast.project/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Plast%E3%83%97%E3%83%A9%E3%82%B9%E3%83%88%E6%83%B3%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%82%8B%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%81%A8%E7%9C%8B%E8%AD%B7-672313096201137/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCSUL8PUgd7jp29E0AaQemQQ"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区戎町5丁目3-13",
@@ -7904,7 +8088,21 @@
         "重症心身障害"
       ],
       "url": "https://plast-project.jp/",
-      "ward": "須磨区"
+      "ward": "須磨区",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/plast.project/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Plast%E3%83%97%E3%83%A9%E3%82%B9%E3%83%88%E6%83%B3%E3%81%84%E3%82%92%E5%8F%B6%E3%81%88%E3%82%8B%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%81%A8%E7%9C%8B%E8%AD%B7-672313096201137/"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCSUL8PUgd7jp29E0AaQemQQ"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市長田区日吉町5丁目2-13",
@@ -8130,9 +8328,19 @@
         "児童発達支援",
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "https://www.with-ac.com/shisetu/myohoji3/",
       "ward": "須磨区",
-      "message_source_note": "※このコメントは、ウィズ・ユー公式ホームページの共通の支援方針をもとに作成したものです。"
+      "message_source_note": "※このコメントは、ウィズ・ユー公式ホームページの共通の支援方針をもとに作成したものです。",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     },
     {
       "address": "兵庫県神戸市須磨区白川台3丁目61-2 アニモン白川407号",
@@ -8189,9 +8397,19 @@
         "児童発達支援",
         "放課後等デイ"
       ],
-      "url": "",
+      "url": "https://www.with-ac.com/shisetu/myohoji3/",
       "ward": "須磨区",
-      "message_source_note": "※このコメントは、ウィズ・ユー公式ホームページの共通の支援方針をもとに作成したものです。"
+      "message_source_note": "※このコメントは、ウィズ・ユー公式ホームページの共通の支援方針をもとに作成したものです。",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/across_with_you/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/withyoudayservice"
+        }
+      ]
     }
   ],
   "meta": {
