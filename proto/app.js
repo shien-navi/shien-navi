@@ -371,6 +371,25 @@ function renderWardChips(kobeWards, otherCities) {
   const el = document.getElementById("wardChips");
   el.innerHTML = "";
   if (kobeWards.length) {
+    // 「神戸市全体」タグ：神戸市の全区をまとめて選ぶ／外す
+    const allWrap = document.createElement("div");
+    allWrap.className = "chip-wrap";
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    const allSelected = kobeWards.every((w) => state.selectedWards.has(w));
+    allBtn.className = "filter-chip" + (allSelected ? " selected" : "");
+    allBtn.textContent = "神戸市全体";
+    allBtn.addEventListener("click", () => {
+      if (kobeWards.every((w) => state.selectedWards.has(w))) {
+        kobeWards.forEach((w) => state.selectedWards.delete(w));
+      } else {
+        kobeWards.forEach((w) => state.selectedWards.add(w));
+      }
+      buildFilterChips();
+      render();
+    });
+    allWrap.appendChild(allBtn);
+    el.appendChild(allWrap);
     el.appendChild(makeSubhead("神戸市"));
     const wrap = document.createElement("div");
     wrap.className = "chip-wrap";
