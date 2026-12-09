@@ -289,26 +289,158 @@ function applyConfigToHeader() {
   }
 }
 
-const CATEGORY_ORDER = ["児童福祉", "相談支援", "成人福祉", "障害児入所支援", "機関・窓口"];
+const CATEGORY_ORDER = ["児童福祉", "障害児入所支援", "成人福祉", "相談", "教育", "公的機関・窓口"];
+
+// エリアの並び：神戸市は市の区の並び、その他の市は総務省の市区町村コード順（兵庫県）
+const KOBE_WARD_ORDER = ["東灘区", "灘区", "中央区", "兵庫区", "北区", "長田区", "須磨区", "垂水区", "西区"];
+const CITY_ORDER = ["明石市", "伊丹市", "三田市"];
+
+// サービス種別の小見出しと並び（障害福祉サービスはWAM NETのサービス種別コード順）
+const SERVICE_GROUPS = [
+  { title: "障害福祉サービス", services: ["共同生活援助", "計画相談支援", "地域移行支援", "地域定着支援", "自立生活援助", "児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援", "障害児入所支援", "医療型障害児入所支援", "障害児相談支援"] },
+  { title: "相談・申請機関", services: ["相談・申請（行政）", "相談（公的機関）"] },
+  { title: "判定機関", services: ["相談・判定（行政）"] },
+  { title: "教育（学校・相談）", services: ["教育（学校・相談）"] },
+  { title: "居場所（地域の場）", services: ["居場所（地域の場）"] }
+];
+
+// こだわり・特徴タグのまとまり（同種のものを寄せる）
+const TAG_GROUPS = [
+  { title: "ニーズ・医療", tags: ["医療的ケア", "重症心身障害", "医療的ケア児等コーディネーター配置"] },
+  { title: "対象・障害種別", tags: ["身体障害", "知的障害", "精神障害", "発達障害", "障害児", "難病", "聴覚障害", "視覚障害", "肢体不自由", "病弱", "情緒障害", "言語障害", "ひきこもり"] },
+  { title: "利用条件", tags: ["送迎あり", "車いす対応", "土日祝開所", "予約制", "15歳以上"] },
+  { title: "専門職", tags: [] },
+  { title: "療育・支援内容", tags: ["学習支援", "運動療育", "個別療育", "感覚統合", "音楽療法", "SST", "言語支援", "プログラミング", "少人数", "入浴支援", "療育支援"] },
+  { title: "相談・手続き", tags: ["発達相談", "子育て相談", "保育相談", "手帳申請", "手当申請", "受給者証", "利用相談", "就学相談", "教育相談", "療育手帳判定", "施設入所相談", "児童相談所", "すこやか保育", "電話相談", "不登校", "いじめ"] },
+  { title: "学校・学級", tags: ["特別支援学校", "特別支援学級", "通級指導教室", "院内学級", "訪問教育", "小学校", "中学校", "高等部", "分教室", "幼・小・中・高", "保・幼・小・中・高", "小・中・高", "神戸大学"] },
+  { title: "居場所・地域", tags: ["居場所", "遊び場", "保護者", "保護者向け講習", "就学前", "一時預かり", "ボランティア", "有償ボランティア", "ピアカウンセリング", "社協", "木曜開催"] }
+];
 
 function buildFilterChips() {
-  const wards = [...new Set(state.facilities.map((f) => f.ward).filter(Boolean))];
+  const presentWards = [...new Set(state.facilities.map((f) => f.ward).filter(Boolean))];
+  const kobeWards = KOBE_WARD_ORDER.filter((w) => presentWards.includes(w));
+  const otherCities = [
+    ...CITY_ORDER.filter((c) => presentWards.includes(c)),
+    ...presentWards.filter((w) => !KOBE_WARD_ORDER.includes(w) && !CITY_ORDER.includes(w))
+  ];
   const categories = CATEGORY_ORDER.filter((c) =>
     state.facilities.some((f) => f.category === c)
   );
   const services = [...new Set(state.facilities.flatMap((f) => f._normalizedServices || []).filter(Boolean))];
+  const serviceLabels = new Set(Object.values(SERVICE_LABEL_MAP));
+  const specialistSet = new Set(state.facilities.flatMap((f) => getSpecialistTags(f)));
   const tags = [
     ...new Set([
       ...(state.config.quickTags || []),
       ...state.facilities.flatMap((f) => getSpecialistTags(f)),
       ...state.facilities.flatMap((f) => f.tags || [])
     ])
-  ];
+  ].filter((t) => !serviceLabels.has(t));
 
-  renderChipGroup("wardChips", wards, state.selectedWards);
+  renderWardChips(kobeWards, otherCities);
   renderChipGroup("categoryChips", categories, state.selectedCategories);
-  renderChipGroup("serviceChips", services, state.selectedServices);
-  renderChipGroup("tagChips", tags, state.selectedTags);
+  renderServiceChips(services);
+  renderTagChips(tags, specialistSet);
+}
+
+function makeChip(item, targetSet) {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "filter-chip" + (targetSet.has(item) ? " selected" : "");
+  btn.textContent = item;
+  btn.addEventListener("click", () => {
+    if (targetSet.has(item)) {
+      targetSet.delete(item);
+    } else {
+      targetSet.add(item);
+    }
+    btn.classList.toggle("selected");
+    render();
+  });
+  return btn;
+}
+
+function makeSubhead(text) {
+  const el = document.createElement("div");
+  el.className = "filter-subhead";
+  el.textContent = text;
+  return el;
+}
+
+function renderWardChips(kobeWards, otherCities) {
+  const el = document.getElementById("wardChips");
+  el.innerHTML = "";
+  if (kobeWards.length) {
+    el.appendChild(makeSubhead("神戸市"));
+    const wrap = document.createElement("div");
+    wrap.className = "chip-wrap";
+    kobeWards.forEach((w) => wrap.appendChild(makeChip(w, state.selectedWards)));
+    el.appendChild(wrap);
+  }
+  if (otherCities.length) {
+    const wrap = document.createElement("div");
+    wrap.className = "chip-wrap";
+    otherCities.forEach((c) => wrap.appendChild(makeChip(c, state.selectedWards)));
+    el.appendChild(wrap);
+  }
+}
+
+function renderServiceChips(services) {
+  const el = document.getElementById("serviceChips");
+  el.innerHTML = "";
+  const used = new Set();
+  SERVICE_GROUPS.forEach((group, idx) => {
+    const items = group.services.filter((s) => services.includes(s));
+    if (!items.length) return;
+    items.forEach((s) => used.add(s));
+    const head = document.createElement("button");
+    head.type = "button";
+    head.className = "filter-accordion-head";
+    head.textContent = group.title;
+    head.setAttribute("aria-expanded", idx === 0 ? "true" : "false");
+    const wrap = document.createElement("div");
+    wrap.className = "chip-wrap" + (idx === 0 ? "" : " hidden");
+    items.forEach((s) => wrap.appendChild(makeChip(s, state.selectedServices)));
+    head.addEventListener("click", () => {
+      const nowHidden = wrap.classList.toggle("hidden");
+      head.setAttribute("aria-expanded", nowHidden ? "false" : "true");
+    });
+    el.appendChild(head);
+    el.appendChild(wrap);
+  });
+  const rest = services.filter((s) => !used.has(s));
+  if (rest.length) {
+    const wrap = document.createElement("div");
+    wrap.className = "chip-wrap";
+    rest.forEach((s) => wrap.appendChild(makeChip(s, state.selectedServices)));
+    el.appendChild(wrap);
+  }
+}
+
+function renderTagChips(tags, specialistSet) {
+  const el = document.getElementById("tagChips");
+  el.innerHTML = "";
+  const used = new Set();
+  TAG_GROUPS.forEach((group) => {
+    const items = group.title === "専門職"
+      ? tags.filter((t) => specialistSet.has(t))
+      : group.tags.filter((t) => tags.includes(t));
+    if (!items.length) return;
+    items.forEach((t) => used.add(t));
+    el.appendChild(makeSubhead(group.title));
+    const wrap = document.createElement("div");
+    wrap.className = "chip-wrap";
+    items.forEach((t) => wrap.appendChild(makeChip(t, state.selectedTags)));
+    el.appendChild(wrap);
+  });
+  const rest = tags.filter((t) => !used.has(t));
+  if (rest.length) {
+    el.appendChild(makeSubhead("その他"));
+    const wrap = document.createElement("div");
+    wrap.className = "chip-wrap";
+    rest.forEach((t) => wrap.appendChild(makeChip(t, state.selectedTags)));
+    el.appendChild(wrap);
+  }
 }
 
 function renderChipGroup(containerId, items, targetSet) {

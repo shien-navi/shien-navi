@@ -765,3 +765,10 @@ html {
 @media (max-width: 1023px) {
   .to-top-btn { bottom: 84px; }
 }
+
+/* 絞り込みの小見出し・アコーディオン（2026-12-09 整理） */
+.chip-groups { display: flex; flex-direction: column; gap: 6px; }
+.filter-subhead { font-size: 12px; font-weight: 700; color: var(--color-muted, #5b6b7c); margin-top: 6px; }
+.filter-accordion-head { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 6px 2px; background: none; border: none; border-bottom: 1px solid var(--color-border, #d8dee6); font-size: 13px; font-weight: 700; color: inherit; cursor: pointer; text-align: left; }
+.filter-accordion-head::after { content: "▾"; font-size: 11px; color: var(--color-muted, #5b6b7c); }
+.filter-accordion-head[aria-expanded="false"]::after { content: "▸"; }
