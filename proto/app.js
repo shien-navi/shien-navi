@@ -789,9 +789,14 @@ init().catch((err) => {
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     toTopBtn.addEventListener("click", () => {
-      const target = document.getElementById("appView");
-      if (target) {
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      // 検索のトップ（「支援ナビ」見出しの下、一覧の先頭）へ戻る。
+      // 見出しは sticky で常に表示されるため、対象は通常フローにある一覧側の先頭にする。
+      const anchor = document.querySelector(".layout-shell");
+      const header = document.querySelector(".app-header");
+      if (anchor) {
+        const headerH = header ? header.offsetHeight : 0;
+        const y = anchor.getBoundingClientRect().top + window.scrollY - headerH - 8;
+        window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
       } else {
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
