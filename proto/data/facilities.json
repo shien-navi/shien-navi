@@ -15431,6 +15431,57 @@
       "ward": "須磨区"
     },
     {
+      "address": "兵庫県神戸市兵庫区七宮町1-10-4-2",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人いかり",
+      "email": "",
+      "facility_no": "2820700058",
+      "fax": "078-651-7802",
+      "geo": {
+        "lat": 34.6720622,
+        "lng": 135.1776828,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "運営規程に基づき、人員や管理運営の体制を整え、利用者への適正な共同生活援助の提供をめざしている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームいかり七宮",
+      "official": {
+        "corporation_no": "2140005003692",
+        "wam_no": "2820700058",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000338&facilityNumber=2820700058&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129747"
+      },
+      "phone": "078-651-1902",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700058_33_ホームいかり七宮",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助"
+      ],
+      "url": "https://www.ikari-kobe.org",
+      "ward": "兵庫区"
+    },
+    {
       "address": "兵庫県神戸市長田区西山町2丁目5-2",
       "capacity": null,
       "category": "成人福祉",
