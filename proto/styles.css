@@ -760,3 +760,8 @@ html {
   transition: opacity .25s, visibility .25s;
 }
 .to-top-btn.show { opacity: 1; visibility: visible; }
+
+/* スマホでは下部の「条件で絞り込む」バーに隠れないよう、バーの上に配置 */
+@media (max-width: 1023px) {
+  .to-top-btn { bottom: 84px; }
+}

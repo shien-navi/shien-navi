@@ -789,6 +789,11 @@ init().catch((err) => {
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     toTopBtn.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      const target = document.getElementById("appView");
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
     });
   }
