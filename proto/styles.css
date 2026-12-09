@@ -734,7 +734,11 @@ html {
 
 .intro-points p {
   font-size: calc(0.95rem * var(--font-scale));
-  line-height: 1.7;
+  line-height: 1.9;
+}
+
+.intro-points rt {
+  font-size: 0.55em;
 }
 
 .intro-footer {
