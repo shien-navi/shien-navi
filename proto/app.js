@@ -780,3 +780,15 @@ init().catch((err) => {
   document.getElementById("resultCountText").textContent = "データの読み込みに失敗しました";
   console.error(err);
 });
+  // ページトップへ戻るボタン
+  const toTopBtn = document.getElementById("toTopBtn");
+  if (toTopBtn) {
+    const onScroll = () => {
+      toTopBtn.classList.toggle("show", window.scrollY > 300);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    toTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
