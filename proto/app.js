@@ -17,6 +17,11 @@ const SERVICE_LABEL_MAP = {
   "保育所等訪問": "保育所等訪問支援",
   "保育所等訪問支援": "保育所等訪問支援",
   "障害児相談支援": "障害児相談支援",
+  "計画相談支援": "計画相談支援",
+  "地域移行支援": "地域移行支援",
+  "地域定着支援": "地域定着支援",
+  "共同生活援助": "共同生活援助",
+  "自立生活援助": "自立生活援助",
   "障害児入所支援": "障害児入所支援",
   "医療型障害児入所支援": "医療型障害児入所支援",
   "相談・申請（行政）": "相談・申請（行政）",
@@ -41,6 +46,7 @@ const state = {
   activeTab: "list",
   keyword: "",
   selectedWards: new Set(),
+  selectedCategories: new Set(),
   selectedServices: new Set(),
   selectedTags: new Set(),
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
@@ -283,8 +289,13 @@ function applyConfigToHeader() {
   }
 }
 
+const CATEGORY_ORDER = ["児童福祉", "相談支援", "成人福祉", "障害児入所支援", "機関・窓口"];
+
 function buildFilterChips() {
   const wards = [...new Set(state.facilities.map((f) => f.ward).filter(Boolean))];
+  const categories = CATEGORY_ORDER.filter((c) =>
+    state.facilities.some((f) => f.category === c)
+  );
   const services = [...new Set(state.facilities.flatMap((f) => f._normalizedServices || []).filter(Boolean))];
   const tags = [
     ...new Set([
@@ -295,6 +306,7 @@ function buildFilterChips() {
   ];
 
   renderChipGroup("wardChips", wards, state.selectedWards);
+  renderChipGroup("categoryChips", categories, state.selectedCategories);
   renderChipGroup("serviceChips", services, state.selectedServices);
   renderChipGroup("tagChips", tags, state.selectedTags);
 }
@@ -327,6 +339,9 @@ function getFilteredFacilities() {
       return false;
     }
     if (state.selectedWards.size > 0 && !state.selectedWards.has(f.ward)) {
+      return false;
+    }
+    if (state.selectedCategories.size > 0 && !state.selectedCategories.has(f.category)) {
       return false;
     }
     if (state.selectedServices.size > 0) {
@@ -443,7 +458,7 @@ function render() {
             : ""
         }
         ${
-          f.service_type === "障害児相談支援"
+          ["障害児相談支援", "計画相談支援"].includes(f.service_type)
             ? `<div class="card-service-line acceptance-line">
                 <span class="service-label">受け入れ状況</span>
                 <span class="acceptance-pill ${f.acceptance && f.acceptance.status === "可能" ? "acc-ok" : f.acceptance && f.acceptance.status === "要相談" ? "acc-consult" : f.acceptance && f.acceptance.status === "困難" ? "acc-hard" : "acc-unknown"}">${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}</span>
@@ -518,6 +533,7 @@ function goToRelated(targetId) {
     // 絞り込みで非表示の場合はフィルタを解除して一覧に戻す
     state.keyword = "";
     state.selectedWards.clear();
+    state.selectedCategories.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
     document.getElementById("keywordInput").value = "";
@@ -575,9 +591,9 @@ function openDetailModal(f) {
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
       ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
       ${
-        !["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援"].includes(f.service_type)
+        !["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援", "計画相談支援"].includes(f.service_type)
           ? ""
-          : f.service_type === "障害児相談支援"
+          : ["障害児相談支援", "計画相談支援"].includes(f.service_type)
           ? `<dt>受け入れ状況</dt><dd>${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点・神戸市公表一覧）${f.acceptance && f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>
       <dt>対象エリア</dt><dd>${escapeHtml(((f.soudan_detail || {}).service_areas || []).join("、") || "—")}</dd>
       <dt>相談支援専門員</dt><dd>${escapeHtml((f.soudan_detail || {}).staff_count != null ? String((f.soudan_detail || {}).staff_count) + "人" : "—")}</dd>
@@ -694,6 +710,7 @@ function bindEvents() {
   document.getElementById("resetFilterBtn").addEventListener("click", () => {
     state.keyword = "";
     state.selectedWards.clear();
+    state.selectedCategories.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
     document.getElementById("keywordInput").value = "";
