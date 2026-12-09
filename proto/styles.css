@@ -772,3 +772,6 @@ html {
 .filter-accordion-head { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 6px 2px; background: none; border: none; border-bottom: 1px solid var(--color-border, #d8dee6); font-size: 13px; font-weight: 700; color: inherit; cursor: pointer; text-align: left; }
 .filter-accordion-head::after { content: "▾"; font-size: 11px; color: var(--color-muted, #5b6b7c); }
 .filter-accordion-head[aria-expanded="false"]::after { content: "▸"; }
+
+/* エリアの各ブロックは全幅にして、チップの先頭位置をそろえる */
+.chip-groups > * { width: 100%; }

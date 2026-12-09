@@ -421,26 +421,31 @@ function renderTagChips(tags, specialistSet) {
   const el = document.getElementById("tagChips");
   el.innerHTML = "";
   const used = new Set();
-  TAG_GROUPS.forEach((group) => {
-    const items = group.title === "専門職"
+  const groups = TAG_GROUPS.map((group) => ({
+    title: group.title,
+    items: group.title === "専門職"
       ? tags.filter((t) => specialistSet.has(t))
-      : group.tags.filter((t) => tags.includes(t));
-    if (!items.length) return;
-    items.forEach((t) => used.add(t));
-    el.appendChild(makeSubhead(group.title));
+      : group.tags.filter((t) => tags.includes(t))
+  })).filter((g) => g.items.length);
+  const rest = tags.filter((t) => !groups.some((g) => g.items.includes(t)));
+  if (rest.length) groups.push({ title: "その他", items: rest });
+  groups.forEach((group, idx) => {
+    group.items.forEach((t) => used.add(t));
+    const head = document.createElement("button");
+    head.type = "button";
+    head.className = "filter-accordion-head";
+    head.textContent = group.title;
+    head.setAttribute("aria-expanded", idx === 0 ? "true" : "false");
     const wrap = document.createElement("div");
-    wrap.className = "chip-wrap";
-    items.forEach((t) => wrap.appendChild(makeChip(t, state.selectedTags)));
+    wrap.className = "chip-wrap" + (idx === 0 ? "" : " hidden");
+    group.items.forEach((t) => wrap.appendChild(makeChip(t, state.selectedTags)));
+    head.addEventListener("click", () => {
+      const nowHidden = wrap.classList.toggle("hidden");
+      head.setAttribute("aria-expanded", nowHidden ? "false" : "true");
+    });
+    el.appendChild(head);
     el.appendChild(wrap);
   });
-  const rest = tags.filter((t) => !used.has(t));
-  if (rest.length) {
-    el.appendChild(makeSubhead("その他"));
-    const wrap = document.createElement("div");
-    wrap.className = "chip-wrap";
-    rest.forEach((t) => wrap.appendChild(makeChip(t, state.selectedTags)));
-    el.appendChild(wrap);
-  }
 }
 
 function renderChipGroup(containerId, items, targetSet) {
