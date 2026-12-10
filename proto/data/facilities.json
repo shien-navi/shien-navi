@@ -8573,6 +8573,16 @@
       "resource_id": "2870700057_soudan",
       "resource_type": "facility",
       "service_type": "障害児相談支援",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "soudan_detail": {
         "business_hours_text": "月～金　9：00～19：00\n土日祝　9：00～17：00",
         "feature_text": null,
@@ -13165,6 +13175,16 @@
       "resource_id": "2830700064_52",
       "resource_type": "facility",
       "service_type": "計画相談支援",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "soudan_detail": {
         "business_hours_text": "月〜金 9：00〜19：00 土日祝 9：00〜17：00",
         "feature_text": "主に知的障害児童を専門にしておりましたが、大人の知的障害、精神障害者にご対応できます。",
@@ -13231,6 +13251,16 @@
       "resource_id": "2830700098_52",
       "resource_type": "facility",
       "service_type": "計画相談支援",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "soudan_detail": {
         "business_hours_text": "月〜金 9：00〜17：30 土日祝 お休み",
         "feature_text": null,
@@ -14256,6 +14286,16 @@
       "resource_id": "2830700064_53",
       "resource_type": "facility",
       "service_type": "地域移行支援",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
@@ -14853,6 +14893,16 @@
       "resource_id": "2830700064_54",
       "resource_type": "facility",
       "service_type": "地域定着支援",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
@@ -16560,6 +16610,16 @@
       "resource_id": "2820700108_33",
       "resource_type": "facility",
       "service_type": "共同生活援助",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
@@ -16612,6 +16672,16 @@
       "resource_id": "2820700090_33",
       "resource_type": "facility",
       "service_type": "共同生活援助",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
@@ -16664,6 +16734,16 @@
       "resource_id": "2820700165_33",
       "resource_type": "facility",
       "service_type": "共同生活援助",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
@@ -16717,6 +16797,16 @@
       "resource_id": "2820700017_33",
       "resource_type": "facility",
       "service_type": "共同生活援助",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
@@ -16771,6 +16861,16 @@
       "resource_id": "2820700066_33",
       "resource_type": "facility",
       "service_type": "共同生活援助",
+      "sns": [
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/kobeseirei/"
+        },
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Kobe.seirei"
+        }
+      ],
       "source_flags": {
         "manual_survey": false,
         "mymap": false,
