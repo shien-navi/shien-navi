@@ -11671,7 +11671,7 @@
       "ward": "中央区"
     },
     {
-      "address": "兵庫県神戸市須磨区竜が台（住所は要確認）",
+      "address": "兵庫県神戸市須磨区竜が台6丁目15-1",
       "capacity": null,
       "category": "教育",
       "closed_days": "",
@@ -11679,9 +11679,9 @@
       "facility_no": "",
       "fax": "",
       "geo": {
-        "lat": null,
-        "lng": null,
-        "source": "unconfirmed"
+        "lat": 34.6742083,
+        "lng": 135.0912206,
+        "source": "geocode"
       },
       "hours": {
         "holiday": "",
@@ -11783,7 +11783,7 @@
       "ward": "長田区"
     },
     {
-      "address": "兵庫県神戸市須磨区西落合（住所は要確認）",
+      "address": "兵庫県神戸市須磨区西落合7丁目1-3",
       "capacity": null,
       "category": "教育",
       "closed_days": "",
@@ -11791,9 +11791,9 @@
       "facility_no": "",
       "fax": "",
       "geo": {
-        "lat": null,
-        "lng": null,
-        "source": "unconfirmed"
+        "lat": 34.6819378,
+        "lng": 135.0892344,
+        "source": "geocode"
       },
       "hours": {
         "holiday": "",
