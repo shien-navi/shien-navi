@@ -15495,7 +15495,7 @@
       },
       "message": "障害者が地域で当たり前に暮らせるよう、共同生活住居で入浴・排せつ・食事などの介助や相談、その他の日常生活支援を行っている",
       "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
-      "name": "ホームシティライト",
+      "name": "ホームシティライト ててる",
       "official": {
         "corporation_no": "5140005004044",
         "wam_no": "2820600043",
@@ -15508,7 +15508,7 @@
         "wheelchair": ""
       },
       "related_services": [],
-      "resource_id": "2820600043_33",
+      "resource_id": "2820600043_33_ホームシティライトててる",
       "resource_type": "facility",
       "service_type": "共同生活援助",
       "source_flags": {
@@ -15521,11 +15521,116 @@
       "tags": [
         "共同生活援助",
         "夜間支援あり",
-        "小規模ホーム",
-        "複数住居"
+        "小規模ホーム"
       ],
       "url": "http://citylights-kobe.sakura.ne.jp/",
       "ward": "長田区"
+    },
+    {
+      "address": "兵庫県神戸市兵庫区大開通8丁目2 県営大開高層住宅1号棟1115号",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人シティライト",
+      "email": "",
+      "facility_no": "2820600043",
+      "fax": "078-579-1471",
+      "geo": {
+        "lat": 34.669965,
+        "lng": 135.1614392,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "障害者が地域で当たり前に暮らせるよう、共同生活住居で入浴・排せつ・食事などの介助や相談、その他の日常生活支援を行っている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームシティライト ひまわり",
+      "official": {
+        "corporation_no": "5140005004044",
+        "wam_no": "2820600043",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000369&facilityNumber=2820600043&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129728"
+      },
+      "phone": "078-579-1470",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600043_33_ホームシティライトひまわり",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "小規模ホーム"
+      ],
+      "url": "http://citylights-kobe.sakura.ne.jp/",
+      "ward": "兵庫区"
+    },
+    {
+      "address": "兵庫県神戸市兵庫区大開通8丁目2 県営大開高層住宅1号棟119号",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人シティライト",
+      "email": "",
+      "facility_no": "2820600043",
+      "fax": "078-579-1471",
+      "geo": {
+        "lat": 34.669965,
+        "lng": 135.1614392,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "障害者が地域で当たり前に暮らせるよう、共同生活住居で入浴・排せつ・食事などの介助や相談、その他の日常生活支援を行っている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームシティライト たんぽぽ",
+      "official": {
+        "corporation_no": "5140005004044",
+        "wam_no": "2820600043",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000369&facilityNumber=2820600043&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129728"
+      },
+      "phone": "078-579-1470",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600043_33_ホームシティライトたんぽぽ",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "小規模ホーム"
+      ],
+      "url": "http://citylights-kobe.sakura.ne.jp/",
+      "ward": "兵庫区"
     },
     {
       "address": "兵庫県神戸市長田区五位ノ池町三丁目７番１３号",
@@ -15725,8 +15830,113 @@
       "tags": [
         "共同生活援助",
         "夜間支援あり",
-        "小規模ホーム",
-        "複数住居"
+        "小規模ホーム"
+      ],
+      "url": "http://g.co/kgs/w838fD",
+      "ward": "長田区"
+    },
+    {
+      "address": "兵庫県神戸市長田区西丸山町1-6-13",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "合同会社エンゼル",
+      "email": "",
+      "facility_no": "2820600126",
+      "fax": "078-647-8068",
+      "geo": {
+        "lat": 34.6850914,
+        "lng": 135.1410967,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "利用者の意思と人格を尊重し、常に利用者の立場に立った共同生活援助の提供を確保している",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "エール丸山",
+      "official": {
+        "corporation_no": "1140003015955",
+        "wam_no": "2820600126",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000031&facilityNumber=2820600126&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000063348"
+      },
+      "phone": "078-647-8058",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600126_33_エール丸山",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "小規模ホーム"
+      ],
+      "url": "http://g.co/kgs/w838fD",
+      "ward": "長田区"
+    },
+    {
+      "address": "兵庫県神戸市長田区西丸山町4-9-9",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "合同会社エンゼル",
+      "email": "",
+      "facility_no": "2820600126",
+      "fax": "078-647-8068",
+      "geo": {
+        "lat": 34.6860747,
+        "lng": 135.138855,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "利用者の意思と人格を尊重し、常に利用者の立場に立った共同生活援助の提供を確保している",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "エール丸山2",
+      "official": {
+        "corporation_no": "1140003015955",
+        "wam_no": "2820600126",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000031&facilityNumber=2820600126&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000063348"
+      },
+      "phone": "078-647-8058",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600126_33_エール丸山2",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "小規模ホーム"
       ],
       "url": "http://g.co/kgs/w838fD",
       "ward": "長田区"
@@ -16336,14 +16546,115 @@
       },
       "tags": [
         "共同生活援助",
-        "小規模ホーム",
-        "複数住居"
+        "小規模ホーム"
       ],
       "url": "",
       "ward": "長田区"
     },
     {
-      "address": "兵庫県神戸市須磨区行幸町１丁目１-35ル・パレ須磨202・302",
+      "address": "兵庫県神戸市長田区東尻池町1丁目10番16号",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "特定非営利活動法人Ｋ．Ｏ．Ｂ．Ｅ",
+      "email": "",
+      "facility_no": "2820600092",
+      "fax": "",
+      "geo": {
+        "lat": 34.6625575,
+        "lng": 135.1558347,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "",
+      "name": "グループホームELMO",
+      "official": {
+        "corporation_no": "2140005021439",
+        "wam_no": "2820600092",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000829&facilityNumber=2820600092&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000114260"
+      },
+      "phone": "0785156101",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600092_33_グループホームELMO",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "小規模ホーム"
+      ],
+      "url": "",
+      "ward": "長田区"
+    },
+    {
+      "address": "兵庫県神戸市長田区東尻池町2-3-10",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "特定非営利活動法人Ｋ．Ｏ．Ｂ．Ｅ",
+      "email": "",
+      "facility_no": "2820600092",
+      "fax": "",
+      "geo": {
+        "lat": 34.6611917,
+        "lng": 135.1564739,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "",
+      "name": "グループホームEpoch",
+      "official": {
+        "corporation_no": "2140005021439",
+        "wam_no": "2820600092",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000829&facilityNumber=2820600092&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000114260"
+      },
+      "phone": "0785156101",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600092_33_グループホームEpoch",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "小規模ホーム"
+      ],
+      "url": "",
+      "ward": "長田区"
+    },
+    {
+      "address": "兵庫県神戸市須磨区行幸町１丁目１-35ル・パレ須磨202",
       "capacity": null,
       "category": "成人福祉",
       "closed_days": "日月火水木金土",
@@ -16363,7 +16674,7 @@
       },
       "message": "「一室でも多く、一日でも早く」を掲げ、親亡き後も安心して暮らせる住まいをめざしている",
       "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
-      "name": "ほたるの里　神戸須磨",
+      "name": "ほたるの里　神戸須磨202",
       "official": {
         "corporation_no": "6140005025254",
         "wam_no": "2820700140",
@@ -16376,7 +16687,7 @@
         "wheelchair": ""
       },
       "related_services": [],
-      "resource_id": "2820700140_33",
+      "resource_id": "2820700140_33_ほたるの里神戸須磨202",
       "resource_type": "facility",
       "service_type": "共同生活援助",
       "source_flags": {
@@ -16388,11 +16699,164 @@
       },
       "tags": [
         "共同生活援助",
-        "夜間支援あり",
-        "複数住居"
+        "夜間支援あり"
       ],
       "url": "",
       "ward": "須磨区"
+    },
+    {
+      "address": "兵庫県神戸市須磨区行幸町１丁目１-35ル・パレ須磨302",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "日月火水木金土",
+      "corporation_name": "特定非営利活動法人　神戸福祉事業支援友の会",
+      "email": "",
+      "facility_no": "2820700140",
+      "fax": "078-585-5843",
+      "geo": {
+        "lat": 34.64517563,
+        "lng": 135.12531208
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "「一室でも多く、一日でも早く」を掲げ、親亡き後も安心して暮らせる住まいをめざしている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ほたるの里　神戸須磨302",
+      "official": {
+        "corporation_no": "6140005025254",
+        "wam_no": "2820700140",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2811000000038&facilityNumber=2820700140&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000053457"
+      },
+      "phone": "078-585-5843",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700140_33_ほたるの里神戸須磨302",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり"
+      ],
+      "url": "",
+      "ward": "須磨区"
+    },
+    {
+      "address": "兵庫県神戸市須磨区行幸町１丁目１-35ル・パレ須磨502",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "日月火水木金土",
+      "corporation_name": "特定非営利活動法人　神戸福祉事業支援友の会",
+      "email": "",
+      "facility_no": "2820700140",
+      "fax": "078-585-5843",
+      "geo": {
+        "lat": 34.64517563,
+        "lng": 135.12531208
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "「一室でも多く、一日でも早く」を掲げ、親亡き後も安心して暮らせる住まいをめざしている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ほたるの里　神戸須磨502",
+      "official": {
+        "corporation_no": "6140005025254",
+        "wam_no": "2820700140",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2811000000038&facilityNumber=2820700140&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000053457"
+      },
+      "phone": "078-585-5843",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700140_33_ほたるの里神戸須磨502",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり"
+      ],
+      "url": "",
+      "ward": "須磨区"
+    },
+    {
+      "address": "兵庫県神戸市垂水区千鳥が丘3丁目24-70",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "日月火水木金土",
+      "corporation_name": "特定非営利活動法人　神戸福祉事業支援友の会",
+      "email": "",
+      "facility_no": "2820700140",
+      "fax": "078-585-5843",
+      "geo": {
+        "lat": 34.6446672,
+        "lng": 135.0597292,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "「一室でも多く、一日でも早く」を掲げ、親亡き後も安心して暮らせる住まいをめざしている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ほたるの里　神戸千鳥が丘",
+      "official": {
+        "corporation_no": "6140005025254",
+        "wam_no": "2820700140",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2811000000038&facilityNumber=2820700140&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000053457"
+      },
+      "phone": "078-585-5843",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700140_33_ほたるの里神戸千鳥が丘",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり"
+      ],
+      "url": "",
+      "ward": "垂水区"
     },
     {
       "address": "兵庫県神戸市須磨区車字長者平904番地の1-2号棟　103/104",
@@ -16962,11 +17426,64 @@
         "共同生活援助",
         "精神障害",
         "夜間支援あり",
-        "小規模ホーム",
-        "複数住居"
+        "小規模ホーム"
       ],
       "url": "http://nposumamirai.blogspot.jp/",
       "ward": "須磨区"
+    },
+    {
+      "address": "兵庫県神戸市長田区北町3-2",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "特定非営利活動法人　すまみらい",
+      "email": "",
+      "facility_no": "2820700033",
+      "fax": "078-733-1333",
+      "geo": {
+        "lat": 34.6645853,
+        "lng": 135.1516208,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "利用者の意思と人格を尊重し、立場に立った共同生活援助の提供に努めている。地域との結びつきを重視し、関係機関との連携に努めている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "風の家ハミング",
+      "official": {
+        "corporation_no": "2140005003899",
+        "wam_no": "2820700033",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000457&facilityNumber=2820700033&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129742"
+      },
+      "phone": "090-3847-3738",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700033_33_風の家ハミング",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "精神障害",
+        "夜間支援あり",
+        "小規模ホーム"
+      ],
+      "url": "http://nposumamirai.blogspot.jp/",
+      "ward": "長田区"
     },
     {
       "address": "兵庫県神戸市須磨区飛松町三丁目6-14",
@@ -16989,7 +17506,7 @@
       },
       "message": "利用者の意思と人格を尊重し、利用者の立場に立った適切かつ円滑な共同生活援助の提供を目的としている",
       "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
-      "name": "パインクレイン",
+      "name": "パインクレイン壱番館",
       "official": {
         "corporation_no": "2140001099479",
         "wam_no": "2820700082",
@@ -17002,7 +17519,59 @@
         "wheelchair": ""
       },
       "related_services": [],
-      "resource_id": "2820700082_33",
+      "resource_id": "2820700082_33_パインクレイン壱番館",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり"
+      ],
+      "url": "https://syocacu.com/",
+      "ward": "須磨区"
+    },
+    {
+      "address": "兵庫県神戸市須磨区平田町2丁目3-22-706号",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "株式会社松鶴",
+      "email": "",
+      "facility_no": "2820700082",
+      "fax": "078-754-6642",
+      "geo": {
+        "lat": 34.6607969,
+        "lng": 135.1341122,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "利用者の意思と人格を尊重し、利用者の立場に立った適切かつ円滑な共同生活援助の提供を目的としている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "パインクレイン弐番館",
+      "official": {
+        "corporation_no": "2140001099479",
+        "wam_no": "2820700082",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000677&facilityNumber=2820700082&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000028709"
+      },
+      "phone": "078-754-6640",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700082_33_パインクレイン弐番館",
       "resource_type": "facility",
       "service_type": "共同生活援助",
       "source_flags": {
@@ -17015,7 +17584,59 @@
       "tags": [
         "共同生活援助",
         "夜間支援あり",
-        "複数住居"
+        "小規模ホーム"
+      ],
+      "url": "https://syocacu.com/",
+      "ward": "須磨区"
+    },
+    {
+      "address": "兵庫県神戸市須磨区大田町5丁目3-17",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "株式会社松鶴",
+      "email": "",
+      "facility_no": "2820700082",
+      "fax": "078-754-6642",
+      "geo": {
+        "lat": 34.6562025,
+        "lng": 135.1332372,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "利用者の意思と人格を尊重し、利用者の立場に立った適切かつ円滑な共同生活援助の提供を目的としている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "パインクレイン参番館",
+      "official": {
+        "corporation_no": "2140001099479",
+        "wam_no": "2820700082",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000677&facilityNumber=2820700082&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000028709"
+      },
+      "phone": "078-754-6640",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820700082_33_パインクレイン参番館",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり"
       ],
       "url": "https://syocacu.com/",
       "ward": "須磨区"
@@ -17142,7 +17763,7 @@
       },
       "message": "集団生活への疑問も抱きながら、外界と隔絶されることなく地域で生活していく手段として、グループホームの取り組みを進めている",
       "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
-      "name": "ホームえんぴつの家",
+      "name": "ホームえんぴつの家 たろう",
       "official": {
         "corporation_no": "5140005002329",
         "wam_no": "2820600027",
@@ -17155,7 +17776,7 @@
         "wheelchair": ""
       },
       "related_services": [],
-      "resource_id": "2820600027_33",
+      "resource_id": "2820600027_33_ホームえんぴつの家たろう",
       "resource_type": "facility",
       "service_type": "共同生活援助",
       "source_flags": {
@@ -17170,10 +17791,227 @@
         "夜間支援あり",
         "重度障害者支援",
         "医療的ケア",
-        "複数住居"
+        "小規模ホーム"
       ],
       "url": "https://enpitsunoie.com/",
       "ward": "長田区"
+    },
+    {
+      "address": "兵庫県神戸市東灘区魚崎北町3-8-24",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人えんぴつの家",
+      "email": "",
+      "facility_no": "2820600027",
+      "fax": "078-231-5281",
+      "geo": {
+        "lat": 34.71662,
+        "lng": 135.2716272,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "集団生活への疑問も抱きながら、外界と隔絶されることなく地域で生活していく手段として、グループホームの取り組みを進めている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームえんぴつの家 なな",
+      "official": {
+        "corporation_no": "5140005002329",
+        "wam_no": "2820600027",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000340&facilityNumber=2820600027&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129718"
+      },
+      "phone": "078-612-0380",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600027_33_ホームえんぴつの家なな",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "重度障害者支援",
+        "医療的ケア",
+        "小規模ホーム"
+      ],
+      "url": "https://enpitsunoie.com/",
+      "ward": "東灘区"
+    },
+    {
+      "address": "兵庫県神戸市灘区摩耶海岸通2丁目3-5-112・113",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人えんぴつの家",
+      "email": "",
+      "facility_no": "2820600027",
+      "fax": "078-231-5281",
+      "geo": {
+        "lat": 34.7021822,
+        "lng": 135.2220264,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "集団生活への疑問も抱きながら、外界と隔絶されることなく地域で生活していく手段として、グループホームの取り組みを進めている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームえんぴつの家 なぎさ",
+      "official": {
+        "corporation_no": "5140005002329",
+        "wam_no": "2820600027",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000340&facilityNumber=2820600027&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129718"
+      },
+      "phone": "078-612-0380",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600027_33_ホームえんぴつの家なぎさ",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "重度障害者支援",
+        "医療的ケア"
+      ],
+      "url": "https://enpitsunoie.com/",
+      "ward": "灘区"
+    },
+    {
+      "address": "兵庫県神戸市中央区若菜通6-4-28",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人えんぴつの家",
+      "email": "",
+      "facility_no": "2820600027",
+      "fax": "078-231-5281",
+      "geo": {
+        "lat": 34.7009236,
+        "lng": 135.2013939,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "集団生活への疑問も抱きながら、外界と隔絶されることなく地域で生活していく手段として、グループホームの取り組みを進めている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームえんぴつの家 つぼみ",
+      "official": {
+        "corporation_no": "5140005002329",
+        "wam_no": "2820600027",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000340&facilityNumber=2820600027&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129718"
+      },
+      "phone": "078-612-0380",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600027_33_ホームえんぴつの家つぼみ",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "重度障害者支援",
+        "医療的ケア"
+      ],
+      "url": "https://enpitsunoie.com/",
+      "ward": "中央区"
+    },
+    {
+      "address": "兵庫県神戸市中央区国香通4-1-15",
+      "capacity": null,
+      "category": "成人福祉",
+      "closed_days": "",
+      "corporation_name": "社会福祉法人えんぴつの家",
+      "email": "",
+      "facility_no": "2820600027",
+      "fax": "078-231-5281",
+      "geo": {
+        "lat": 34.7021764,
+        "lng": 135.2023217,
+        "source": "geocode"
+      },
+      "hours": {
+        "holiday": "",
+        "saturday": "",
+        "sunday": "",
+        "weekday": ""
+      },
+      "message": "集団生活への疑問も抱きながら、外界と隔絶されることなく地域で生活していく手段として、グループホームの取り組みを進めている",
+      "message_source_note": "※このコメントは、WAM NETの公表情報「事業所等の運営に関する方針」をもとに要約したものです。",
+      "name": "ホームえんぴつの家 くにか",
+      "official": {
+        "corporation_no": "5140005002329",
+        "wam_no": "2820600027",
+        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000340&facilityNumber=2820600027&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129718"
+      },
+      "phone": "078-612-0380",
+      "quick_info": {
+        "staff": "",
+        "transport": "",
+        "wheelchair": ""
+      },
+      "related_services": [],
+      "resource_id": "2820600027_33_ホームえんぴつの家くにか",
+      "resource_type": "facility",
+      "service_type": "共同生活援助",
+      "source_flags": {
+        "manual_survey": false,
+        "mymap": false,
+        "source": "wam_opendata",
+        "status": "active",
+        "wam": false
+      },
+      "tags": [
+        "共同生活援助",
+        "夜間支援あり",
+        "重度障害者支援",
+        "医療的ケア"
+      ],
+      "url": "https://enpitsunoie.com/",
+      "ward": "中央区"
     },
     {
       "address": "兵庫県神戸市長田区前原町1丁目5番32",
