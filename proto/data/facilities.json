@@ -9088,11 +9088,6 @@
       "related_services": [
         {
           "name": "相談支援事業所かざみどり",
-          "resource_id": "2830800179_52",
-          "service_type": "計画相談支援"
-        },
-        {
-          "name": "相談支援事業所かざみどり",
           "resource_id": "2830700205_52",
           "service_type": "計画相談支援"
         }
@@ -10385,7 +10380,7 @@
         "保健師",
         "子育て相談"
       ],
-      "url": "",
+      "url": "https://www.city.kobe.lg.jp/a86732/kosodate/sodan/consult/hattatsusodan.html",
       "ward": "須磨区"
     },
     {
@@ -10441,7 +10436,7 @@
         "保健師",
         "子育て相談"
       ],
-      "url": "",
+      "url": "https://www.city.kobe.lg.jp/a86732/kosodate/sodan/consult/hattatsusodan.html",
       "ward": "須磨区"
     },
     {
@@ -10498,7 +10493,7 @@
         "手当申請",
         "利用相談"
       ],
-      "url": "",
+      "url": "https://www.city.kobe.lg.jp/a97737/shise/index.html",
       "ward": "須磨区"
     },
     {
@@ -10555,7 +10550,7 @@
         "手当申請",
         "利用相談"
       ],
-      "url": "",
+      "url": "https://www.city.kobe.lg.jp/a97737/shise/index.html",
       "ward": "須磨区"
     },
     {
@@ -10610,7 +10605,7 @@
         "すこやか保育",
         "保育相談"
       ],
-      "url": "",
+      "url": "https://www.city.kobe.lg.jp/a65174/kosodate/shien/support/sukoyaka.html",
       "ward": "須磨区"
     },
     {
@@ -12396,7 +12391,7 @@
         "すこやか保育",
         "保育相談"
       ],
-      "url": "",
+      "url": "https://www.city.kobe.lg.jp/a65174/kosodate/shien/support/sukoyaka.html",
       "ward": "須磨区"
     },
     {
@@ -12887,77 +12882,6 @@
       "soudan_detail": {
         "business_hours_text": "月曜日〜金曜日 9：00〜18：00 (祝・お盆・年末年始は除く)",
         "feature_text": "児から者への移行も対応できます。男女在籍ありです。丁寧な対応を心掛けています。",
-        "ippan_ikou": false,
-        "ippan_teichaku": false,
-        "jido_soudan": true,
-        "keikaku_soudan": true,
-        "service_areas": [],
-        "staff_count": 4
-      },
-      "source_flags": {
-        "manual_survey": false,
-        "mymap": false,
-        "source": "wam_opendata",
-        "status": "active",
-        "wam": false
-      },
-      "tags": [
-        "計画相談支援"
-      ],
-      "url": "",
-      "ward": "須磨区"
-    },
-    {
-      "acceptance": {
-        "as_of": "2026-12",
-        "reason": null,
-        "source": "神戸市【計画相談支援・障害児相談支援】受け入れ状況・事業所一覧（2026年12月時点）",
-        "status": "困難"
-      },
-      "address": "兵庫県神戸市須磨区東落合３丁目１２番１５号　クイーンズコートB棟１０１",
-      "capacity": null,
-      "category": "相談",
-      "closed_days": "土日祝　事業所の定める休日",
-      "corporation_name": "一般社団法人神戸かざみどり福祉会",
-      "email": "",
-      "facility_no": "2830800179",
-      "fax": "",
-      "geo": {
-        "lat": 34.68370152,
-        "lng": 135.10487144
-      },
-      "hours": {
-        "holiday": "",
-        "saturday": "",
-        "sunday": "",
-        "weekday": "09:00-18:00"
-      },
-      "message": "",
-      "name": "相談支援事業所かざみどり",
-      "official": {
-        "corporation_no": "2140005026982",
-        "wam_no": "2830800179",
-        "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810800000079&facilityNumber=2830800179&bunjoNumber=000000&serviceType=52&serviceSubNumber=A0000126508"
-      },
-      "phone": "078-330-5057",
-      "quick_info": {
-        "staff": "",
-        "transport": "",
-        "wheelchair": ""
-      },
-      "related_services": [
-        {
-          "name": "相談支援事業所かざみどり",
-          "resource_id": "2870700172_soudan",
-          "service_type": "障害児相談支援"
-        }
-      ],
-      "resource_id": "2830800179_52",
-      "resource_type": "facility",
-      "service_type": "計画相談支援",
-      "soudan_detail": {
-        "business_hours_text": null,
-        "feature_text": null,
         "ippan_ikou": false,
         "ippan_teichaku": false,
         "jido_soudan": true,
