@@ -723,24 +723,6 @@ html {
   font-size: calc(0.88rem * var(--font-scale));
 }
 
-/* 「詳しく見る」モーダル冒頭の要点ボックス */
-.intro-points {
-  margin-top: 12px;
-  padding: 2px 14px 10px;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
-  border-radius: 10px;
-}
-
-.intro-points p {
-  font-size: calc(0.95rem * var(--font-scale));
-  line-height: 1.9;
-}
-
-.intro-points rt {
-  font-size: 0.55em;
-}
-
 .intro-footer {
   margin: 28px 0 8px;
   text-align: center;

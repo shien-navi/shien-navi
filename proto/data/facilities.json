@@ -3,7 +3,7 @@
     {
       "address": "兵庫県神戸市長田区西丸山町2丁目14-3",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -67,7 +67,7 @@
     {
       "address": "兵庫県神戸市長田区西丸山町2丁目14-3",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -131,7 +131,7 @@
     {
       "address": "兵庫県神戸市長田区丸山町２丁目３−５０神戸市総合療育センター内",
       "capacity": 92,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日・年末年始",
       "corporation_no": "9000020281000",
       "email": "",
@@ -190,7 +190,7 @@
     {
       "address": "兵庫県神戸市長田区丸山町２丁目３−５０神戸総合療育センター内",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日・年末年始",
       "corporation_no": "9000020281000",
       "email": "",
@@ -249,7 +249,7 @@
     {
       "address": "兵庫県神戸市長田区丸山町２丁目３−５０神戸総合療育センター内",
       "capacity": 30,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日・年末年始",
       "corporation_no": "9000020281000",
       "email": "",
@@ -313,7 +313,7 @@
     {
       "address": "兵庫県神戸市長田区丸山町２丁目３−５０神戸総合療育センター内",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日・年末年始",
       "corporation_no": "9000020281000",
       "email": "",
@@ -377,7 +377,7 @@
     {
       "address": "兵庫県神戸市長田区丸山町２丁目３−５０神戸総合療育センター内",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日・年末年始",
       "corporation_no": "9000020281000",
       "email": "",
@@ -441,7 +441,7 @@
     {
       "address": "兵庫県神戸市兵庫区水木通4-2-22 第一金光ビル1階",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土日、年末年始",
       "corporation_no": "7140001096546",
       "email": "",
@@ -519,7 +519,7 @@
     {
       "address": "兵庫県神戸市兵庫区水木通4-2-22 第一金光ビル1階",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜、日曜、夏季、年末年始",
       "corporation_no": "7140001096546",
       "email": "",
@@ -597,7 +597,7 @@
     {
       "address": "兵庫県神戸市長田区水笠通一丁目1番21号",
       "capacity": 15,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日、祝",
       "corporation_no": "1140003012861",
       "email": "",
@@ -654,7 +654,7 @@
     {
       "address": "兵庫県神戸市長田区長田町1-3-1サンドール長田南館131",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土日祝日",
       "corporation_no": "1140003013538",
       "email": "",
@@ -707,7 +707,7 @@
     {
       "address": "兵庫県神戸市長田区川西通5丁目101-1　共栄ビル1階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜、土曜、祝日、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
       "email": "ask@ippo-kobe.jp",
@@ -774,7 +774,7 @@
     {
       "address": "兵庫県神戸市長田区大塚町1丁目1-17",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "6140002022956",
       "email": "universalhirohiro@gmail.com",
@@ -829,7 +829,7 @@
     {
       "address": "兵庫県神戸市長田区五番町８丁目16",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日・年末年始（12月30日〜1月3日）",
       "corporation_no": "1140001096056",
       "email": "sugar.hyogo@gmail.com",
@@ -891,7 +891,7 @@
     {
       "address": "兵庫県神戸市長田区五番町八丁目16番地　シュガー内",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "1140001096056",
       "email": "sugar.hyogo@gmail.com",
@@ -953,7 +953,7 @@
     {
       "address": "兵庫県神戸市長田区",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "8140005019411",
       "email": "info@hyoufuku.main.jp",
@@ -1017,7 +1017,7 @@
     {
       "address": "兵庫県神戸市長田区神楽町5丁目3番14-1号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "info@hyoufuku.main.jp",
@@ -1081,7 +1081,7 @@
     {
       "address": "兵庫県神戸市長田区大橋町５丁目３番１アスタプラザイースト地下１階010号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日、日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
       "email": "emma02012021@gmail.com",
@@ -1150,7 +1150,7 @@
     {
       "address": "兵庫県神戸市長田区大橋町５丁目３番１アスタプラザイースト地下１階010号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日、日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
       "email": "emma02012021@gmail.com",
@@ -1219,7 +1219,7 @@
     {
       "address": "兵庫県神戸市長田区御屋敷通４-３-９幸永ビル202",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜、土曜、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
       "email": "ask@ippo-kobe.jp",
@@ -1289,7 +1289,7 @@
     {
       "address": "兵庫県神戸市長田区長尾町2丁目2-5",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日　お盆　年末年始",
       "corporation_no": "6140001115975",
       "email": "fam.ryouiku@gmail.com",
@@ -1352,7 +1352,7 @@
     {
       "address": "兵庫県神戸市長田区長尾町2丁目2-5",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、お盆、年末年始",
       "corporation_no": "6140001115975",
       "email": "fam.ryouiku@gmail.com",
@@ -1415,7 +1415,7 @@
     {
       "address": "兵庫県神戸市長田区大道通4丁目102-1-201",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "4140005022501",
       "email": "ask@ippo-kobe.jp",
@@ -1482,7 +1482,7 @@
     {
       "address": "兵庫県神戸市長田区若松町5‐2‐1アスタプラザファースト209",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "8140003018902",
       "email": "sobakasu328@gmail.com",
@@ -1540,7 +1540,7 @@
     {
       "address": "兵庫県神戸市長田区若松町5‐2‐1アスタプラザファースト209",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "8140003018902",
       "email": "sobakasu328@gmail.com",
@@ -1598,7 +1598,7 @@
     {
       "address": "兵庫県神戸市長田区水笠通3丁目5-11 HKマンション402",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日、祝、年末年始",
       "corporation_no": "3140005025918",
       "email": "",
@@ -1649,7 +1649,7 @@
     {
       "address": "兵庫県神戸市長田区水笠通4丁目5‐2デコール神戸Ⅱ101号室",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "5140001119515",
       "email": "",
@@ -1713,7 +1713,7 @@
     {
       "address": "兵庫県神戸市長田区水笠通4丁目5‐2デコール神戸Ⅱ101号室",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "5140001119515",
       "email": "",
@@ -1777,7 +1777,7 @@
     {
       "address": "兵庫県神戸市長田区若松町11-1-12ボシュケ鷹取1階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "5140003019960",
       "email": "",
@@ -1839,7 +1839,7 @@
     {
       "address": "兵庫県神戸市長田区若松町11-1-12ボシュケ鷹取1階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "5140003019960",
       "email": "",
@@ -1901,7 +1901,7 @@
     {
       "address": "兵庫県神戸市長田区細田町1-4-17",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "7140001096546",
       "email": "irodoriplast@gmail.com",
@@ -1977,7 +1977,7 @@
     {
       "address": "兵庫県神戸市長田区細田町1-4-17",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "7140001096546",
       "email": "irodoriplast@gmail.com",
@@ -2053,7 +2053,7 @@
     {
       "address": "兵庫県神戸市長田区西尻池町1丁目2-23暁星あかつきビル4F",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "会社休業日(法人が定める日)",
       "corporation_no": "7370001013965",
       "email": "",
@@ -2111,7 +2111,7 @@
     {
       "address": "兵庫県神戸市長田区西尻池町1丁目2-23暁星あかつきビル4F",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "法人が定める日",
       "corporation_no": "7370001013965",
       "email": "",
@@ -2169,7 +2169,7 @@
     {
       "address": "兵庫県神戸市長田区若松町８丁目１-30巨人ビル南館103",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、月曜日",
       "corporation_no": "8080401001549",
       "email": "shinnagata@copel.info",
@@ -2238,7 +2238,7 @@
     {
       "address": "兵庫県神戸市長田区東尻池町1丁目3-2-201",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "2140002025104",
       "email": "kobekea@qc4.so-net.ne.jp",
@@ -2303,7 +2303,7 @@
     {
       "address": "兵庫県神戸市長田区東尻池町1丁目3-2-201",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "2140002025104",
       "email": "kobekea@qc4.so-net.ne.jp",
@@ -2369,7 +2369,7 @@
     {
       "address": "兵庫県神戸市長田区若松町3-1-1　フレールアスタ若松104",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日・祝日",
       "corporation_no": "9140001135913",
       "email": "kanshin2024@gmail.com",
@@ -2435,7 +2435,7 @@
     {
       "address": "兵庫県神戸市長田区庄田町3丁目5番25号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日・祝、12月29日から翌1月3日を除く",
       "corporation_no": "6140005002261",
       "email": "kirin@chikata.ed.jp",
@@ -2494,7 +2494,7 @@
     {
       "address": "兵庫県神戸市長田区庄田町3丁目5番25号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "6140005002261",
       "email": "kirin@chikata.ed.jp",
@@ -2553,7 +2553,7 @@
     {
       "address": "兵庫県神戸市長田区日吉町3丁目１-31金園ビル2階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日・祝",
       "corporation_no": "1140003012861",
       "email": "skykids.shinnagata@gmail.com",
@@ -2608,7 +2608,7 @@
     {
       "address": "兵庫県神戸市長田区若松町4丁目4番10号アスタクエスタ北棟401号室",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "事業所規定のカレンダーに基づいて土曜日休み。また日・祝日・年末年始・お盆",
       "corporation_no": "8140005004470",
       "email": "wavycrayon2024@gmail.com",
@@ -2683,7 +2683,7 @@
     {
       "address": "兵庫県神戸市長田区若松町4丁目4番10号アスタクエスタ北棟401号室",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "事業所規定のカレンダーに基づいて土曜日休み。また日・祝日・年末年始・お盆",
       "corporation_no": "8140005004470",
       "email": "wavycrayon2024@gmail.com",
@@ -2758,7 +2758,7 @@
     {
       "address": "兵庫県神戸市長田区御蔵通 4丁目 205-2育成会会館",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "4140005002354",
       "email": "",
@@ -2809,7 +2809,7 @@
     {
       "address": "兵庫県神戸市長田区松野通1丁目10-12Re-Smile4F",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜　日曜　祝日",
       "corporation_no": "1140005003834",
       "email": "korisu.withus@gmail.com",
@@ -2871,7 +2871,7 @@
     {
       "address": "兵庫県神戸市長田区大道通５丁目１０１−１５グランドーレ大道１０２号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "7140005005271",
       "email": "treppen@npo-treppen.com",
@@ -2926,7 +2926,7 @@
     {
       "address": "兵庫県神戸市長田区一番町５丁目１−１グランメゾンＭＩＫＵＲＡ１階Ａ号室・Ｂ号室",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜、祝日（8/11〜8/15）（12/29〜翌1/4）",
       "corporation_no": "7140005004637",
       "email": "wadati@abeam.ocn.ne.jp",
@@ -2983,7 +2983,7 @@
     {
       "address": "兵庫県神戸市長田区大丸町3丁目9-5",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日及び国民の祝日、12月30日〜1月3日",
       "corporation_no": "2140001088944",
       "email": "",
@@ -3039,7 +3039,7 @@
     {
       "address": "兵庫県神戸市長田区大橋町１丁目１−７田中ビル１０１号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "1140005020961",
       "email": "kogumakoguma@gaia.eonet.ne.jp",
@@ -3095,7 +3095,7 @@
     {
       "address": "兵庫県神戸市長田区戸崎通3-6-9 DAIMON西代1階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、祝日",
       "corporation_no": "9140005005311",
       "email": "ongakudou@maia.eonet.ne.jp",
@@ -3152,7 +3152,7 @@
     {
       "address": "兵庫県神戸市長田区神楽町2丁目3-1第1丸鹿ビル402",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
       "email": "ask@ippo-kobe.jp",
@@ -3222,7 +3222,7 @@
     {
       "address": "兵庫県神戸市長田区房王寺町4丁目5-8",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日及び国民の祝日、12月30日〜1月3日",
       "corporation_no": "2140001088944",
       "email": "",
@@ -3277,7 +3277,7 @@
     {
       "address": "兵庫県神戸市長田区若松町11丁目6-7",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
       "email": "pitagora.kobe@gmail.com",
@@ -3341,7 +3341,7 @@
     {
       "address": "兵庫県神戸市長田区若松町11丁目6-7",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
       "email": "pitagora.kobe@gmail.com",
@@ -3405,7 +3405,7 @@
     {
       "address": "兵庫県神戸市長田区房王寺町7丁目4-6",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日及び国民の祝日、12月30日〜1月3日",
       "corporation_no": "2140001088944",
       "email": "",
@@ -3460,7 +3460,7 @@
     {
       "address": "兵庫県神戸市長田区大丸町３丁目５−１２ラムール長田１F",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "6140002022956",
       "email": "universalhirohiro@gmail.com",
@@ -3522,7 +3522,7 @@
     {
       "address": "兵庫県神戸市長田区二葉町５丁目１番１号アスタくにづか５番館１階１２４区画",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
       "email": "info@epoch-life.co.jp",
@@ -3590,7 +3590,7 @@
     {
       "address": "兵庫県神戸市長田区二葉町５丁目１番１号アスタくにづか５番館１階１２４区画",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "5140001092506",
       "email": "info@epoch-life.co.jp",
@@ -3658,7 +3658,7 @@
     {
       "address": "兵庫県神戸市長田区水笠通４−５−２",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "2140005021439",
       "email": "",
@@ -3713,7 +3713,7 @@
     {
       "address": "兵庫県神戸市長田区御屋敷通１丁目２番２号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日・お盆・年末年始",
       "corporation_no": "5140003012040",
       "email": "nagatasuma.with@gmail.com",
@@ -3788,7 +3788,7 @@
     {
       "address": "兵庫県神戸市長田区御屋敷通４丁目１番１３号１階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "1140003012341",
       "email": "info@houkagoplus.com",
@@ -3851,7 +3851,7 @@
     {
       "address": "兵庫県神戸市須磨区千歳町4丁目１-12　SKビル202",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
       "email": "suma.pitagora@gmail.com",
@@ -3914,7 +3914,7 @@
     {
       "address": "兵庫県神戸市須磨区千歳町4丁目１-12　SKビル202",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "ＧW、お盆、年末年始",
       "corporation_no": "3140001101268",
       "email": "suma.pitagora@gmail.com",
@@ -3977,7 +3977,7 @@
     {
       "address": "兵庫県神戸市須磨区須磨本町一丁目1番1号1階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "2140001113116",
       "email": "",
@@ -4045,7 +4045,7 @@
     {
       "address": "兵庫県神戸市須磨区須磨本町1丁目1番1号1階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -4113,7 +4113,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台３丁目67-19",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日・年末年始",
       "corporation_no": "7140005002311",
       "email": "hope.ajisai@aurora.ocn.com",
@@ -4171,7 +4171,7 @@
     {
       "address": "兵庫県神戸市須磨区大田町二丁目２-1",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、12月30日〜翌年1月3日まで",
       "corporation_no": "6140001115975",
       "email": "fam.ryouiku@gmail.com",
@@ -4234,7 +4234,7 @@
     {
       "address": "兵庫県神戸市須磨区大田町二丁目２-1",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、お盆休み、年末年始",
       "corporation_no": "6140001115975",
       "email": "fam.ryouiku@gmail.com",
@@ -4297,7 +4297,7 @@
     {
       "address": "兵庫県神戸市須磨区友が丘３丁目112-２",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・祝日",
       "corporation_no": "4140005002321",
       "email": "kitasuma-kids@kitasumahoiku-center.or.jp",
@@ -4352,7 +4352,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町2丁目5-17",
       "capacity": 6,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日、日曜日　12月30日〜1月3日",
       "corporation_no": "3140001027133",
       "email": "powersitayado@reha-reha.jp",
@@ -4432,7 +4432,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町2丁目5-17",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "3140001027133",
       "email": "powersitayado@reha-reha.jp",
@@ -4512,7 +4512,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町2丁目5-17",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日、日曜日、祝日、12月30日〜1月3日",
       "corporation_no": "3140001027133",
       "email": "powersitayado@reha-reha.jp",
@@ -4592,7 +4592,7 @@
     {
       "address": "兵庫県神戸市須磨区高倉台6丁目19-1",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "12/29〜1/3",
       "corporation_no": "4140005021189",
       "email": "kotobanomichi@arrow.ocn.ne.jp",
@@ -4661,7 +4661,7 @@
     {
       "address": "兵庫県神戸市須磨区高倉台6丁目19-1",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "12/29〜1/3",
       "corporation_no": "4140005021189",
       "email": "kotobanomichi@arrow.ocn.ne.jp",
@@ -4730,7 +4730,7 @@
     {
       "address": "兵庫県神戸市須磨区北落合1丁目1-4-205",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜、祝日",
       "corporation_no": "1140003015625",
       "email": "",
@@ -4785,7 +4785,7 @@
     {
       "address": "兵庫県神戸市須磨区竜が台5丁目18番地名谷団地2号棟103号室",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "5140002024648",
       "email": "",
@@ -4837,7 +4837,7 @@
     {
       "address": "兵庫県神戸市須磨区多井畑東町19番地の7サンビレッジ北須磨101号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "年末年始",
       "corporation_no": "3140003016200",
       "email": "info@withhope.jp",
@@ -4909,7 +4909,7 @@
     {
       "address": "兵庫県神戸市須磨区多井畑東町19番地の7サンビレッジ北須磨101号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "年末年始",
       "corporation_no": "3140003016200",
       "email": "info@withhope.jp",
@@ -4981,7 +4981,7 @@
     {
       "address": "兵庫県神戸市須磨区前池町２丁目2-2MARUIビル１階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "年末年始、お盆休み",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -5058,7 +5058,7 @@
     {
       "address": "兵庫県神戸市須磨区前池町２丁目2-2MARUIビル１階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -5135,7 +5135,7 @@
     {
       "address": "兵庫県神戸市須磨区前池町２丁目2-2 MARUIビル１階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -5212,7 +5212,7 @@
     {
       "address": "兵庫県神戸市須磨区高倉台1丁目1番2号テラスマ施設内",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日・日曜日・年末年始12月30日〜1月3日",
       "corporation_no": "3140001027133",
       "email": "powerstakakuradai@reha-reha.jp",
@@ -5288,7 +5288,7 @@
     {
       "address": "兵庫県神戸市須磨区高倉台1丁目1番2号テラスマ施設内",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日・日曜日・年末年始12月30日〜1月3日",
       "corporation_no": "3140001027133",
       "email": "powerstakakuradai@reha-reha.jp",
@@ -5364,7 +5364,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町１丁目１番10号池野ビル　３階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜・祝日",
       "corporation_no": "4140005004796",
       "email": "jidou@kobelighthouse.jp",
@@ -5432,7 +5432,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町１丁目１番10号池野ビル　３階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜・祝日",
       "corporation_no": "4140005004796",
       "email": "jidou@kobelighthouse.jp",
@@ -5500,7 +5500,7 @@
     {
       "address": "兵庫県神戸市須磨区多井畑東町6番地1",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "金曜日・土曜日・日曜日・祝日",
       "corporation_no": "9140001027037",
       "email": "smart_hoiku@outlook.jp",
@@ -5560,7 +5560,7 @@
     {
       "address": "兵庫県神戸市須磨区菊池町１丁目2-5石津ビル３階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -5630,7 +5630,7 @@
     {
       "address": "兵庫県神戸市須磨区菊池町１丁目2-5石津ビル2階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -5700,7 +5700,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台6丁目23-2ルナドーム1D",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "3140003016200",
       "email": "2nd@withhope.jp",
@@ -5770,7 +5770,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台6丁目23-2ルナドーム1D",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "3140003016200",
       "email": "2nd@withhope.jp",
@@ -5840,7 +5840,7 @@
     {
       "address": "兵庫県神戸市須磨区道正台1-1-1須磨パークヒルズA棟２号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "4140005022501",
       "email": "ask@ippo-kobe.jp",
@@ -5909,7 +5909,7 @@
     {
       "address": "兵庫県神戸市須磨区車字霜ノ下１２７５番地１２",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "2140001087104",
       "email": "",
@@ -5971,7 +5971,7 @@
     {
       "address": "兵庫県神戸市須磨区西須磨字西須磨1-3",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜日、日曜日、12月30日〜1月3日",
       "corporation_no": "1140001023225",
       "email": "info@hanayagi-kids.com",
@@ -6032,7 +6032,7 @@
     {
       "address": "兵庫県神戸市須磨区稲葉町1丁目1-7岡野マンション1F",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "9140003015956",
       "email": "",
@@ -6099,7 +6099,7 @@
     {
       "address": "兵庫県神戸市須磨区北落合2丁目１1-39エグゼガーデン2階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、祝日、年末年始、お盆",
       "corporation_no": "7140002025479",
       "email": "links-info@exe-group.com",
@@ -6160,7 +6160,7 @@
     {
       "address": "兵庫県神戸市須磨区清水台一丁目8-5　グレーシィ須磨アルテピア1番街1Ｆ1号",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日・年末年始・GW・お盆",
       "corporation_no": "3140001104840",
       "email": "mirisejimukyoku@gmail.com",
@@ -6220,7 +6220,7 @@
     {
       "address": "兵庫県神戸市須磨区清水台一丁目8-5　グレーシィ須磨アルテピア1番街1Ｆ1号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "3140001104840",
       "email": "mirisejimukyoku@gmail.com",
@@ -6280,7 +6280,7 @@
     {
       "address": "兵庫県神戸市須磨区南落合1丁目19-6",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "9140003019437",
       "email": "kobe01.granny@gmail.com",
@@ -6353,7 +6353,7 @@
     {
       "address": "兵庫県神戸市須磨区南落合1丁目19-6",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "9140003019437",
       "email": "kobe01.granny@gmail.com",
@@ -6426,7 +6426,7 @@
     {
       "address": "兵庫県神戸市須磨区須磨寺町4-3-28",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "祝日、日曜日",
       "corporation_no": "3140001110260",
       "email": "",
@@ -6505,7 +6505,7 @@
     {
       "address": "兵庫県神戸市須磨区須磨寺町4-3-28",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日　祝日",
       "corporation_no": "3140001110260",
       "email": "",
@@ -6584,7 +6584,7 @@
     {
       "address": "兵庫県神戸市須磨区大黒町1丁目3-17",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日",
       "corporation_no": "2140001099479",
       "email": "info.shocacu@gmail.com",
@@ -6644,7 +6644,7 @@
     {
       "address": "兵庫県神戸市須磨区衣掛町4-1-9-1Fエトワール須磨１F",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "事業所カレンダーに定める日を除く",
       "corporation_no": "3140001125960",
       "email": "miraihetunagu@outlook.jp",
@@ -6712,7 +6712,7 @@
     {
       "address": "兵庫県神戸市須磨区衣掛町4-1-9-1F",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "事業所カレンダーに定める日を除く",
       "corporation_no": "3140001125960",
       "email": "miraihetunagu@outlook.jp",
@@ -6780,7 +6780,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町3丁目5番18号　フジヤビル2階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "年末年始、お盆休み",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -6848,7 +6848,7 @@
     {
       "address": "兵庫県神戸市須磨区飛松町3丁目5番18号　フジヤビル2階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "年末年始、お盆休み",
       "corporation_no": "3140001123741",
       "email": "info@ruolo-kobe.com",
@@ -6919,7 +6919,7 @@
     {
       "address": "兵庫県神戸市須磨区前池町4丁目4-1セルブ板宿1階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "9140001138503",
       "email": "",
@@ -6987,7 +6987,7 @@
     {
       "address": "兵庫県神戸市須磨区前池町4丁目4-1セルブ板宿1階",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "9140001138503",
       "email": "",
@@ -7055,7 +7055,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台３−６０−７",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、祝日　12月30日〜1月4日",
       "corporation_no": "9140002009389",
       "email": "birive@iris.ocn.ne.jp",
@@ -7116,7 +7116,7 @@
     {
       "address": "兵庫県神戸市須磨区天神町4丁目4‐35アスミビル1階",
       "capacity": 7,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "5140005004390",
       "email": "helpergogo2019@gmail.com",
@@ -7193,7 +7193,7 @@
     {
       "address": "兵庫県神戸市須磨区天神町4丁目4‐35アスミビル1階",
       "capacity": 7,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "5140005004390",
       "email": "helpergogo2019@gmail.com",
@@ -7270,7 +7270,7 @@
     {
       "address": "兵庫県神戸市須磨区西須磨字西須磨１−３",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "木曜日、日曜日、12月30日〜1月3日",
       "corporation_no": "6140005021170",
       "email": "info@woody-s.jp",
@@ -7331,7 +7331,7 @@
     {
       "address": "兵庫県神戸市須磨区大手町6丁目2番11号ＭＥＩＮ　ＨＡＵＳ",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土日",
       "corporation_no": "3140005004491",
       "email": "meinhaus1001@gmail.com",
@@ -7412,7 +7412,7 @@
     {
       "address": "兵庫県神戸市須磨区大手町6丁目2番11号ＭＥＩＮ　ＨＡＵＳ",
       "capacity": 5,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土日",
       "corporation_no": "3140005004491",
       "email": "meinhaus1001@gmail.com",
@@ -7493,7 +7493,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台６丁目１７−８−１０３",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土日祝　12月30日〜1月4日",
       "corporation_no": "9140002009389",
       "email": "birive@iris.ocn.ne.jp",
@@ -7557,7 +7557,7 @@
     {
       "address": "兵庫県神戸市須磨区北落合２丁目１１番地５",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "祝日・土曜日・日曜日",
       "corporation_no": "4140001094321",
       "email": "info@milky-day.jp",
@@ -7618,7 +7618,7 @@
     {
       "address": "兵庫県神戸市須磨区北落合６丁目１−２フォーラム城ケ岡１番館１階",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土・日　夏季（3日間）、年末年始（12月29から1月4日）",
       "corporation_no": "8140001032252",
       "email": "",
@@ -7678,7 +7678,7 @@
     {
       "address": "兵庫県神戸市須磨区北落合６丁目１−２フォーラム城ヶ岡１番館１０１号室",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土・日・祝日、夏季（3日間）、年末年始（12月29から1月4日）",
       "corporation_no": "8140001032252",
       "email": "",
@@ -7738,7 +7738,7 @@
     {
       "address": "兵庫県神戸市須磨区妙法寺字荒打３１４−１エルフィンビル１Ｆ西側",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "第1、3土曜日、日祝日、12/30〜1/3、8/13〜15",
       "corporation_no": "7140001026800",
       "email": "info@otohiroba.org",
@@ -7797,7 +7797,7 @@
     {
       "address": "兵庫県神戸市須磨区妙法寺字荒打314-1エルフィンビル1Ｆ西",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "7140001026800",
       "email": "info@otohiroba.org",
@@ -7853,7 +7853,7 @@
     {
       "address": "兵庫県神戸市須磨区衣掛町４丁目１−９エトワール須磨２Ｆ",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "日曜日、土曜日、年末年始（12月30日〜1月3日）",
       "corporation_no": "4140005022501",
       "email": "ask@ippo-kobe.jp",
@@ -7921,7 +7921,7 @@
     {
       "address": "兵庫県神戸市須磨区竜が台５丁目１６名谷南会館101",
       "capacity": 10,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "土曜・日曜・国民の祝日・お盆・年末年始",
       "corporation_no": "8010405003688",
       "email": "info@futaba-kotori.com",
@@ -7977,7 +7977,7 @@
     {
       "address": "兵庫県神戸市須磨区戎町5丁目3-13",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "7140001096546",
       "email": "",
@@ -8057,7 +8057,7 @@
     {
       "address": "兵庫県神戸市須磨区戎町5丁目3-13",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "7140001096546",
       "email": "",
@@ -8137,7 +8137,7 @@
     {
       "address": "兵庫県神戸市須磨区戎町5丁目3-13",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": "7140001096546",
       "email": "",
@@ -8217,7 +8217,7 @@
     {
       "address": "兵庫県神戸市長田区日吉町5丁目2-13",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -8276,7 +8276,7 @@
     {
       "address": "兵庫県神戸市長田区日吉町5丁目2-13",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -8335,7 +8335,7 @@
     {
       "address": "兵庫県神戸市長田区北町1-50",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "universalhirohiro@gmail.com",
@@ -8386,7 +8386,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台3丁目61-2 アニモン白川407号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -8455,7 +8455,7 @@
     {
       "address": "兵庫県神戸市須磨区白川台3丁目61-2 アニモン白川407号",
       "capacity": null,
-      "category": "児童福祉",
+      "category": "障害児対象",
       "closed_days": "",
       "corporation_no": null,
       "email": "",
@@ -9946,7 +9946,7 @@
     {
       "address": "兵庫県神戸市中央区日暮通５丁目５-８（地下１階から地上２階）",
       "capacity": null,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "",
       "facility_no": "2855100182",
@@ -10002,7 +10002,7 @@
     {
       "address": "兵庫県神戸市北区淡河町東畑７５番地",
       "capacity": 24,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "gakuen@uenooka.jp",
       "facility_no": "2855000028",
@@ -10056,7 +10056,7 @@
     {
       "address": "兵庫県神戸市西区曙町１０７０",
       "capacity": 20,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "oozora@hwc.or.jp",
       "facility_no": "2855200032",
@@ -10110,7 +10110,7 @@
     {
       "address": "兵庫県神戸市東灘区住吉山手７丁目1番1号",
       "capacity": 100,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "sumiyoshi@cocorone.space",
       "facility_no": "2850100286",
@@ -10166,7 +10166,7 @@
     {
       "address": "兵庫県神戸市北区しあわせの村１番９号",
       "capacity": 85,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "mail@nikonikohouse.or.jp",
       "facility_no": "2855000036",
@@ -10222,7 +10222,7 @@
     {
       "address": "兵庫県神戸市北区有野中町２－５－１９",
       "capacity": 20,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "okabagakuen@youkikai.or.jp",
       "facility_no": "2855000010",
@@ -10276,7 +10276,7 @@
     {
       "address": "兵庫県神戸市西区神出町南字美濃谷６１９番地１９",
       "capacity": 20,
-      "category": "障害児入所支援",
+      "category": "障害児対象",
       "closed_days": "",
       "email": "sawarabi@lagoon.ocn.ne.jp",
       "facility_no": "2855200016",

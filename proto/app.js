@@ -289,7 +289,7 @@ function applyConfigToHeader() {
   }
 }
 
-const CATEGORY_ORDER = ["児童福祉", "障害児入所支援", "成人福祉", "相談", "教育", "公的機関・窓口"];
+const CATEGORY_ORDER = ["障害児対象", "成人福祉", "相談", "教育", "公的機関・窓口"];
 
 // エリアの並び：神戸市は市の区の並び、その他の市は総務省の市区町村コード順（兵庫県）
 const KOBE_WARD_ORDER = ["東灘区", "灘区", "中央区", "兵庫区", "北区", "長田区", "須磨区", "垂水区", "西区"];
@@ -391,7 +391,6 @@ function renderWardChips(kobeWards, otherCities) {
     });
     allWrap.appendChild(allBtn);
     el.appendChild(allWrap);
-    el.appendChild(makeSubhead("神戸市"));
     const wrap = document.createElement("div");
     wrap.className = "chip-wrap";
     kobeWards.forEach((w) => wrap.appendChild(makeChip(w, state.selectedWards)));
