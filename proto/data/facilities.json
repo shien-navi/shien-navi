@@ -30899,6 +30899,16 @@
      "name": "すまいる・フレンズ（ぷろろーぐ）",
      "resource_id": "2810700480_22",
      "service_type": "生活介護"
+    },
+    {
+     "name": "すまいる・フレンズ",
+     "resource_id": "2810700480_46",
+     "service_type": "就労継続支援Ｂ型"
+    },
+    {
+     "name": "ひまわり・スイーツ",
+     "resource_id": "2810700480_46_ひまわり・スイーツ",
+     "service_type": "就労継続支援Ｂ型"
     }
    ],
    "resource_id": "2810700480_60",
@@ -30964,6 +30974,16 @@
      "name": "すまいる・フレンズ（ぷろろーぐ）",
      "resource_id": "2810700480_22",
      "service_type": "生活介護"
+    },
+    {
+     "name": "すまいる・フレンズ",
+     "resource_id": "2810700480_46",
+     "service_type": "就労継続支援Ｂ型"
+    },
+    {
+     "name": "ひまわり・スイーツ",
+     "resource_id": "2810700480_46_ひまわり・スイーツ",
+     "service_type": "就労継続支援Ｂ型"
     }
    ],
    "resource_id": "2810700480_62",
@@ -31079,6 +31099,16 @@
      "name": "すまいる・フレンズ（ぷろろーぐ）",
      "resource_id": "2810700480_22",
      "service_type": "生活介護"
+    },
+    {
+     "name": "すまいる・フレンズ",
+     "resource_id": "2810700480_46",
+     "service_type": "就労継続支援Ｂ型"
+    },
+    {
+     "name": "ひまわり・スイーツ",
+     "resource_id": "2810700480_46_ひまわり・スイーツ",
+     "service_type": "就労継続支援Ｂ型"
     }
    ],
    "resource_id": "2810700480_43",
@@ -32664,7 +32694,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "サンゴジェ",
+     "resource_id": "2810701454_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810701454_45",
    "resource_type": "facility",
    "service_type": "就労継続支援Ａ型",
@@ -32764,7 +32800,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "ASSIST",
+     "resource_id": "2810701421_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810701421_45",
    "resource_type": "facility",
    "service_type": "就労継続支援Ａ型",
@@ -32914,7 +32956,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "ワークステーション細田",
+     "resource_id": "2810600623_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810600623_45",
    "resource_type": "facility",
    "service_type": "就労継続支援Ａ型",
@@ -33114,7 +33162,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "ワークみくら",
+     "resource_id": "2810600508_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810600508_22",
    "resource_type": "facility",
    "service_type": "生活介護",
@@ -33686,7 +33740,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "せいれいやさかだい林タオル事業所",
+     "resource_id": "2810700449_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810700449_22_友が丘",
    "resource_type": "facility",
    "service_type": "生活介護",
@@ -33736,7 +33796,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "せいれいやさかだい林タオル事業所",
+     "resource_id": "2810700449_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810700449_22_シミズ",
    "resource_type": "facility",
    "service_type": "生活介護",
@@ -33907,6 +33973,16 @@
      "name": "すまいる・フレンズ（ぷろろーぐ）",
      "resource_id": "2810700480_43",
      "service_type": "就労選択支援"
+    },
+    {
+     "name": "すまいる・フレンズ",
+     "resource_id": "2810700480_46",
+     "service_type": "就労継続支援Ｂ型"
+    },
+    {
+     "name": "ひまわり・スイーツ",
+     "resource_id": "2810700480_46_ひまわり・スイーツ",
+     "service_type": "就労継続支援Ｂ型"
     }
    ],
    "resource_id": "2810700480_22",
@@ -34314,7 +34390,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "多機能型神戸長田ふくろうの杜　新長田ろうあハウス",
+     "resource_id": "2810601852_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810601852_22",
    "resource_type": "facility",
    "service_type": "生活介護",
@@ -34364,7 +34446,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "みらい　おもいけ園",
+     "resource_id": "2810601563_46",
+     "service_type": "就労継続支援Ｂ型"
+    }
+   ],
    "resource_id": "2810601563_22",
    "resource_type": "facility",
    "service_type": "生活介護",
@@ -36529,6 +36617,3695 @@
     "同行援護"
    ],
    "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区白川台6-12-2新森ビル2F",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土日祝・年末年始",
+   "corporation_name": "株式会社BSS須磨",
+   "email": "",
+   "facility_no": "2810701595",
+   "fax": "078-754-9707",
+   "geo": {
+    "lat": 34.69313645,
+    "lng": 135.10089667
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "BSS須磨",
+   "official": {
+    "corporation_no": "2120001257443",
+    "wam_no": "2810701595",
+    "wam_url": ""
+   },
+   "phone": "0787549706",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701595_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区平田町2-3-16　板宿グリーンタウン201",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "人財クリエイション株式会社",
+   "email": "",
+   "facility_no": "2810701520",
+   "fax": "",
+   "geo": {
+    "lat": 34.66079622,
+    "lng": 135.134111
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-15:00",
+    "sunday": "10:00-15:00",
+    "holiday": "10:00-15:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ハートフェルト・フローラル・プロジェクト　板宿",
+   "official": {
+    "corporation_no": "4120001209748",
+    "wam_no": "2810701520",
+    "wam_url": ""
+   },
+   "phone": "0787328717",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701520_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://itayado.hffp-b.com/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区上池田6丁目3-10",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜日　日曜日　祝日　夏季休暇　年末年始",
+   "corporation_name": "EARTHホールディングス株式会社",
+   "email": "",
+   "facility_no": "2810602470",
+   "fax": "078-754-8472",
+   "geo": {
+    "lat": 34.67139234,
+    "lng": 135.14242675
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-12:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労継続支援B型　EARTH",
+   "official": {
+    "corporation_no": "9120001208803",
+    "wam_no": "2810602470",
+    "wam_url": ""
+   },
+   "phone": "0787548471",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602470_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区庄山町2丁目5番13号FB板宿",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人シン‐心",
+   "email": "",
+   "facility_no": "2810602090",
+   "fax": "078-646-2111",
+   "geo": {
+    "lat": 34.66275435,
+    "lng": 135.13500533
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "シン事業所",
+   "official": {
+    "corporation_no": "2140005026421",
+    "wam_no": "2810602090",
+    "wam_url": ""
+   },
+   "phone": "0786462100",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602090_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区宝田町３丁目２−３　田中ビル１F南",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人おーけすとら・ぴっと",
+   "email": "",
+   "facility_no": "2810500690",
+   "fax": "078-736-3138",
+   "geo": {
+    "lat": 34.66279595,
+    "lng": 135.13086125
+   },
+   "hours": {
+    "weekday": "09:30-15:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "こころわ",
+   "official": {
+    "corporation_no": "7140005004463",
+    "wam_no": "2810500690",
+    "wam_url": ""
+   },
+   "phone": "0787363138",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810500690_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://ok-p.info/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大塚町１丁目８−１１プレノ長田　１Ｆ",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜日　日曜日　祝日（特定日）",
+   "corporation_name": "一般社団法人朝月福祉会",
+   "email": "",
+   "facility_no": "2810601621",
+   "fax": "078-585-5689",
+   "geo": {
+    "lat": 34.67030644,
+    "lng": 135.14926784
+   },
+   "hours": {
+    "weekday": "09:30-15:30",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労継続支援事業Ｂ型　夢うさぎ",
+   "official": {
+    "corporation_no": "6140005023571",
+    "wam_no": "2810601621",
+    "wam_url": ""
+   },
+   "phone": "0785855689",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601621_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区腕塚町５丁目3−1アスタくにづか１番館南棟110",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜日、日曜日",
+   "corporation_name": "株式会社PLAST",
+   "email": "",
+   "facility_no": "2810601845",
+   "fax": "078-646-3661",
+   "geo": {
+    "lat": 34.6660125,
+    "lng": 135.1508317
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヨハク",
+   "official": {
+    "corporation_no": "7140001096546",
+    "wam_no": "2810601845",
+    "wam_url": ""
+   },
+   "phone": "0786463661",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601845_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://plast-project.jp/service/quonchoco-kobe",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区野田町４丁目１−２サーティービル１階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜・祝日を含む　各月８日間",
+   "corporation_name": "合同会社ファミーユ",
+   "email": "",
+   "facility_no": "2810601712",
+   "fax": "078-754-5085",
+   "geo": {
+    "lat": 34.65166955,
+    "lng": 135.14063841
+   },
+   "hours": {
+    "weekday": "09:00-15:30",
+    "saturday": "09:00-14:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "コモンセ",
+   "official": {
+    "corporation_no": "2140003013264",
+    "wam_no": "2810601712",
+    "wam_url": ""
+   },
+   "phone": "0787545085",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601712_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区東尻池町6丁目1番９号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人エンゲージ",
+   "email": "",
+   "facility_no": "2810601787",
+   "fax": "078-330-8985",
+   "geo": {
+    "lat": 34.65658031,
+    "lng": 135.1581007
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "10:00-15:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "アミーゴ！",
+   "official": {
+    "corporation_no": "240005024706 ",
+    "wam_no": "2810601787",
+    "wam_url": ""
+   },
+   "phone": "0785859182",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601787_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.engage-nagata.com/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区若松町4丁目4番1号アスタクエスタ南棟",
+   "capacity": 60,
+   "category": "成老人対象",
+   "closed_days": "年間カレンダーに定めている土曜日の休業日　祝日、日曜日、正月、お盆",
+   "corporation_name": "特定非営利活動法人　知的障害児者療育サポートセンター　くれよん",
+   "email": "",
+   "facility_no": "2810601472",
+   "fax": "078-385-1984",
+   "geo": {
+    "lat": 34.65603579,
+    "lng": 135.14597952
+   },
+   "hours": {
+    "weekday": "09:00-15:30",
+    "saturday": "09:00-13:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "Withくれよん",
+   "official": {
+    "corporation_no": "8140005004470",
+    "wam_no": "2810601472",
+    "wam_url": ""
+   },
+   "phone": "0783851982",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601472_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://www.crayon.or.jp",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区二葉町１-１アスタくにづか５番館南棟１階135",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜日・日曜日",
+   "corporation_name": "株式会社すえひろ",
+   "email": "",
+   "facility_no": "2810601860",
+   "fax": "078-647-7299",
+   "geo": {
+    "lat": 34.65237946,
+    "lng": 135.14816736
+   },
+   "hours": {
+    "weekday": "08:00-15:30",
+    "saturday": "",
+    "sunday": "",
+    "holiday": "08:00-15:30"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "キッチンちゃとら",
+   "official": {
+    "corporation_no": "8140001118794",
+    "wam_no": "2810601860",
+    "wam_url": ""
+   },
+   "phone": "0786112239",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601860_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区花山町2丁目1-39戸建",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜・日曜",
+   "corporation_name": "株式会社フォーライフ",
+   "email": "",
+   "facility_no": "2810601936",
+   "fax": "078-646-3328",
+   "geo": {
+    "lat": 34.68305205,
+    "lng": 135.13655762
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "00:00-00:00",
+    "sunday": "00:00-00:00",
+    "holiday": "10:00-12:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "らいふ花山",
+   "official": {
+    "corporation_no": "7140001038110",
+    "wam_no": "2810601936",
+    "wam_url": ""
+   },
+   "phone": "0786463327",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601936_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.forlife-hanayama.com/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区大池町3丁目1番地の８ツインズビル２階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土日祝",
+   "corporation_name": "特定非営利活動法人須磨ユニバーサルビーチプロジェクト",
+   "email": "",
+   "facility_no": "2810701546",
+   "fax": "078-786-3791",
+   "geo": {
+    "lat": 34.65558851,
+    "lng": 135.13732194
+   },
+   "hours": {
+    "weekday": "09:30-15:30",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "Base",
+   "official": {
+    "corporation_no": "1140005023824",
+    "wam_no": "2810701546",
+    "wam_url": ""
+   },
+   "phone": "0787863790",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701546_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://sumauniversalbeach.com/base.html",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区長田町3丁目２番２号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社Enjoy　Create",
+   "email": "",
+   "facility_no": "2810602082",
+   "fax": "078-797-4815",
+   "geo": {
+    "lat": 34.67115077,
+    "lng": 135.14783461
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "飛鳥長田神社前",
+   "official": {
+    "corporation_no": "1140001121053",
+    "wam_no": "2810602082",
+    "wam_url": ""
+   },
+   "phone": "0787974813",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602082_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区西丸山町二丁目1番13号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "合同会社　みのり",
+   "email": "",
+   "facility_no": "2810602132",
+   "fax": "078-797-4022",
+   "geo": {
+    "lat": 34.68556013,
+    "lng": 135.1401017
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "フルハウス",
+   "official": {
+    "corporation_no": "5140003017980",
+    "wam_no": "2810602132",
+    "wam_url": ""
+   },
+   "phone": "0787974011",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602132_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区西代通3丁目2-4-2",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社あつまろ",
+   "email": "",
+   "facility_no": "2810602017",
+   "fax": "078-742-9398",
+   "geo": {
+    "lat": 34.65966864,
+    "lng": 135.13986886
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "よかよかのおにわ",
+   "official": {
+    "corporation_no": "2140001111144",
+    "wam_no": "2810602017",
+    "wam_url": ""
+   },
+   "phone": "0787429397",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602017_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://yokayokanooniwa.atsumaro.co.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町 7丁目2-1　アスタピア新長田ウイズコート102",
+   "capacity": 40,
+   "category": "成老人対象",
+   "closed_days": "土曜・日曜・祝日（会社カレンダーによる）",
+   "corporation_name": "株式会社あつまろ",
+   "email": "",
+   "facility_no": "2810601704",
+   "fax": "078-894-3538",
+   "geo": {
+    "lat": 34.65387768,
+    "lng": 135.14387975
+   },
+   "hours": {
+    "weekday": "09:00-17:00",
+    "saturday": "09:00-17:00",
+    "sunday": "",
+    "holiday": "09:00-17:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "よかよかくらぶ",
+   "official": {
+    "corporation_no": "2140001111144",
+    "wam_no": "2810601704",
+    "wam_url": ""
+   },
+   "phone": "0786435869",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601704_46_よかよかくらぶ",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区川西通2丁目4-4",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜・日曜・祝日（会社カレンダーによる）",
+   "corporation_name": "株式会社あつまろ",
+   "email": "",
+   "facility_no": "2810601704",
+   "fax": "078-742-6719",
+   "geo": {
+    "lat": 34.66382662,
+    "lng": 135.1497096
+   },
+   "hours": {
+    "weekday": "09:00-17:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "あつまろファクトリー",
+   "official": {
+    "corporation_no": "2140001111144",
+    "wam_no": "2810601704",
+    "wam_url": ""
+   },
+   "phone": "0787426718",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601704_46_あつまろファクトリー",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区戸崎通2丁目2-7",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社あつまろ",
+   "email": "",
+   "facility_no": "2810602454",
+   "fax": "078-736-5086",
+   "geo": {
+    "lat": 34.66042409,
+    "lng": 135.13849118
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ワークホーム須磨",
+   "official": {
+    "corporation_no": "2140001111144",
+    "wam_no": "2810602454",
+    "wam_url": ""
+   },
+   "phone": "0787365083",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602454_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.atsumaro.co.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区長楽町六丁目2番29号チャレンジビル1階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "株式会社スフィーダ",
+   "email": "",
+   "facility_no": "2810602264",
+   "fax": "078-731-5525",
+   "geo": {
+    "lat": 34.64832824,
+    "lng": 135.13916917
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-12:00",
+    "sunday": "",
+    "holiday": "10:00-12:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "神戸めだか",
+   "official": {
+    "corporation_no": "3140001128484",
+    "wam_no": "2810602264",
+    "wam_url": ""
+   },
+   "phone": "0787547700",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602264_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://kobe-medaka.com/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区六番町8丁目2セントラルプラザ202",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "国民の祝日,8/13~8/15,12/31〜1/3　当事業所営業カレンダーあり",
+   "corporation_name": "株式会社7Days",
+   "email": "",
+   "facility_no": "2810602173",
+   "fax": "078-977-9639",
+   "geo": {
+    "lat": 34.66890937,
+    "lng": 135.14937063
+   },
+   "hours": {
+    "weekday": "09:30-16:30",
+    "saturday": "09:30-16:30",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "7Days",
+   "official": {
+    "corporation_no": "8140001118563",
+    "wam_no": "2810602173",
+    "wam_url": ""
+   },
+   "phone": "0789779639",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602173_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区大黒町２丁目2-23　アドバンスコーポ1C",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土日祝",
+   "corporation_name": "一般社団法人彩葉",
+   "email": "",
+   "facility_no": "2810701629",
+   "fax": "078-778-9264",
+   "geo": {
+    "lat": 34.6600602,
+    "lng": 135.13520814
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "彩葉",
+   "official": {
+    "corporation_no": "5140005026897",
+    "wam_no": "2810701629",
+    "wam_url": ""
+   },
+   "phone": "0787789264",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701629_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://iroha-shurob.crayonsite.info",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区北町1丁目49アパ北町2階",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "株式会社千珠　",
+   "email": "",
+   "facility_no": "2810602322",
+   "fax": "078-512-3004",
+   "geo": {
+    "lat": 34.66786508,
+    "lng": 135.15224263
+   },
+   "hours": {
+    "weekday": "09:30-15:30",
+    "saturday": "09:00-12:00",
+    "sunday": "",
+    "holiday": "09:30-15:30"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労継続支援Ｂ型事業所　千珠",
+   "official": {
+    "corporation_no": "5140001134150",
+    "wam_no": "2810602322",
+    "wam_url": ""
+   },
+   "phone": "0785123003",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602322_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区川西通4丁目102-9",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社イフカム",
+   "email": "",
+   "facility_no": "2810602439",
+   "fax": "078-742-7229",
+   "geo": {
+    "lat": 34.66284892,
+    "lng": 135.14702652
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "イフカム",
+   "official": {
+    "corporation_no": "5140001138960",
+    "wam_no": "2810602439",
+    "wam_url": ""
+   },
+   "phone": "0787427230",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602439_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区駒ケ林町3丁目5-13",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "原則、土曜日、日曜日、祝日",
+   "corporation_name": "株式会社Ｈａｐｐｙ",
+   "email": "",
+   "facility_no": "2810602272",
+   "fax": "078-646-2033",
+   "geo": {
+    "lat": 34.6493088,
+    "lng": 135.14799896
+   },
+   "hours": {
+    "weekday": "09:30-15:30",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "WAGOMU",
+   "official": {
+    "corporation_no": "1140001098688",
+    "wam_no": "2810602272",
+    "wam_url": ""
+   },
+   "phone": "0786462044",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602272_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区細田町2丁目1-25　サンナイトビル1階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "株式会社セーフウェイ",
+   "email": "",
+   "facility_no": "2810601928",
+   "fax": "078-647-6566",
+   "geo": {
+    "lat": 34.66266564,
+    "lng": 135.14954296
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-15:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "スマイリング",
+   "official": {
+    "corporation_no": "8140001093187",
+    "wam_no": "2810601928",
+    "wam_url": ""
+   },
+   "phone": "0786476565",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601928_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区苅藻島町１−１−６５",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "第二土曜日以外の日曜日土曜日祝祭日",
+   "corporation_name": "株式会社ハッピーエリア",
+   "email": "",
+   "facility_no": "2810601084",
+   "fax": "078-652-8186",
+   "geo": {
+    "lat": 34.64962832,
+    "lng": 135.15787032
+   },
+   "hours": {
+    "weekday": "09:00-17:00",
+    "saturday": "09:00-15:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ハッピーエリア",
+   "official": {
+    "corporation_no": "9140001088401",
+    "wam_no": "2810601084",
+    "wam_url": ""
+   },
+   "phone": "0786528180",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601084_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区二葉町6丁目7番1　アスタくにづか6番館北棟２０１号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "株式会社ｒｉｓｅ",
+   "email": "",
+   "facility_no": "2810601407",
+   "fax": "078-631-0127",
+   "geo": {
+    "lat": 34.65255842,
+    "lng": 135.1473156
+   },
+   "hours": {
+    "weekday": "10:00-15:30",
+    "saturday": "10:00-12:00",
+    "sunday": "",
+    "holiday": "10:00-15:30"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "３匹の子ぶた",
+   "official": {
+    "corporation_no": "5140001031950",
+    "wam_no": "2810601407",
+    "wam_url": ""
+   },
+   "phone": "0786310123",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601407_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町5-3-1アスタプラザイースト211号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜・祝日",
+   "corporation_name": "株式会社ライフ・シンセリティ",
+   "email": "",
+   "facility_no": "2810601233",
+   "fax": "078-642-4281",
+   "geo": {
+    "lat": 34.65534697,
+    "lng": 135.14558235
+   },
+   "hours": {
+    "weekday": "09:00-16:30",
+    "saturday": "09:00-13:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "福祉事業型「職業訓練校」カレッジ・アンコラージュ",
+   "official": {
+    "corporation_no": "6140001092645",
+    "wam_no": "2810601233",
+    "wam_url": ""
+   },
+   "phone": "0786424280",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601233_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://wapcorp.co.jp/encourage/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御蔵通4-205-2",
+   "capacity": 15,
+   "category": "成老人対象",
+   "closed_days": "基本は土日祝、年末年始。",
+   "corporation_name": "社会福祉法人神戸育成会",
+   "email": "",
+   "facility_no": "2810600508",
+   "fax": "078-515-4547",
+   "geo": {
+    "lat": 34.664907,
+    "lng": 135.1546369
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ワークみくら",
+   "official": {
+    "corporation_no": "3140005004335",
+    "wam_no": "2810600508",
+    "wam_url": ""
+   },
+   "phone": "0785154546",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "ワークみくら",
+     "resource_id": "2810600508_22",
+     "service_type": "生活介護"
+    }
+   ],
+   "resource_id": "2810600508_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.shafuku-ikuseikai.or.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区五番町一丁目５番地の１",
+   "capacity": 15,
+   "category": "成老人対象",
+   "closed_days": "土曜・日曜・祝日",
+   "corporation_name": "社会福祉法人　シャローム福祉会",
+   "email": "",
+   "facility_no": "2810600631",
+   "fax": "",
+   "geo": {
+    "lat": 34.67321452,
+    "lng": 135.15654494
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "シャローム",
+   "official": {
+    "corporation_no": "1140005004238",
+    "wam_no": "2810600631",
+    "wam_url": ""
+   },
+   "phone": "0785787672",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600631_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.bochibochi-shalom.net/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区西代通1丁目1番5号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土日祝、年末年始",
+   "corporation_name": "社会福祉法人ながたひろば",
+   "email": "",
+   "facility_no": "2810600722",
+   "fax": "078-647-8262",
+   "geo": {
+    "lat": 34.6613434,
+    "lng": 135.1419159
+   },
+   "hours": {
+    "weekday": "09:30-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "長田むつみ会",
+   "official": {
+    "corporation_no": "8140005003976",
+    "wam_no": "2810600722",
+    "wam_url": ""
+   },
+   "phone": "0786112246",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600722_46_長田むつみ会",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://nagatahiroba.or.jp",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町10丁目1番27号濱田ビル1Ｆ",
+   "capacity": 10,
+   "category": "成老人対象",
+   "closed_days": "土日祝、年末年始",
+   "corporation_name": "社会福祉法人ながたひろば",
+   "email": "",
+   "facility_no": "2810600722",
+   "fax": "078-742-6012",
+   "geo": {
+    "lat": 34.6525028,
+    "lng": 135.14113557
+   },
+   "hours": {
+    "weekday": "09:30-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ハートワーキングクラブ",
+   "official": {
+    "corporation_no": "8140005003976",
+    "wam_no": "2810600722",
+    "wam_url": ""
+   },
+   "phone": "0787390140",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600722_46_ハートワーキングクラブ",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://nagatahiroba.or.jp",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区菅原通7-36社会福祉法人みくら・ワークフレンズみくら作業所",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土日祝日は休日（第２土曜日を除く）",
+   "corporation_name": "社会福祉法人　みくら",
+   "email": "",
+   "facility_no": "2810600417",
+   "fax": "078-577-6331",
+   "geo": {
+    "lat": 34.6626629,
+    "lng": 135.15288157
+   },
+   "hours": {
+    "weekday": "09:00-15:30",
+    "saturday": "09:00-13:00",
+    "sunday": "00:00-00:00",
+    "holiday": "00:00-00:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ワークフレンズみくら作業所",
+   "official": {
+    "corporation_no": "4140005004045",
+    "wam_no": "2810600417",
+    "wam_url": ""
+   },
+   "phone": "0785776331",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600417_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.mikura-hana.com",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区長田町１丁目３−１−２０４",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土、日曜日",
+   "corporation_name": "特定非営利活動法人信親",
+   "email": "",
+   "facility_no": "2810601647",
+   "fax": "078-647-8726",
+   "geo": {
+    "lat": 34.6660125,
+    "lng": 135.1508317
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": "10:00-16:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労継続支援Ｂ型　フリースペース　かりん",
+   "official": {
+    "corporation_no": "7140005004447",
+    "wam_no": "2810601647",
+    "wam_url": ""
+   },
+   "phone": "0786478707",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601647_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.karin2018.com",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御屋敷通１丁目２番２号廣瀬ビル２０２号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人長田倶楽部",
+   "email": "",
+   "facility_no": "2810601001",
+   "fax": "078-646-2380",
+   "geo": {
+    "lat": 34.6620017,
+    "lng": 135.1453545
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "神戸ゆめ工房",
+   "official": {
+    "corporation_no": "5140005005240",
+    "wam_no": "2810601001",
+    "wam_url": ""
+   },
+   "phone": "0786910087",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601001_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区松野通1丁目5-22",
+   "capacity": 15,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人　ネットワークながた",
+   "email": "",
+   "facility_no": "2810600649",
+   "fax": "078-643-0557",
+   "geo": {
+    "lat": 34.6583493,
+    "lng": 135.1441575
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "個性の作業所　七つの海",
+   "official": {
+    "corporation_no": "5140005004515",
+    "wam_no": "2810600649",
+    "wam_url": ""
+   },
+   "phone": "0786430557",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600649_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区三番町2-2-6",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人　ネットワークながた",
+   "email": "",
+   "facility_no": "2810600870",
+   "fax": "078-578-1929",
+   "geo": {
+    "lat": 34.6695316,
+    "lng": 135.1572199
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "くららべーかりー",
+   "official": {
+    "corporation_no": "5140005004515",
+    "wam_no": "2810600870",
+    "wam_url": ""
+   },
+   "phone": "0785781929",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600870_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区海運町3丁目1番11号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人ピータンハウス",
+   "email": "",
+   "facility_no": "2810601183",
+   "fax": "078-736-1776",
+   "geo": {
+    "lat": 34.6517165,
+    "lng": 135.1392164
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ピータンハウス",
+   "official": {
+    "corporation_no": "2140005005334",
+    "wam_no": "2810601183",
+    "wam_url": ""
+   },
+   "phone": "0787361776",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601183_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区東尻池町1丁目３番2号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "有限会社神戸ケアエース",
+   "email": "",
+   "facility_no": "2810601159",
+   "fax": "078-671-9112",
+   "geo": {
+    "lat": 34.66142974,
+    "lng": 135.1561452
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "神戸ケアエースホーム",
+   "official": {
+    "corporation_no": "2140002025104",
+    "wam_no": "2810601159",
+    "wam_url": ""
+   },
+   "phone": "0786716112",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601159_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://kea-ace.com/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区久保町７丁目7−18",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人神戸ダルクヴィレッジ",
+   "email": "",
+   "facility_no": "2810601985",
+   "fax": "078-219-9741",
+   "geo": {
+    "lat": 34.65285559,
+    "lng": 135.14529632
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ばっくやーど",
+   "official": {
+    "corporation_no": "5140005023069",
+    "wam_no": "2810601985",
+    "wam_url": ""
+   },
+   "phone": "0782244244",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601985_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区腕塚町３丁目３−１６",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜日・祝日",
+   "corporation_name": "ライフサポート株式会社",
+   "email": "",
+   "facility_no": "2810601456",
+   "fax": "078-798-5074",
+   "geo": {
+    "lat": 34.65579973,
+    "lng": 135.14833489
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "09:00-16:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ライフサポート株式会社",
+   "official": {
+    "corporation_no": "1140001098894",
+    "wam_no": "2810601456",
+    "wam_url": ""
+   },
+   "phone": "0787985012",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601456_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区久保町5丁目1番1号　アスタくにづか3番館2階215-1",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人神戸障害児スポーツ振興協会",
+   "email": "",
+   "facility_no": "2810602116",
+   "fax": "078-754-6183",
+   "geo": {
+    "lat": 34.65383883,
+    "lng": 135.14703226
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ＩＰＰＯ　ＷＯＲＫＳ",
+   "official": {
+    "corporation_no": "4140005022501",
+    "wam_no": "2810602116",
+    "wam_url": ""
+   },
+   "phone": "0787546182",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602116_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区白川台３丁目６４−１フローラルハイツ１F",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土、日、祝日、お盆、お正月",
+   "corporation_name": "株式会社カルムハーツ",
+   "email": "",
+   "facility_no": "2810701447",
+   "fax": "078-742-9127",
+   "geo": {
+    "lat": 34.68901469,
+    "lng": 135.10003291
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-12:00",
+    "sunday": "",
+    "holiday": "10:00-12:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "カルムハーツ",
+   "official": {
+    "corporation_no": "1140001121763",
+    "wam_no": "2810701447",
+    "wam_url": ""
+   },
+   "phone": "0787429124",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701447_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区戎町１丁目1-3",
+   "capacity": 10,
+   "category": "成老人対象",
+   "closed_days": "日曜日、祝日、土曜日は当事業所のカレンダーによる",
+   "corporation_name": "株式会社サンゴジェ",
+   "email": "",
+   "facility_no": "2810701454",
+   "fax": "078-734-5076",
+   "geo": {
+    "lat": 34.65947975,
+    "lng": 135.1373413
+   },
+   "hours": {
+    "weekday": "09:00-17:00",
+    "saturday": "09:00-17:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "サンゴジェ",
+   "official": {
+    "corporation_no": "4140001122420",
+    "wam_no": "2810701454",
+    "wam_url": ""
+   },
+   "phone": "0787345028",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "サンゴジェ",
+     "resource_id": "2810701454_45",
+     "service_type": "就労継続支援Ａ型"
+    }
+   ],
+   "resource_id": "2810701454_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://sangoje.localinfo.jp",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区白川台3丁目 61-2アニモン白川5階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "不定休",
+   "corporation_name": "合同会社ウィズホープ",
+   "email": "",
+   "facility_no": "2810701694",
+   "fax": "078-742-9825",
+   "geo": {
+    "lat": 34.68870362,
+    "lng": 135.09963572
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-15:00",
+    "sunday": "",
+    "holiday": "10:00-15:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ウィズレプ神戸須磨",
+   "official": {
+    "corporation_no": "3140003016200",
+    "wam_no": "2810701694",
+    "wam_url": ""
+   },
+   "phone": "0787429824",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701694_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区多井畑字若林９−７すま離宮テニスクラブ２階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜日・日曜日・祝日",
+   "corporation_name": "株式会社ｅ−ｎｅ",
+   "email": "",
+   "facility_no": "2810701504",
+   "fax": "078-600-9265",
+   "geo": {
+    "lat": 34.65863534,
+    "lng": 135.13370275
+   },
+   "hours": {
+    "weekday": "10:00-15:30",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ｅ−ｎｅワークラボ須磨離宮",
+   "official": {
+    "corporation_no": "8140001125551",
+    "wam_no": "2810701504",
+    "wam_url": ""
+   },
+   "phone": "0786009264",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701504_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://e-ne-worklabo.crayonsite.com",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区前池町3丁目1-14丸高ビル2階",
+   "capacity": 30,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "合同会社千珠",
+   "email": "",
+   "facility_no": "2810701579",
+   "fax": "078-380-0745",
+   "geo": {
+    "lat": 34.6615961,
+    "lng": 135.13262779
+   },
+   "hours": {
+    "weekday": "09:30-16:30",
+    "saturday": "09:30-12:30",
+    "sunday": "",
+    "holiday": "09:30-16:30"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "珠珠",
+   "official": {
+    "corporation_no": "8140003015247",
+    "wam_no": "2810701579",
+    "wam_url": ""
+   },
+   "phone": "0783800745",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701579_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区神楽町3丁目4番3号2階",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日、祝日、８月１４〜１５日、１２月２９日〜１月４日",
+   "corporation_name": "合同会社ジュアン",
+   "email": "",
+   "facility_no": "2810602330",
+   "fax": "078-786-3863",
+   "geo": {
+    "lat": 34.66048532,
+    "lng": 135.14877086
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "10:00-16:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労継続支援Ｂ型事業所みかん",
+   "official": {
+    "corporation_no": "4140003020985",
+    "wam_no": "2810602330",
+    "wam_url": ""
+   },
+   "phone": "0787863862",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602330_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://mikan-jyuan.com/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区行幸町3丁目7-29　",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "合同会社ネオシア",
+   "email": "",
+   "facility_no": "2810701678",
+   "fax": "078-737-2535",
+   "geo": {
+    "lat": 34.64796136,
+    "lng": 135.1210985
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ネオシア",
+   "official": {
+    "corporation_no": "6140003020926",
+    "wam_no": "2810701678",
+    "wam_url": ""
+   },
+   "phone": "0787372535",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701678_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://neoshia2525.jp/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区多井畑南町20-4",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜日",
+   "corporation_name": "一般社団法人神戸自立支援センター",
+   "email": "",
+   "facility_no": "2810701421",
+   "fax": "078-742-9763",
+   "geo": {
+    "lat": 34.65633217,
+    "lng": 135.09544221
+   },
+   "hours": {
+    "weekday": "09:30-17:00",
+    "saturday": "09:30-17:00",
+    "sunday": "",
+    "holiday": "09:30-17:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ASSIST",
+   "official": {
+    "corporation_no": "6140005025551",
+    "wam_no": "2810701421",
+    "wam_url": ""
+   },
+   "phone": "0787429762",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "March",
+     "resource_id": "2810701421_45",
+     "service_type": "就労継続支援Ａ型"
+    }
+   ],
+   "resource_id": "2810701421_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.kobejiritsushien.com/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区高倉台 6丁目 19-1",
+   "capacity": 12,
+   "category": "成老人対象",
+   "closed_days": "年末年始（12/29〜1/3）",
+   "corporation_name": "一般社団法人ことばの道",
+   "email": "",
+   "facility_no": "2810701348",
+   "fax": "078-737-6566",
+   "geo": {
+    "lat": 34.65835424,
+    "lng": 135.09990289
+   },
+   "hours": {
+    "weekday": "10:15-15:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": "10:15-15:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ことばの道",
+   "official": {
+    "corporation_no": "4140005021189",
+    "wam_no": "2810701348",
+    "wam_url": ""
+   },
+   "phone": "0787376565",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701348_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区飛松町2丁目1-18",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "原則土曜・日曜",
+   "corporation_name": "一般社団法人ドリーム１０",
+   "email": "",
+   "facility_no": "2810700951",
+   "fax": "078-786-3871",
+   "geo": {
+    "lat": 34.66135449,
+    "lng": 135.13430264
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "09:00-13:00",
+    "sunday": "",
+    "holiday": "09:00-13:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ドリーム１０",
+   "official": {
+    "corporation_no": "4140005021940",
+    "wam_no": "2810700951",
+    "wam_url": ""
+   },
+   "phone": "0787863801",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700951_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区１丁目４番３６号白川コーポ２０９号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "日曜日及び祝祭日、8/13〜8/15、12/29〜1/3",
+   "corporation_name": "株式会社ジルベルト",
+   "email": "",
+   "facility_no": "2810701538",
+   "fax": "078-747-0506",
+   "geo": {
+    "lat": 34.68650656,
+    "lng": 135.0944973
+   },
+   "hours": {
+    "weekday": "09:30-14:30",
+    "saturday": "09:30-14:30",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "オルタナティブ",
+   "official": {
+    "corporation_no": "1140001099323",
+    "wam_no": "2810701538",
+    "wam_url": ""
+   },
+   "phone": "0787863387",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701538_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://gilberto.co.jp/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区若松町5-5-1ジョイプラザ4階",
+   "capacity": 40,
+   "category": "成老人対象",
+   "closed_days": "土曜、日曜、祝日",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "email": "",
+   "facility_no": "2810600292",
+   "fax": "078-611-8539",
+   "geo": {
+    "lat": 34.65641239,
+    "lng": 135.14436188
+   },
+   "hours": {
+    "weekday": "08:45-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ワークセンターわかまつ",
+   "official": {
+    "corporation_no": "7140005002343",
+    "wam_no": "2810600292",
+    "wam_url": ""
+   },
+   "phone": "0786469880",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600292_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://www.kobeseirei.or.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区友が丘1丁目1番地",
+   "capacity": 40,
+   "category": "成老人対象",
+   "closed_days": "土曜、日曜、祝日ただし月に2回土曜営業",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "email": "",
+   "facility_no": "2810700258",
+   "fax": "078-793-2556",
+   "geo": {
+    "lat": 34.66859758,
+    "lng": 135.10187751
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "10:00-14:30",
+    "sunday": "",
+    "holiday": "10:00-12:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "神戸友生園",
+   "official": {
+    "corporation_no": "7140005002343",
+    "wam_no": "2810700258",
+    "wam_url": ""
+   },
+   "phone": "0787932555",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700258_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://www.kobeseirei.or.jp/pages/57",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区弥栄台3-3-7林タオル販売配送センター３F",
+   "capacity": 15,
+   "category": "成老人対象",
+   "closed_days": "祝日　日曜日　夏季　年末年始",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "email": "",
+   "facility_no": "2810700449",
+   "fax": "078-747-0510",
+   "geo": {
+    "lat": 34.65863534,
+    "lng": 135.13370275
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "09:00-13:00",
+    "sunday": "",
+    "holiday": "09:00-16:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "せいれいやさかだい林タオル事業所",
+   "official": {
+    "corporation_no": "7140005002343",
+    "wam_no": "2810700449",
+    "wam_url": ""
+   },
+   "phone": "0787951080",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "せいれいやさかだい　友が丘事業所",
+     "resource_id": "2810700449_22_友が丘",
+     "service_type": "生活介護"
+    },
+    {
+     "name": "せいれいやさかだいシミズ事業所",
+     "resource_id": "2810700449_22_シミズ",
+     "service_type": "生活介護"
+    }
+   ],
+   "resource_id": "2810700449_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://www.kobeseirei.or.jp/publics/index/59",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区北落合2丁目8-12",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土、日、祝日",
+   "corporation_name": "社会福祉法人ヨハネ会",
+   "email": "",
+   "facility_no": "2810700571",
+   "fax": "078-797-4155",
+   "geo": {
+    "lat": 34.68611492,
+    "lng": 135.09290022
+   },
+   "hours": {
+    "weekday": "09:30-15:30",
+    "saturday": "09:30-15:30",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヨハネの森",
+   "official": {
+    "corporation_no": "3140005002413",
+    "wam_no": "2810700571",
+    "wam_url": ""
+   },
+   "phone": "0787974155",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700571_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://yohanekai.or.jp/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区西落合2丁目1-6",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜日　日曜日　祭日",
+   "corporation_name": "特定非営利活動法人神戸西助け合いネットワーク",
+   "email": "",
+   "facility_no": "2810700985",
+   "fax": "078-795-4498",
+   "geo": {
+    "lat": 34.67754631,
+    "lng": 135.08553151
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "作業所　たすけあい",
+   "official": {
+    "corporation_no": "3140005003865",
+    "wam_no": "2810700985",
+    "wam_url": ""
+   },
+   "phone": "0787548400",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700985_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区飛松町2-5-14すまみらい",
+   "capacity": 15,
+   "category": "成老人対象",
+   "closed_days": "土　日　祝",
+   "corporation_name": "特定非営利活動法人　すまみらい",
+   "email": "",
+   "facility_no": "2810700480",
+   "fax": "078-736-2966",
+   "geo": {
+    "lat": 34.66183777,
+    "lng": 135.13389711
+   },
+   "hours": {
+    "weekday": "09:30-17:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "すまいる・フレンズ",
+   "official": {
+    "corporation_no": "2140005003899",
+    "wam_no": "2810700480",
+    "wam_url": ""
+   },
+   "phone": "0787362966",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "すまいる・フレンズ（ぷろろーぐ）",
+     "resource_id": "2810700480_60",
+     "service_type": "就労移行支援"
+    },
+    {
+     "name": "すまいる・フレンズ（ぷろろーぐ）",
+     "resource_id": "2810700480_62",
+     "service_type": "就労定着支援"
+    },
+    {
+     "name": "すまいる・フレンズ（ぷろろーぐ）",
+     "resource_id": "2810700480_43",
+     "service_type": "就労選択支援"
+    },
+    {
+     "name": "すまいる・フレンズ（えるば）",
+     "resource_id": "2810700480_22",
+     "service_type": "生活介護"
+    }
+   ],
+   "resource_id": "2810700480_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://website-863717438420385270789-disabilityservicesandsupport.business.site/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区飛松町４−２−４　アベニューＫ１Ｆ",
+   "capacity": 10,
+   "category": "成老人対象",
+   "closed_days": "土　日　祝",
+   "corporation_name": "特定非営利活動法人　すまみらい",
+   "email": "",
+   "facility_no": "2810700480",
+   "fax": "078-735-7285",
+   "geo": {
+    "lat": 34.66009627,
+    "lng": 135.13202786
+   },
+   "hours": {
+    "weekday": "09:30-17:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ひまわり・スイーツ",
+   "official": {
+    "corporation_no": "2140005003899",
+    "wam_no": "2810700480",
+    "wam_url": ""
+   },
+   "phone": "0787357285",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "すまいる・フレンズ（ぷろろーぐ）",
+     "resource_id": "2810700480_60",
+     "service_type": "就労移行支援"
+    },
+    {
+     "name": "すまいる・フレンズ（ぷろろーぐ）",
+     "resource_id": "2810700480_62",
+     "service_type": "就労定着支援"
+    },
+    {
+     "name": "すまいる・フレンズ（ぷろろーぐ）",
+     "resource_id": "2810700480_43",
+     "service_type": "就労選択支援"
+    },
+    {
+     "name": "すまいる・フレンズ（えるば）",
+     "resource_id": "2810700480_22",
+     "service_type": "生活介護"
+    }
+   ],
+   "resource_id": "2810700480_46_ひまわり・スイーツ",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://nposumamirai.blogspot.com/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区須磨本町2丁目１−３６",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土・日・祝日",
+   "corporation_name": "特定非営利活動法人　萌友−for　you",
+   "email": "",
+   "facility_no": "2810700522",
+   "fax": "078-733-3132",
+   "geo": {
+    "lat": 34.64430893,
+    "lng": 135.11676285
+   },
+   "hours": {
+    "weekday": "09:30-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "萌友−for you",
+   "official": {
+    "corporation_no": "9140005005014",
+    "wam_no": "2810700522",
+    "wam_url": ""
+   },
+   "phone": "0787333131",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700522_46_萌友",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://foryou-sashiko.com",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区須磨本町2-1-36",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人　萌友−for　you",
+   "email": "",
+   "facility_no": "2810700522",
+   "fax": "078-733-3132",
+   "geo": {
+    "lat": 34.64493385,
+    "lng": 135.1165323
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "こはるびより",
+   "official": {
+    "corporation_no": "9140005005014",
+    "wam_no": "2810700522",
+    "wam_url": ""
+   },
+   "phone": "0787333131",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700522_46_こはるびより",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://foryou-sashiko.com",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区妙法寺字地子田1035番2",
+   "capacity": 40,
+   "category": "成老人対象",
+   "closed_days": "日曜日・隔週土曜日",
+   "corporation_name": "有限会社　コスモサービス",
+   "email": "",
+   "facility_no": "2810700530",
+   "fax": "078-747-3388",
+   "geo": {
+    "lat": 34.6798803,
+    "lng": 135.1214783
+   },
+   "hours": {
+    "weekday": "09:45-15:15",
+    "saturday": "09:45-15:15",
+    "sunday": "",
+    "holiday": "09:45-15:15"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労支援事業所　心笑",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "2810700530",
+    "wam_url": ""
+   },
+   "phone": "0787413200",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700530_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区戎町３丁目５−１−４Ｆ",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜　日曜",
+   "corporation_name": "一般社団法人ゆうとぴあ",
+   "email": "",
+   "facility_no": "2810701108",
+   "fax": "078-739-1108",
+   "geo": {
+    "lat": 34.65881035,
+    "lng": 135.13519984
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": "10:00-16:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労支援事業所ゆうとぴあ・わーくす",
+   "official": {
+    "corporation_no": "6140005023398",
+    "wam_no": "2810701108",
+    "wam_url": ""
+   },
+   "phone": "0787391107",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701108_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://www.utopia.or.jp",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区高倉台4丁目２−５",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "基本土曜日と日曜日",
+   "corporation_name": "一般社団法人ワンスペース",
+   "email": "",
+   "facility_no": "2810701058",
+   "fax": "078-754-6748",
+   "geo": {
+    "lat": 34.65675171,
+    "lng": 135.10368038
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "マーチ",
+   "official": {
+    "corporation_no": "2140005022908",
+    "wam_no": "2810701058",
+    "wam_url": ""
+   },
+   "phone": "0787546748",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701058_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区衣掛町二丁目１番１８号",
+   "capacity": 20,
+   "category": "成老人対象",
+   "closed_days": "土曜日、日曜日、祝祭日",
+   "corporation_name": "サライ株式会社",
+   "email": "",
+   "facility_no": "2810700878",
+   "fax": "078-739-7121",
+   "geo": {
+    "lat": 34.6467221,
+    "lng": 135.1315646
+   },
+   "hours": {
+    "weekday": "10:00-15:00",
+    "saturday": "10:00-14:30",
+    "sunday": "",
+    "holiday": "10:00-14:30"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "就労支援事業所　パイオニア",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "2810700878",
+    "wam_url": ""
+   },
+   "phone": "0787397120",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700878_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://kobesumapioneer.wixsite.com/kobepioneer",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区細田町6−1−1",
+   "capacity": 40,
+   "category": "成老人対象",
+   "closed_days": "土曜、日曜、祝日、年末年始",
+   "corporation_name": "社会福祉法人くすのき会",
+   "email": "",
+   "facility_no": "2810600623",
+   "fax": "078-642-1193",
+   "geo": {
+    "lat": 34.66016866,
+    "lng": 135.1461933
+   },
+   "hours": {
+    "weekday": "09:00-15:50",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ワークステーション細田",
+   "official": {
+    "corporation_no": "8140005002326",
+    "wam_no": "2810600623",
+    "wam_url": ""
+   },
+   "phone": "0786421192",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "ワークステーション細田　まちかどファームKOBE",
+     "resource_id": "2810600623_45",
+     "service_type": "就労継続支援Ａ型"
+    }
+   ],
+   "resource_id": "2810600623_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://kusunokikai.org/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区西丸山町1-1-1",
+   "capacity": 40,
+   "category": "成老人対象",
+   "closed_days": "土曜日、日曜日、祭日を定休日",
+   "corporation_name": "株式会社ＶＥＲＤＥ",
+   "email": "",
+   "facility_no": "2810601209",
+   "fax": "078-691-4520",
+   "geo": {
+    "lat": 34.684505,
+    "lng": 135.140935
+   },
+   "hours": {
+    "weekday": "09:30-15:00",
+    "saturday": "09:30-15:00",
+    "sunday": "",
+    "holiday": "09:30-15:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "リライフ",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "2810601209",
+    "wam_url": ""
+   },
+   "phone": "0786914510",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601209_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "https://kobenagatarelife.wixsite.com/koberelife",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区友が丘5-5",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人きらくえん",
+   "email": "",
+   "facility_no": "2810701793",
+   "fax": "078-795-4078",
+   "geo": {
+    "lat": 34.66839736,
+    "lng": 135.08953966
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "友が丘作業所",
+   "official": {
+    "corporation_no": "5140005010934",
+    "wam_no": "2810701793",
+    "wam_url": ""
+   },
+   "phone": "0787954078",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701793_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区神楽町5丁目３-14-１",
+   "capacity": 14,
+   "category": "成老人対象",
+   "closed_days": "水曜日　日曜日",
+   "corporation_name": "社会福祉法人ひょうご聴覚障害者福祉事業協会",
+   "email": "",
+   "facility_no": "2810601852",
+   "fax": "078-798-7941",
+   "geo": {
+    "lat": 34.65927432,
+    "lng": 135.14623777
+   },
+   "hours": {
+    "weekday": "10:00-16:00",
+    "saturday": "10:00-16:00",
+    "sunday": "",
+    "holiday": "10:00-16:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "多機能型神戸長田ふくろうの杜　新長田ろうあハウス",
+   "official": {
+    "corporation_no": "8140005019411",
+    "wam_no": "2810601852",
+    "wam_url": ""
+   },
+   "phone": "0787987940",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "多機能型神戸長田ふくろうの杜　まいぺーす",
+     "resource_id": "2810601852_22",
+     "service_type": "生活介護"
+    }
+   ],
+   "resource_id": "2810601852_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://hyoufuku.main.jp/houjin/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区重池町２丁目３番１号",
+   "capacity": 12,
+   "category": "成老人対象",
+   "closed_days": "土曜日曜祝祭日",
+   "corporation_name": "社会福祉法人みらい",
+   "email": "",
+   "facility_no": "2810601563",
+   "fax": "078-646-3364",
+   "geo": {
+    "lat": 34.6777114,
+    "lng": 135.1538896
+   },
+   "hours": {
+    "weekday": "09:00-16:00",
+    "saturday": "09:00-16:00",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "みらい　おもいけ園",
+   "official": {
+    "corporation_no": "8480005006227",
+    "wam_no": "2810601563",
+    "wam_url": ""
+   },
+   "phone": "0786463363",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "みらい　おもいけ園",
+     "resource_id": "2810601563_22",
+     "service_type": "生活介護"
+    }
+   ],
+   "resource_id": "2810601563_46",
+   "resource_type": "facility",
+   "service_type": "就労継続支援Ｂ型",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "就労継続支援Ｂ型"
+   ],
+   "url": "http://omoike.com/",
    "ward": "長田区"
   }
  ],
