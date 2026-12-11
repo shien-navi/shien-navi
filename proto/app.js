@@ -497,7 +497,7 @@ function renderChipGroup(containerId, items, targetSet) {
 }
 
 function getFilteredFacilities() {
-  const kw = state.keyword.trim().toLowerCase();
+  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
   return state.facilities.filter((f) => {
     if (state.activeTab === "favorites" && !state.favorites.has(f.resource_id)) {
       return false;
@@ -517,7 +517,7 @@ function getFilteredFacilities() {
       const matchesAll = [...state.selectedTags].every((t) => fTags.has(t));
       if (!matchesAll) return false;
     }
-    if (kw) {
+    if (kws.length > 0) {
       const hay = [
         f.name,
         f.kana,
@@ -531,7 +531,7 @@ function getFilteredFacilities() {
         .filter(Boolean)
         .join(" ")
         .toLowerCase();
-      if (!hay.includes(kw)) return false;
+      if (!kws.every((w) => hay.includes(w))) return false;
     }
     return true;
   });
