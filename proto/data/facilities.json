@@ -31309,6 +31309,256 @@
    ],
    "url": "http://www.cominus.co.jp",
    "ward": "三田市"
+  },
+  {
+   "address": "兵庫県神戸市長田区水笠通４丁目１番１２号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人ウィズアス",
+   "email": "",
+   "facility_no": "2810600409",
+   "fax": "078-642-0788",
+   "geo": {
+    "lat": 34.65879932,
+    "lng": 135.14211313
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "特定非営利活動法人ウィズアス",
+   "official": {
+    "corporation_no": "1140005003834",
+    "wam_no": "2810600409",
+    "wam_url": ""
+   },
+   "phone": "0786420799",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600409_13",
+   "resource_type": "facility",
+   "service_type": "行動援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "行動援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区神楽町3丁目4-23",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "有限会社ブリージング",
+   "email": "",
+   "facility_no": "2810601886",
+   "fax": "078-647-8987",
+   "geo": {
+    "lat": 34.66050198,
+    "lng": 135.14847644
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ブリージング",
+   "official": {
+    "corporation_no": "9140002023794",
+    "wam_no": "2810601886",
+    "wam_url": ""
+   },
+   "phone": "0786478986",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601886_13",
+   "resource_type": "facility",
+   "service_type": "行動援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "行動援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区車字長者平９００番地の６",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人vivi",
+   "email": "",
+   "facility_no": "2810701314",
+   "fax": "078-743-3781",
+   "geo": {
+    "lat": 34.68824552,
+    "lng": 135.10867659
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "vivi　ヘルプステーション",
+   "official": {
+    "corporation_no": "3140005025348",
+    "wam_no": "2810701314",
+    "wam_url": ""
+   },
+   "phone": "0787433781",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701314_13",
+   "resource_type": "facility",
+   "service_type": "行動援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "行動援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区大田町2丁目1番16-603号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "合同会社めいぷる",
+   "email": "",
+   "facility_no": "2810701132",
+   "fax": "078-587-2718",
+   "geo": {
+    "lat": 34.65828266,
+    "lng": 135.1371719
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "めいぷる",
+   "official": {
+    "corporation_no": "7140003012336",
+    "wam_no": "2810701132",
+    "wam_url": ""
+   },
+   "phone": "0785872718",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701132_13",
+   "resource_type": "facility",
+   "service_type": "行動援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "行動援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区東落合3丁目12-13クイーンズコート東落合C棟102号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社ケイゾクＳ＆Ｓ",
+   "email": "",
+   "facility_no": "2810701561",
+   "fax": "0787639350",
+   "geo": {
+    "lat": 34.68364318,
+    "lng": 135.10472145
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "けいぞくＫＯＢＥ",
+   "official": {
+    "corporation_no": "8140001116658",
+    "wam_no": "2810701561",
+    "wam_url": ""
+   },
+   "phone": "0787639350",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701561_13",
+   "resource_type": "facility",
+   "service_type": "行動援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "行動援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
   }
  ],
  "schema_version": "2.0.0"
