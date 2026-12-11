@@ -34380,6 +34380,2156 @@
    ],
    "url": "http://www.3rai.jp",
    "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区長田町8-1-9",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜日･日曜日・国民の祝祭日・12月30日〜1月3日",
+   "corporation_name": "株式会社ニチイ学館",
+   "email": "",
+   "facility_no": "2810600698",
+   "fax": "078-631-9630",
+   "geo": {
+    "lat": 34.6747783,
+    "lng": 135.1456042
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ニチイケアセンター長田",
+   "official": {
+    "corporation_no": "3010001025868",
+    "wam_no": "2810600698",
+    "wam_url": ""
+   },
+   "phone": "0786319700",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600698_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区月見山本町１丁目５−１３　西光ビル１階",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土・日・国民の祝日、8/13〜8/17、12/30〜1/3",
+   "corporation_name": "株式会社ケア２１",
+   "email": "",
+   "facility_no": "2810700712",
+   "fax": "078-739-0721",
+   "geo": {
+    "lat": 34.64846967,
+    "lng": 135.12283167
+   },
+   "hours": {
+    "weekday": "00:00-23:59",
+    "saturday": "00:00-23:59",
+    "sunday": "00:00-23:59",
+    "holiday": "00:00-23:59"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケア２１すま",
+   "official": {
+    "corporation_no": "5120001101680",
+    "wam_no": "2810700712",
+    "wam_url": ""
+   },
+   "phone": "0787390421",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700712_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御蔵通５丁目205-１Soleadoみくら",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社ニッシンケアサービス",
+   "email": "",
+   "facility_no": "2810602074",
+   "fax": "078-515-6292",
+   "geo": {
+    "lat": 34.66443216,
+    "lng": 135.15403421
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ニッシンケアサービスみくら",
+   "official": {
+    "corporation_no": "6140001022123",
+    "wam_no": "2810602074",
+    "wam_url": ""
+   },
+   "phone": "0785156291",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602074_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://nisshin-care.co.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区菅の台１丁目３番６２号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日曜日　12月30日〜1月3日",
+   "corporation_name": "株式会社優＆楽",
+   "email": "",
+   "facility_no": "2810701124",
+   "fax": "078-794-2919",
+   "geo": {
+    "lat": 34.67426606,
+    "lng": 135.08260681
+   },
+   "hours": {
+    "weekday": "08:00-18:00",
+    "saturday": "08:00-18:00",
+    "sunday": "",
+    "holiday": "08:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "優＆楽介護カンパニー",
+   "official": {
+    "corporation_no": "2140001105146",
+    "wam_no": "2810701124",
+    "wam_url": ""
+   },
+   "phone": "0787942939",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701124_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大丸町3丁目5-12ラムール長田101号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜・日曜・祝日",
+   "corporation_name": "株式会社輝",
+   "email": "",
+   "facility_no": "2810602223",
+   "fax": "078-742-9816",
+   "geo": {
+    "lat": 34.67879709,
+    "lng": 135.14691789
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアステーション輝",
+   "official": {
+    "corporation_no": "4140001122726",
+    "wam_no": "2810602223",
+    "wam_url": ""
+   },
+   "phone": "0787429815",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602223_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区六番町4-1-11市営番長住宅36-029",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人ケーサポート",
+   "email": "",
+   "facility_no": "2810601688",
+   "fax": "078-578-1335",
+   "geo": {
+    "lat": 34.67123416,
+    "lng": 135.15333969
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "Kアシスト",
+   "official": {
+    "corporation_no": "6140005024140",
+    "wam_no": "2810601688",
+    "wam_url": ""
+   },
+   "phone": "0785783315",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601688_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区六番町八丁目1−1",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日曜日・祝日　年末年始（12月30日から1月3日）",
+   "corporation_name": "株式会社L＆M",
+   "email": "",
+   "facility_no": "2810601811",
+   "fax": "078-515-6443",
+   "geo": {
+    "lat": 34.66867885,
+    "lng": 135.14965394
+   },
+   "hours": {
+    "weekday": "08:00-19:00",
+    "saturday": "08:00-19:00",
+    "sunday": "08:00-19:00",
+    "holiday": "08:00-19:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアサービス　プレシア",
+   "official": {
+    "corporation_no": "2140001117414",
+    "wam_no": "2810601811",
+    "wam_url": ""
+   },
+   "phone": "0785156442",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601811_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区神楽町3丁目４−２４グリーンヒル新長田１０２",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "合同会社松栄",
+   "email": "",
+   "facility_no": "2810601829",
+   "fax": "078-641-1016",
+   "geo": {
+    "lat": 34.66043532,
+    "lng": 135.14868475
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "かぐら訪問介護サービス",
+   "official": {
+    "corporation_no": "2140003014683",
+    "wam_no": "2810601829",
+    "wam_url": ""
+   },
+   "phone": "0786411015",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601829_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区水笠通３丁目５番２２−１０１号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土日祝日",
+   "corporation_name": "株式会社Approach",
+   "email": "",
+   "facility_no": "2810602009",
+   "fax": "078-786-3859",
+   "geo": {
+    "lat": 34.6660125,
+    "lng": 135.15083168
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-18:00",
+    "sunday": "09:00-18:00",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "訪問介護シエル",
+   "official": {
+    "corporation_no": "3140003017066",
+    "wam_no": "2810602009",
+    "wam_url": ""
+   },
+   "phone": "0787863858",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602009_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町8丁目5−2",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社いちゃりば",
+   "email": "",
+   "facility_no": "2810601951",
+   "fax": "078-643-5767",
+   "geo": {
+    "lat": 34.65333884,
+    "lng": 135.14327704
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーステーション　まんぼう",
+   "official": {
+    "corporation_no": "1140001115781",
+    "wam_no": "2810601951",
+    "wam_url": ""
+   },
+   "phone": "0786435766",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601951_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区庄田町3丁目4−8庄田町文化9号室",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社Ｈａｐｐｙ",
+   "email": "",
+   "facility_no": "2810601753",
+   "fax": "078-646-2033",
+   "geo": {
+    "lat": 34.65304729,
+    "lng": 135.15055143
+   },
+   "hours": {
+    "weekday": "09:00-17:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "訪問介護事業所かなえ場",
+   "official": {
+    "corporation_no": "1140001098688",
+    "wam_no": "2810601753",
+    "wam_url": ""
+   },
+   "phone": "0786436558",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601753_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://happy-osekkai.com/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区三番町1丁目1番地2−2F",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜・日曜・12月31日から1月３日まで",
+   "corporation_name": "一般社団法人漣優介護インフォーマル",
+   "email": "",
+   "facility_no": "2810601258",
+   "fax": "078-512-2178",
+   "geo": {
+    "lat": 34.67085925,
+    "lng": 135.15745046
+   },
+   "hours": {
+    "weekday": "08:00-18:00",
+    "saturday": "08:00-18:00",
+    "sunday": "08:00-18:00",
+    "holiday": "08:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーサービスさざなみ",
+   "official": {
+    "corporation_no": "5140005021808",
+    "wam_no": "2810601258",
+    "wam_url": ""
+   },
+   "phone": "0785122177",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601258_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区林山町１-４１",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日曜日・1月1日",
+   "corporation_name": "医療法人社団林山朝日診療所",
+   "email": "",
+   "facility_no": "2810602025",
+   "fax": "078-646-3351",
+   "geo": {
+    "lat": 34.67711947,
+    "lng": 135.14393208
+   },
+   "hours": {
+    "weekday": "08:00-19:00",
+    "saturday": "08:00-19:00",
+    "sunday": "08:00-19:00",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーステーションあすか",
+   "official": {
+    "corporation_no": "9140005002052",
+    "wam_no": "2810602025",
+    "wam_url": ""
+   },
+   "phone": "0786463350",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602025_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://www.hayashiyama.jp/asuka-helper",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町５丁目３−１アスタプラザイースト１２６",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土・日・年末年始（12月31日〜1月3日）",
+   "corporation_name": "株式会社アミティージョイ",
+   "email": "",
+   "facility_no": "2810600516",
+   "fax": "078-646-7170",
+   "geo": {
+    "lat": 34.65534697,
+    "lng": 135.14558235
+   },
+   "hours": {
+    "weekday": "08:00-18:00",
+    "saturday": "08:00-18:00",
+    "sunday": "08:00-18:00",
+    "holiday": "08:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "アミティー介護センター神戸西支店",
+   "official": {
+    "corporation_no": "3140001020625",
+    "wam_no": "2810600516",
+    "wam_url": ""
+   },
+   "phone": "0786467066",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600516_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区腕塚町3丁目2-12",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社ベル・カンパニー",
+   "email": "",
+   "facility_no": "2810600888",
+   "fax": "078-642-8027",
+   "geo": {
+    "lat": 34.65596638,
+    "lng": 135.14834877
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアセンターベル",
+   "official": {
+    "corporation_no": "1140001034131",
+    "wam_no": "2810600888",
+    "wam_url": ""
+   },
+   "phone": "0786428026",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600888_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区日吉町2-1-2アスタピア新長田公園通り111",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土日祝　12月29日〜1月3日",
+   "corporation_name": "株式会社ホワイト",
+   "email": "",
+   "facility_no": "2810601290",
+   "fax": "078-754-7094",
+   "geo": {
+    "lat": 34.65535805,
+    "lng": 135.14235763
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケア・ホワイト",
+   "official": {
+    "corporation_no": "3140001034105",
+    "wam_no": "2810601290",
+    "wam_url": ""
+   },
+   "phone": "0787547093",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601290_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://www.carewhite.co",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区北町２−３８−１",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社マリン",
+   "email": "",
+   "facility_no": "2810600441",
+   "fax": "078-575-8823",
+   "geo": {
+    "lat": 34.66655967,
+    "lng": 135.15210934
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "けあさぽーとマリン 訪問介護",
+   "official": {
+    "corporation_no": "8140002006643",
+    "wam_no": "2810600441",
+    "wam_url": ""
+   },
+   "phone": "0785758822",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600441_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御蔵通7丁目３６",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土、日",
+   "corporation_name": "特定非営利活動法人信親",
+   "email": "",
+   "facility_no": "2810600532",
+   "fax": "078-578-4167",
+   "geo": {
+    "lat": 34.6644599,
+    "lng": 135.15160386
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-18:00",
+    "sunday": "09:00-18:00",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "かりん介護サービス",
+   "official": {
+    "corporation_no": "7140005004447",
+    "wam_no": "2810600532",
+    "wam_url": ""
+   },
+   "phone": "0785784166",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600532_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区海運町３丁目３−８たかとりコミュニテイセンター内",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "毎週日曜日・12月30日〜1月3日",
+   "corporation_name": "特定非営利活動法人リーフグリーン",
+   "email": "",
+   "facility_no": "2810600318",
+   "fax": "078-731-8587",
+   "geo": {
+    "lat": 34.65133345,
+    "lng": 135.13835806
+   },
+   "hours": {
+    "weekday": "09:00-19:00",
+    "saturday": "09:00-19:00",
+    "sunday": "00:00-00:00",
+    "holiday": "09:00-19:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "特定非営利活動法人　リーフグリーン",
+   "official": {
+    "corporation_no": "9140005004222",
+    "wam_no": "2810600318",
+    "wam_url": ""
+   },
+   "phone": "0787318577",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600318_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "http://tcc117.jp/leaf/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町９丁目４−６",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "兵庫県高齢者生活協同組合",
+   "email": "",
+   "facility_no": "2810600185",
+   "fax": "078-641-9804",
+   "geo": {
+    "lat": 34.65268611,
+    "lng": 135.14171607
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "高齢者生協ケアステーションながた",
+   "official": {
+    "corporation_no": "3140005002512",
+    "wam_no": "2810600185",
+    "wam_url": ""
+   },
+   "phone": "0786419819",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600185_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "http://www.kourei-h.org/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区長田天神町１丁目１２−５",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日・祝日",
+   "corporation_name": "有限会社あい愛ねっと",
+   "email": "",
+   "facility_no": "2810600367",
+   "fax": "078-611-1788",
+   "geo": {
+    "lat": 34.6805472,
+    "lng": 135.1473623
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "あい愛ねっと",
+   "official": {
+    "corporation_no": "9140002023076",
+    "wam_no": "2810600367",
+    "wam_url": ""
+   },
+   "phone": "0786111787",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600367_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区松野通１丁目５番１６号　国際ビル２０３号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜日、日曜日　12月30日~1月30日",
+   "corporation_name": "有限会社健人",
+   "email": "",
+   "facility_no": "2810600144",
+   "fax": "078-646-1268",
+   "geo": {
+    "lat": 34.6581104,
+    "lng": 135.1440436
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-18:00",
+    "sunday": "09:00-17:00",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "訪問介護ステーション　けんと",
+   "official": {
+    "corporation_no": "8140002023795",
+    "wam_no": "2810600144",
+    "wam_url": ""
+   },
+   "phone": "0786461267",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600144_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区東尻池町２丁目３−１０",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土日祝",
+   "corporation_name": "有限会社神戸ケアエース",
+   "email": "",
+   "facility_no": "2810600433",
+   "fax": "078-671-9112",
+   "geo": {
+    "lat": 34.66119088,
+    "lng": 135.15647296
+   },
+   "hours": {
+    "weekday": "00:00-00:00",
+    "saturday": "00:00-00:00",
+    "sunday": "00:00-00:00",
+    "holiday": "00:00-00:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "神戸ケアエース",
+   "official": {
+    "corporation_no": "2140002025104",
+    "wam_no": "2810600433",
+    "wam_url": ""
+   },
+   "phone": "0786716112",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600433_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町4丁目3-5303",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "有限会社小谷ケアステーション",
+   "email": "",
+   "facility_no": "2810601324",
+   "fax": "078-643-0066",
+   "geo": {
+    "lat": 34.65571083,
+    "lng": 135.14677946
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "小谷ケアステーション",
+   "official": {
+    "corporation_no": "4140002024285",
+    "wam_no": "2810601324",
+    "wam_url": ""
+   },
+   "phone": "0786430065",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601324_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "http://www.kotanicare.com",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区久保町8丁目５−８",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社チームＵ",
+   "email": "",
+   "facility_no": "2810600904",
+   "fax": "078-643-2102",
+   "geo": {
+    "lat": 34.65210288,
+    "lng": 135.14411311
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーステーションえるかーさ",
+   "official": {
+    "corporation_no": "2140001034188",
+    "wam_no": "2810600904",
+    "wam_url": ""
+   },
+   "phone": "0786432101",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600904_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区梅ケ香町１丁目13-7",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社Ｍｉｎｄ",
+   "email": "",
+   "facility_no": "2810600862",
+   "fax": "078-766-4377",
+   "geo": {
+    "lat": 34.66280737,
+    "lng": 135.15642015
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアサポートマインド",
+   "official": {
+    "corporation_no": "2140001033925",
+    "wam_no": "2810600862",
+    "wam_url": ""
+   },
+   "phone": "0787664477",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810600862_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御蔵通４丁目２０１−１　みすがコーポ１０３号室",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "有限会社大黒屋システムズ",
+   "email": "",
+   "facility_no": "2810601506",
+   "fax": "078-955-4801",
+   "geo": {
+    "lat": 34.6648302,
+    "lng": 135.1553348
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ウルトラ介護隊",
+   "official": {
+    "corporation_no": "6140002017130",
+    "wam_no": "2810601506",
+    "wam_url": ""
+   },
+   "phone": "0787711236",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601506_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区磯馴町３丁目２−１３コーポラス栄里１階",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "有限会社　ビバン",
+   "email": "",
+   "facility_no": "2810701223",
+   "fax": "078-739-0787",
+   "geo": {
+    "lat": 34.6471199,
+    "lng": 135.1284951
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアスペース　ひだまり",
+   "official": {
+    "corporation_no": "7140002025735",
+    "wam_no": "2810701223",
+    "wam_url": ""
+   },
+   "phone": "0787390788",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701223_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区須磨浦通4丁目４−６−２F",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人TOKOWAKA",
+   "email": "",
+   "facility_no": "2810701405",
+   "fax": "078-739-5254",
+   "geo": {
+    "lat": 34.64295349,
+    "lng": 135.11477138
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "訪問介護TOKOWAKA",
+   "official": {
+    "corporation_no": "4140005025157",
+    "wam_no": "2810701405",
+    "wam_url": ""
+   },
+   "phone": "0787323272",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701405_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区大田町2丁目1−13ソフィア板宿201",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土日",
+   "corporation_name": "一般社団法人らくちん",
+   "email": "",
+   "facility_no": "2810700902",
+   "fax": "078-786-3115",
+   "geo": {
+    "lat": 34.65834376,
+    "lng": 135.1370608
+   },
+   "hours": {
+    "weekday": "09:00-20:00",
+    "saturday": "09:00-22:00",
+    "sunday": "09:00-22:00",
+    "holiday": "09:00-22:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "楽ちん訪問介護ステーション",
+   "official": {
+    "corporation_no": "3140005021330",
+    "wam_no": "2810700902",
+    "wam_url": ""
+   },
+   "phone": "0787863112",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700902_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://rakuchin-kaigo.jp/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区若草町一丁目2-1ヴィラ若草102",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社こしの",
+   "email": "",
+   "facility_no": "2810700969",
+   "fax": "078-767-8562",
+   "geo": {
+    "lat": 34.6859236,
+    "lng": 135.11062646
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーステーション睦月",
+   "official": {
+    "corporation_no": "6140001034184",
+    "wam_no": "2810700969",
+    "wam_url": ""
+   },
+   "phone": "0787678561",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700969_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区多井畑東町4-1ピア東町102",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "12/31〜1/3",
+   "corporation_name": "株式会社サークルライフ",
+   "email": "",
+   "facility_no": "2810700498",
+   "fax": "078-742-8887",
+   "geo": {
+    "lat": 34.66663948,
+    "lng": 135.10290524
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-18:00",
+    "sunday": "09:00-18:00",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "株式会社サークルライフ",
+   "official": {
+    "corporation_no": "6140001030340",
+    "wam_no": "2810700498",
+    "wam_url": ""
+   },
+   "phone": "0787428881",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700498_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://circle-life.square.site",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区寺田町２丁目５番５号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜日、日曜日、祝日、12月30日〜1月3日",
+   "corporation_name": "株式会社mi-kitty",
+   "email": "",
+   "facility_no": "2810700563",
+   "fax": "078-734-2744",
+   "geo": {
+    "lat": 34.65708557,
+    "lng": 135.13743301
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-18:00",
+    "sunday": "09:00-18:00",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ミキティ訪問介護事業所",
+   "official": {
+    "corporation_no": "6140001031173",
+    "wam_no": "2810700563",
+    "wam_url": ""
+   },
+   "phone": "0787342733",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700563_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区友が丘4丁目1−101D1-215",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "日曜日、12/31〜1/3",
+   "corporation_name": "社会福祉法人北須磨保育センター",
+   "email": "",
+   "facility_no": "2810700381",
+   "fax": "078-797-9201",
+   "geo": {
+    "lat": 34.66900288,
+    "lng": 135.09135061
+   },
+   "hours": {
+    "weekday": "08:00-19:00",
+    "saturday": "08:00-19:00",
+    "sunday": "",
+    "holiday": "08:00-19:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "訪問介護事業所すこやか友が丘",
+   "official": {
+    "corporation_no": "4140005002321",
+    "wam_no": "2810700381",
+    "wam_url": ""
+   },
+   "phone": "0787978073",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700381_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "http://www.kitasumahoiku-center.or.jp",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区北落合2丁目7-3",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土曜日　日曜日　祝日",
+   "corporation_name": "特定非営利活動法人神戸西助け合いネットワーク",
+   "email": "",
+   "facility_no": "2810701165",
+   "fax": "",
+   "geo": {
+    "lat": 34.68572609,
+    "lng": 135.0938557
+   },
+   "hours": {
+    "weekday": "09:00-17:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "介護ステーションたすけあい",
+   "official": {
+    "corporation_no": "3140005003865",
+    "wam_no": "2810701165",
+    "wam_url": ""
+   },
+   "phone": "0787920181",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701165_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区白川字不計５番地１グリーンハイツ白川３０１",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "ＢＯＮＤＳ　ＣＡＲＥ株式会社",
+   "email": "",
+   "facility_no": "2810700753",
+   "fax": "078-754-7814",
+   "geo": {
+    "lat": 34.65863534,
+    "lng": 135.13370275
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアステーション絆",
+   "official": {
+    "corporation_no": "1140001047109",
+    "wam_no": "2810700753",
+    "wam_url": ""
+   },
+   "phone": "0787547854",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700753_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区高倉台４丁目２−５近隣センターＢ棟１０番",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "有限会社マツオ",
+   "email": "",
+   "facility_no": "2810700761",
+   "fax": "078-737-5822",
+   "geo": {
+    "lat": 34.65675171,
+    "lng": 135.10368038
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "サポートはな",
+   "official": {
+    "corporation_no": "6140002012180",
+    "wam_no": "2810700761",
+    "wam_url": ""
+   },
+   "phone": "0787375810",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700761_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区平田町１丁目３番１号平田町１丁目３番１号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土日　12/31〜1/3",
+   "corporation_name": "株式会社ライフパートナー",
+   "email": "",
+   "facility_no": "2810701066",
+   "fax": "078-739-1353",
+   "geo": {
+    "lat": 34.66147949,
+    "lng": 135.13513312
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ライフパートナー",
+   "official": {
+    "corporation_no": "8140001021734",
+    "wam_no": "2810701066",
+    "wam_url": ""
+   },
+   "phone": "0787391313",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701066_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区白川台３丁目６１−２　アニモン白川４０１号室",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社リンクサービス",
+   "email": "",
+   "facility_no": "2810701140",
+   "fax": "078-647-8795",
+   "geo": {
+    "lat": 34.6887304,
+    "lng": 135.0996649
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "リンク訪問介護サービス",
+   "official": {
+    "corporation_no": "1140001107837",
+    "wam_no": "2810701140",
+    "wam_url": ""
+   },
+   "phone": "0786478794",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701140_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町1丁目1-7田中ビル2Ｆ",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土日　事業所の定める休日",
+   "corporation_name": "合同会社クラウドナイン",
+   "email": "",
+   "facility_no": "2810602413",
+   "fax": "078-798-5647",
+   "geo": {
+    "lat": 34.65739679,
+    "lng": 135.14964585
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "",
+    "sunday": "",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ケアステーションつばさ",
+   "official": {
+    "corporation_no": "1140003012077",
+    "wam_no": "2810602413",
+    "wam_url": ""
+   },
+   "phone": "0787985646",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602413_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "https://www.cloudnine9.co.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区友が丘7丁目１−１４102号室",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "12/31〜１/３・祝日",
+   "corporation_name": "ふれあい介護株式会社",
+   "email": "",
+   "facility_no": "2810701074",
+   "fax": "078-791-8709",
+   "geo": {
+    "lat": 34.65863534,
+    "lng": 135.13370275
+   },
+   "hours": {
+    "weekday": "00:00-00:00",
+    "saturday": "00:00-00:00",
+    "sunday": "00:00-00:00",
+    "holiday": "00:00-00:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーステーションふれあい",
+   "official": {
+    "corporation_no": "6140001104846",
+    "wam_no": "2810701074",
+    "wam_url": ""
+   },
+   "phone": "0787918708",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701074_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区白川台2丁目59-4落合橋ビル103号",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "土・日",
+   "corporation_name": "株式会社アスライン",
+   "email": "",
+   "facility_no": "2810701157",
+   "fax": "078-793-8982",
+   "geo": {
+    "lat": 34.68870638,
+    "lng": 135.09921354
+   },
+   "hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-18:00",
+    "sunday": "09:00-18:00",
+    "holiday": "09:00-18:00"
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ヘルパーステーション　フレンドシップ",
+   "official": {
+    "corporation_no": "6140001108384",
+    "wam_no": "2810701157",
+    "wam_url": ""
+   },
+   "phone": "0787938981",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701157_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区大橋町10丁目1番9号302",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "合同会社あいびー",
+   "email": "",
+   "facility_no": "2810602421",
+   "fax": "078-735-5506",
+   "geo": {
+    "lat": 34.65191953,
+    "lng": 135.14097171
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "訪問介護あいびー長田事業所",
+   "official": {
+    "corporation_no": "5140003019069",
+    "wam_no": "2810602421",
+    "wam_url": ""
+   },
+   "phone": "0787355505",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602421_15",
+   "resource_type": "facility",
+   "service_type": "同行援護",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "同行援護"
+   ],
+   "url": "",
+   "ward": "長田区"
   }
  ],
  "schema_version": "2.0.0"
