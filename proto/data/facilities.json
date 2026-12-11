@@ -30715,7 +30715,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "神戸愛生園",
+     "resource_id": "2810700241_24",
+     "service_type": "短期入所"
+    }
+   ],
    "resource_id": "2810700241_32",
    "resource_type": "facility",
    "service_type": "施設入所支援",
@@ -30764,7 +30770,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "こんにちは友が丘",
+     "resource_id": "2810700266_24",
+     "service_type": "短期入所"
+    }
+   ],
    "resource_id": "2810700266_32",
    "resource_type": "facility",
    "service_type": "施設入所支援",
@@ -31559,6 +31571,618 @@
    ],
    "url": "",
    "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区五番町5丁目1-2",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "株式会社ミライエ",
+   "email": "",
+   "facility_no": "2810602165",
+   "fax": "078-945-9372",
+   "geo": {
+    "lat": 34.67031203,
+    "lng": 135.15278698
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ラフ＆プレイス神戸",
+   "official": {
+    "corporation_no": "6120001191036",
+    "wam_no": "2810602165",
+    "wam_url": ""
+   },
+   "phone": "0789459370",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602165_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区神楽町5丁目3-14-2くれよんホーム神楽",
+   "capacity": 7,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "特定非営利活動法人　知的障害児者療育サポートセンター　くれよん",
+   "email": "",
+   "facility_no": "2810602108",
+   "fax": "078-646-3516",
+   "geo": {
+    "lat": 34.65927431,
+    "lng": 135.14623777
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "くれよんホーム神楽",
+   "official": {
+    "corporation_no": "8140005004470",
+    "wam_no": "2810602108",
+    "wam_url": ""
+   },
+   "phone": "0786463515",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602108_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "https://www.crayon.or.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区六番町７丁目２−９",
+   "capacity": 1,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人　シャローム福祉会",
+   "email": "",
+   "facility_no": "2810601944",
+   "fax": "",
+   "geo": {
+    "lat": 34.66921213,
+    "lng": 135.15026222
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ＳＳシャローム",
+   "official": {
+    "corporation_no": "1140005004238",
+    "wam_no": "2810601944",
+    "wam_url": ""
+   },
+   "phone": "0789558852",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601944_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区車字長者平904番地の1-2号棟　103/104",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "一般社団法人らくちん",
+   "email": "",
+   "facility_no": "2810701686",
+   "fax": "078-786-3115",
+   "geo": {
+    "lat": 34.68852324,
+    "lng": 135.1078711
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "グループホーム楽しょう",
+   "official": {
+    "corporation_no": "3140005021330",
+    "wam_no": "2810701686",
+    "wam_url": ""
+   },
+   "phone": "0787427538",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701686_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区友が丘３丁目１２６番地",
+   "capacity": 6,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人北須磨保育センター",
+   "email": "",
+   "facility_no": "2810700266",
+   "fax": "078-792-0300",
+   "geo": {
+    "lat": 34.66530339,
+    "lng": 135.0959364
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "こんにちは友が丘",
+   "official": {
+    "corporation_no": "4140005002321",
+    "wam_no": "2810700266",
+    "wam_url": ""
+   },
+   "phone": "0787922662",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "こんにちは友が丘",
+     "resource_id": "2810700266_32",
+     "service_type": "施設入所支援"
+    }
+   ],
+   "resource_id": "2810700266_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "http://www.kitasumahoiku-center.or.jp/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区友が丘1丁目1番地",
+   "capacity": 5,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "email": "",
+   "facility_no": "2810700241",
+   "fax": "078-791-2224",
+   "geo": {
+    "lat": 34.66859758,
+    "lng": 135.10187751
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "神戸愛生園",
+   "official": {
+    "corporation_no": "7140005002343",
+    "wam_no": "2810700241",
+    "wam_url": ""
+   },
+   "phone": "0787912222",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [
+    {
+     "name": "神戸愛生園",
+     "resource_id": "2810700241_32",
+     "service_type": "施設入所支援"
+    }
+   ],
+   "resource_id": "2810700241_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "http://www.kobeseirei.or.jp/publics/index/56/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区須磨本町1丁目1番6号ホーリーツリー",
+   "capacity": 4,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人しんじゅ",
+   "email": "",
+   "facility_no": "2810700720",
+   "fax": "078-739-5358",
+   "geo": {
+    "lat": 34.64421173,
+    "lng": 135.11809884
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ホーリーステイ",
+   "official": {
+    "corporation_no": "4140005004607",
+    "wam_no": "2810700720",
+    "wam_url": ""
+   },
+   "phone": "0787395390",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810700720_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "http://www.shinjyu.or.jp/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区細田町5丁目2-6",
+   "capacity": 4,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人くすのき会",
+   "email": "",
+   "facility_no": "2810601357",
+   "fax": "078-647-6224",
+   "geo": {
+    "lat": 34.6605241,
+    "lng": 135.1466655
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ホーム心安",
+   "official": {
+    "corporation_no": "8140005002326",
+    "wam_no": "2810601357",
+    "wam_url": ""
+   },
+   "phone": "0786476223",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601357_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "https://kusunokikai.org/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区大田町7丁目３−１５須磨在宅福祉センター",
+   "capacity": 5,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "email": "",
+   "facility_no": "2810701272",
+   "fax": "078-739-1293",
+   "geo": {
+    "lat": 34.65478853,
+    "lng": 135.13174188
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "スマイルこすもす",
+   "official": {
+    "corporation_no": "1140005002340",
+    "wam_no": "2810701272",
+    "wam_url": ""
+   },
+   "phone": "0787391291",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810701272_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御蔵通4丁目205-2　育成会会館",
+   "capacity": null,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "email": "",
+   "facility_no": "2810602512",
+   "fax": "",
+   "geo": {
+    "lat": 34.66495432,
+    "lng": 135.15433418
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "ほっとステイ",
+   "official": {
+    "corporation_no": "4140005002354",
+    "wam_no": "2810602512",
+    "wam_url": ""
+   },
+   "phone": "0785155242",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602512_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区重池町2丁目3-35",
+   "capacity": 1,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人みらい",
+   "email": "",
+   "facility_no": "2810602066",
+   "fax": "078-646-3362",
+   "geo": {
+    "lat": 34.6778834,
+    "lng": 135.15382842
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "みらいホーム神戸長田",
+   "official": {
+    "corporation_no": "8480005006227",
+    "wam_no": "2810602066",
+    "wam_url": ""
+   },
+   "phone": "0786463361",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810602066_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市長田区重池町２丁目３番１号",
+   "capacity": 6,
+   "category": "成老人対象",
+   "closed_days": "",
+   "corporation_name": "社会福祉法人みらい",
+   "email": "",
+   "facility_no": "2810601605",
+   "fax": "078-646-3364",
+   "geo": {
+    "lat": 34.6777114,
+    "lng": 135.1538896
+   },
+   "hours": {
+    "weekday": "",
+    "saturday": "",
+    "sunday": "",
+    "holiday": ""
+   },
+   "message": "",
+   "message_source_note": "",
+   "name": "みらい　おもいけ園",
+   "official": {
+    "corporation_no": "8480005006227",
+    "wam_no": "2810601605",
+    "wam_url": ""
+   },
+   "phone": "0786463363",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "2810601605_24",
+   "resource_type": "facility",
+   "service_type": "短期入所",
+   "source_flags": {
+    "manual_survey": false,
+    "mymap": false,
+    "source": "wam_opendata",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "短期入所"
+   ],
+   "url": "",
+   "ward": "長田区"
   }
  ],
  "schema_version": "2.0.0"
