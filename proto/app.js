@@ -214,9 +214,9 @@ function matchDisposition_(facility, dispositions) {
 
 async function init() {
   const [configRes, dataRes, dispRes] = await Promise.all([
-    fetch("./data/config.json"),
-    fetch("./data/facilities.json"),
-    fetch("./data/dispositions.json").catch(() => null)
+    fetch("./data/config.json", { cache: "no-cache" }),
+    fetch("./data/facilities.json", { cache: "no-cache" }),
+    fetch("./data/dispositions.json", { cache: "no-cache" }).catch(() => null)
   ]);
   state.config = await configRes.json();
   const payload = await dataRes.json();
