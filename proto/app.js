@@ -267,13 +267,23 @@ function fillIntro() {
       items.push(`${state.dispositions.meta.checked_at}：神戸市の行政処分情報を確認しました。`);
     }
     if (items.length) {
-      const frag = document.createDocumentFragment();
+      const lis = [...newsList.querySelectorAll("li")];
       items.forEach((t) => {
         const li = document.createElement("li");
         li.textContent = t;
-        frag.appendChild(li);
+        lis.push(li);
       });
-      newsList.insertBefore(frag, newsList.firstChild);
+      const dateOf = (li) => {
+        const m = (li.textContent || "").match(/^\d{4}-\d{2}-\d{2}/);
+        return m ? m[0] : "";
+      };
+      lis
+        .map((li, i) => [li, i])
+        .sort((a, b) => {
+          const d = dateOf(b[0]).localeCompare(dateOf(a[0]));
+          return d !== 0 ? d : a[1] - b[1];
+        })
+        .forEach(([li]) => newsList.appendChild(li));
       const moreBtn = document.getElementById("newsMoreBtn");
       if (moreBtn) {
         moreBtn.classList.toggle("hidden", newsList.children.length <= 3);
