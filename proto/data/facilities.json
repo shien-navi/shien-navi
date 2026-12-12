@@ -18930,7 +18930,13 @@
     "重度障害者支援"
    ],
    "url": "http://www.3rai.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/miraiomoike/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市中央区橘通3-4-1 神戸市総合福祉センター3階",
@@ -32743,7 +32749,13 @@
     "短期入所"
    ],
    "url": "http://www.3rai.jp",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/miraiomoike/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区重池町２丁目３番１号",
@@ -33051,7 +33063,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "http://www.kk-ikusei.co.jp/",
    "ward": "長田区"
   },
   {
@@ -35047,7 +35059,17 @@
     "http://www.3rai.jp",
     "http://omoike.com/"
    ],
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/miraiomoike/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/miraiomoikeen/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区長田町8-1-9",
@@ -55499,7 +55521,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.heartkaigo.jp/list",
    "ward": "須磨区",
    "sns": [
     {
@@ -55561,7 +55583,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.heartkaigo.jp/list",
    "ward": "須磨区",
    "sns": [
     {
