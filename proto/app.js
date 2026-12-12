@@ -267,16 +267,30 @@ function fillIntro() {
       items.push(`${state.dispositions.meta.checked_at}：神戸市の行政処分情報を確認しました。`);
     }
     if (items.length) {
-      newsList.innerHTML = "";
+      const frag = document.createDocumentFragment();
       items.forEach((t) => {
         const li = document.createElement("li");
         li.textContent = t;
-        newsList.appendChild(li);
+        frag.appendChild(li);
       });
+      newsList.insertBefore(frag, newsList.firstChild);
     }
   }
   document.querySelectorAll("[data-intro-count]").forEach((el) => {
     el.textContent = String(count);
+  });
+  const setCount = (attr, value) => {
+    document.querySelectorAll(`[${attr}]`).forEach((el) => {
+      el.textContent = String(value);
+    });
+  };
+  setCount("data-count-wam", state.facilities.filter((f) => f.official && f.official.wam_url).length);
+  setCount("data-count-email", state.facilities.filter((f) => f.email).length);
+  setCount("data-count-sns", state.facilities.filter((f) => Array.isArray(f.sns) && f.sns.length).length);
+  setCount("data-count-message", state.facilities.filter((f) => (f.message || "").trim()).length);
+  document.querySelectorAll("[data-cat-count]").forEach((el) => {
+    const cat = el.getAttribute("data-cat-count");
+    el.textContent = String(state.facilities.filter((f) => f.category === cat).length);
   });
 }
 
