@@ -15769,69 +15769,8 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [
-    {
-     "name": "ケアホームｌｉｏｔ",
-     "resource_id": "2820600076_33_ケアホームｌｉｏｔ_2",
-     "service_type": "共同生活援助"
-    }
-   ],
+   "related_services": [],
    "resource_id": "2820600076_33_ケアホームｌｉｏｔ",
-   "resource_type": "facility",
-   "service_type": "共同生活援助",
-   "source_flags": {
-    "manual_survey": false,
-    "mymap": false,
-    "source": "wam_opendata",
-    "status": "active",
-    "wam": false
-   },
-   "tags": [
-    "共同生活援助"
-   ],
-   "url": "",
-   "ward": "長田区"
-  },
-  {
-   "address": "兵庫県神戸市長田区五位ノ池町三丁目７番１３号",
-   "capacity": null,
-   "category": "成老人対象",
-   "closed_days": "",
-   "corporation_name": "合同会社ｉｓｓｏ",
-   "email": "",
-   "facility_no": "2820600076",
-   "fax": "078-223-5025",
-   "geo": {
-    "lat": 34.66372092,
-    "lng": 135.13677183
-   },
-   "hours": {
-    "holiday": "",
-    "saturday": "",
-    "sunday": "",
-    "weekday": ""
-   },
-   "message": "",
-   "name": "ケアホームｌｉｏｔ",
-   "official": {
-    "corporation_no": "5140003012767",
-    "wam_no": "2820600076",
-    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=A2810600000004&facilityNumber=2820600076&bunjoNumber=000000&serviceType=33&serviceSubNumber=A0000010193"
-   },
-   "phone": "078-224-0436",
-   "quick_info": {
-    "staff": "",
-    "transport": "",
-    "wheelchair": ""
-   },
-   "related_services": [
-    {
-     "name": "ケアホームｌｉｏｔ",
-     "resource_id": "2820600076_33_ケアホームｌｉｏｔ",
-     "service_type": "共同生活援助"
-    }
-   ],
-   "resource_id": "2820600076_33_ケアホームｌｉｏｔ_2",
    "resource_type": "facility",
    "service_type": "共同生活援助",
    "source_flags": {
@@ -18500,70 +18439,8 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [
-    {
-     "name": "滝谷ホーム",
-     "resource_id": "2820600019_33_滝谷ホーム_2",
-     "service_type": "共同生活援助"
-    }
-   ],
+   "related_services": [],
    "resource_id": "2820600019_33_滝谷ホーム",
-   "resource_type": "facility",
-   "service_type": "共同生活援助",
-   "source_flags": {
-    "manual_survey": false,
-    "mymap": false,
-    "source": "wam_opendata",
-    "status": "active",
-    "wam": false
-   },
-   "tags": [
-    "共同生活援助"
-   ],
-   "url": "https://www.shinryoku.or.jp/",
-   "ward": "長田区",
-   "message_source_note": "出典：事業所公式ホームページ（調査日2026-12-12）"
-  },
-  {
-   "address": "兵庫県神戸市長田区滝谷町１丁目１−１７",
-   "capacity": null,
-   "category": "成老人対象",
-   "closed_days": "",
-   "corporation_name": "社会福祉法人新緑福祉会",
-   "email": "",
-   "facility_no": "2820600019",
-   "fax": "078-579-8511",
-   "geo": {
-    "lat": 34.68436038,
-    "lng": 135.150212
-   },
-   "hours": {
-    "holiday": "",
-    "saturday": "",
-    "sunday": "",
-    "weekday": ""
-   },
-   "message": "社会福祉法人新緑福祉会が運営する男性向けのグループホーム。知的障がいのある方が、世話人の援助やボランティアの支援のもとで共同生活を送り、市民の一人として地域社会に根ざした自立生活を目指している。長田区の高台の住宅地にある2階建ての家屋で、全室個室となっている。",
-   "name": "滝谷ホーム",
-   "official": {
-    "corporation_no": "4140005002354",
-    "wam_no": "2820600019",
-    "wam_url": "https://www.wam.go.jp/sfkohyoout/COP020100E00.do?_FORMID=COP000101&corporationNumber=E2810000000376&facilityNumber=2820600019&bunjoNumber=000000&serviceType=33&serviceSubNumber=E0000129717"
-   },
-   "phone": "078-579-8511",
-   "quick_info": {
-    "staff": "",
-    "transport": "",
-    "wheelchair": ""
-   },
-   "related_services": [
-    {
-     "name": "滝谷ホーム",
-     "resource_id": "2820600019_33_滝谷ホーム",
-     "service_type": "共同生活援助"
-    }
-   ],
-   "resource_id": "2820600019_33_滝谷ホーム_2",
    "resource_type": "facility",
    "service_type": "共同生活援助",
    "source_flags": {
@@ -35906,8 +35783,8 @@
     "sunday": "08:00-18:00",
     "holiday": "08:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする同行援護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "アミティー介護センター神戸西支店",
    "official": {
     "corporation_no": "3140001020625",
@@ -36089,8 +35966,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「自立支援および自己実現」を方針に掲げる同行援護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "けあさぽーとマリン 訪問介護",
    "official": {
     "corporation_no": "8140002006643",
@@ -36333,8 +36210,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者が居宅において自立した日常生活又は社会生活を営むことができるよう、当該利用者の身体その他の状況及びその置かれている環境に応じて、相談及び助言その他の生活全般にわたる援助を適切かつ効果的に行うことを方針とする同行援護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "あい愛ねっと",
    "official": {
     "corporation_no": "9140002023076",
@@ -37614,8 +37491,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者が円滑に日常生活・社会生活（参加）が行えるように、適切かつ効果的な援助を実施することを方針とする同行援護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ヘルパーステーション　フレンドシップ",
    "official": {
     "corporation_no": "6140001108384",
@@ -38870,8 +38747,8 @@
     "sunday": "",
     "holiday": "09:30-15:30"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "就労するために必要な技能・知識を高めるための支援をすることを方針とする就労継続支援Ｂ型事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "就労継続支援Ｂ型事業所　千珠",
    "official": {
     "corporation_no": "5140001134150",
@@ -41707,8 +41584,8 @@
     "sunday": "09:00-18:00",
     "holiday": "08:00-20:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「住み慣れた地域の住み慣れた環境」で暮らしを続けていただくため、「お客様本位」の在宅介護トータルサービスを更に強化し、「信頼される介護サービス」の確立を目指すことを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ニチイケアセンター板宿",
    "official": {
     "corporation_no": "3010001025868",
@@ -41773,8 +41650,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "要介護状態にある利用者が、可能な限りその居宅において、その有する能力に応じ日常生活を営むことができるよう配慮し、心身の状況や置かれている環境等に応じて、利用者の選択に基づき、適切な保健・医療・福祉サービスが総合的かつ効率的に提供されるよう配慮することを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ニチイケアセンター妙法寺",
    "official": {
     "corporation_no": "3010001025868",
@@ -43753,8 +43630,8 @@
     "sunday": "08:00-22:00",
     "holiday": "08:00-22:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "アミティー介護センター神戸西支店",
    "official": {
     "corporation_no": "3140001020625",
@@ -43864,8 +43741,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "障害者総合支援法その他関係法令等に定める内容を遵守し、事業を実施することを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ヘルパー・カンパニー",
    "official": {
     "corporation_no": "8140001057398",
@@ -44042,8 +43919,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "自立支援を通じて自己実現をサポートすることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "けあさぽーとマリン訪問介護",
    "official": {
     "corporation_no": "8140002006643",
@@ -44159,8 +44036,8 @@
     "sunday": "07:00-22:00",
     "holiday": "07:00-22:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ケアセンターニコニコホーム",
    "official": {
     "corporation_no": "9140003004950",
@@ -44633,8 +44510,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者が居宅において自立した日常生活又は社会生活を営むことができるよう、当該利用者の身体その他の状況及びその置かれている環境に応じて、相談及び助言その他の生活全般にわたる援助を適切かつ効果的に行うことを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "あい愛ねっと",
    "official": {
     "corporation_no": "9140002023076",
@@ -44989,8 +44866,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重し、常に利用者に寄り添ったサービスに努めることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "マザー",
    "official": {
     "corporation_no": "6140002022188",
@@ -45284,8 +45161,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "快適な日常生活を過ごせるように、日々、サポートに取り組むことを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "らっかす",
    "official": {
     "corporation_no": "5140003005382",
@@ -45401,8 +45278,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者により良い日常生活を送っていただけるようサポートすることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ケアーマイスターズ",
    "official": {
     "corporation_no": "",
@@ -45797,8 +45674,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "居宅において自立した日常生活又は社会生活を営むことができるよう支援することを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "訪問介護事業所はるか",
    "official": {
     "corporation_no": "3140001130779",
@@ -46315,8 +46192,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "必要な時に必要な居宅介護サービスの提供ができるよう努め、市町村・居宅支援事業者その他保健医療サービスまたは福祉サービスを提供する者との連携に努めることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ｃｏｍｐｌｅｔｅ",
    "official": {
     "corporation_no": "7140001030752",
@@ -46488,8 +46365,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ステーションしんじゅ",
    "official": {
     "corporation_no": "4140005004607",
@@ -46884,8 +46761,8 @@
     "sunday": "00:00-00:00",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "障害をもつ方の生活をより快適に過ごしていただけるようお手伝いすることを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "れいんぼう",
    "official": {
     "corporation_no": "5140002025992",
@@ -47113,8 +46990,8 @@
     "sunday": "",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者及び障害児の意志及び人格を尊重し、利用者及び障害児の立場に立った適切な居宅介護等を提供することを目的とする事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ケアステーションまもる",
    "official": {
     "corporation_no": "1140002025947",
@@ -47169,8 +47046,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "可能な限り居宅において、その能力に応じ、自立した日常生活を営むことができるようサービスを提供することを方針とする居宅介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ライフパートナー",
    "official": {
     "corporation_no": "8140001021734",
@@ -48292,8 +48169,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "要介護状態にある利用者が、可能な限りその居宅において、その有する能力に応じ日常生活を営むことができるよう配慮し、心身の状況や置かれている環境等に応じて、利用者の選択に基づき、適切な保健・医療・福祉サービスが多様な事業者から総合的かつ効率的に提供されるよう配慮することを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ニチイケアセンター板宿",
    "official": {
     "corporation_no": "3010001025868",
@@ -48358,8 +48235,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "要介護状態にある利用者が、可能な限りその居宅において、その有する能力に応じ日常生活を営むことができるよう配慮し、心身の状況や置かれている環境等に応じて、利用者の選択に基づき、適切な保健・医療・福祉サービスが多様な事業所から総合的かつ効率的に提供されるよう配慮することを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ニチイケアセンター妙法寺",
    "official": {
     "corporation_no": "3010001025868",
@@ -49960,8 +49837,8 @@
     "sunday": "08:00-18:00",
     "holiday": "08:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者が居宅において自立した日常生活・社会生活を営むことができるよう、身体その他の状況に応じて支援を行うことを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ヘルパーサービスさざなみ",
    "official": {
     "corporation_no": "5140005021808",
@@ -50082,8 +49959,8 @@
     "sunday": "08:00-22:00",
     "holiday": "08:00-22:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "アミティー介護センター神戸西支店",
    "official": {
     "corporation_no": "3140001020625",
@@ -50265,8 +50142,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「自立支援および自己実現」を方針に掲げる重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "けあさぽーとマリン訪問介護",
    "official": {
     "corporation_no": "8140002006643",
@@ -50382,8 +50259,8 @@
     "sunday": "07:00-22:00",
     "holiday": "07:00-22:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ケアセンターニコニコホーム",
    "official": {
     "corporation_no": "9140003004950",
@@ -50617,8 +50494,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者が可能な限りその居宅において、その有する能力に応じ自立した日常生活を営むことができるよう、生活全般にわたる援助を行うことを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "かりん介護サービス",
    "official": {
     "corporation_no": "7140005004447",
@@ -50856,8 +50733,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者が居宅において自立した日常生活又は社会生活を営むことができるよう、当該利用者の身体その他の状況及びその置かれている環境に応じて、相談及び助言その他の生活全般にわたる援助を適切かつ効果的に行うことを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "あい愛ねっと",
    "official": {
     "corporation_no": "9140002023076",
@@ -51100,8 +50977,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重し、常に利用者に寄り添ったサービスに努めることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "マザー",
    "official": {
     "corporation_no": "6140002022188",
@@ -51395,8 +51272,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "快適な日常生活を過ごせるように、日々、サポートに取り組むことを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "らっかす",
    "official": {
     "corporation_no": "5140003005382",
@@ -51451,8 +51328,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者により良い日常生活を送っていただけるようサポートすることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ケアーマイスターズ",
    "official": {
     "corporation_no": "",
@@ -51797,8 +51674,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "居宅において自立した日常生活又は社会生活を営むことができるよう支援することを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "訪問介護事業所はるか",
    "official": {
     "corporation_no": "3140001130779",
@@ -52265,8 +52142,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "必要な時に必要なサービスの提供ができるよう努め、市町村・居宅支援事業者その他保健医療サービスまたは福祉サービスを提供する者との連携に努めることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ｃｏｍｐｌｅｔｅ",
    "official": {
     "corporation_no": "7140001030752",
@@ -52382,8 +52259,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者の意思及び人格を尊重して、常に利用者の立場に立ったサービスの提供に努めることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ステーションしんじゅ",
    "official": {
     "corporation_no": "4140005004607",
@@ -52728,8 +52605,8 @@
     "sunday": "00:00-00:00",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "障害をもつ方の生活をより快適に過ごしていただけるようお手伝いすることを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "れいんぼう",
    "official": {
     "corporation_no": "5140002025992",
@@ -52957,8 +52834,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "利用者及び障害児の意志及び人格を尊重し、利用者及び障害児の立場に立った適切な重度訪問介護を提供することを目的とする事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ケアステーションまもる",
    "official": {
     "corporation_no": "1140002025947",
@@ -53013,8 +52890,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "可能な限り居宅において、その能力に応じ、自立した日常生活を営むことができるようサービスを提供することを方針とする重度訪問介護事業所。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「事業所等の運営に関する方針」（調査日2026-12-13）",
    "name": "ライフパートナー",
    "official": {
     "corporation_no": "8140001021734",
