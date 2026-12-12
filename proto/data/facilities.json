@@ -31266,7 +31266,7 @@
    "tags": [
     "施設入所支援"
    ],
-   "url": "http://www.kitasumahoiku-center.or.jp/",
+   "url": "https://www.kitasumahoiku-center.or.jp/kon/",
    "ward": "須磨区"
   },
   {
@@ -31390,7 +31390,7 @@
    "tags": [
     "就労移行支援"
    ],
-   "url": "https://nposumamirai.blogspot.com/",
+   "url": "https://sumamirai-prolog.blogspot.com/p/blog-page.html",
    "ward": "須磨区"
   },
   {
@@ -31465,7 +31465,7 @@
    "tags": [
     "就労定着支援"
    ],
-   "url": "https://nposumamirai.blogspot.com/",
+   "url": "https://sumamirai-prolog.blogspot.com/p/blog-page.html",
    "ward": "須磨区"
   },
   {
@@ -31590,7 +31590,7 @@
    "tags": [
     "就労選択支援"
    ],
-   "url": "https://nposumamirai.blogspot.com/",
+   "url": "https://sumamirai-prolog.blogspot.com/p/blog-page.html",
    "ward": "須磨区"
   },
   {
@@ -31640,7 +31640,7 @@
    "tags": [
     "就労選択支援"
    ],
-   "url": "",
+   "url": "http://www.kobe-shuro.jp/",
    "ward": "兵庫区"
   },
   {
@@ -31740,7 +31740,7 @@
    "tags": [
     "就労選択支援"
    ],
-   "url": "",
+   "url": "https://www.hearttime.jp/",
    "ward": "明石市"
   },
   {
@@ -31790,7 +31790,7 @@
    "tags": [
     "就労選択支援"
    ],
-   "url": "http://www.itamisuginoko.or.jp",
+   "url": "https://itamisuginoko.or.jp/service/youyou/",
    "ward": "伊丹市"
   },
   {
@@ -31840,7 +31840,7 @@
    "tags": [
     "就労選択支援"
    ],
-   "url": "http://www.cominus.co.jp",
+   "url": "https://cominus.co.jp/",
    "ward": "三田市"
   },
   {
@@ -32190,8 +32190,14 @@
    "tags": [
     "短期入所"
    ],
-   "url": "",
-   "ward": "長田区"
+   "url": "https://miraie-group.co.jp/grouphome_index/laughplace/",
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/miraie.2015"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区神楽町5丁目3-14-2くれよんホーム神楽",
@@ -32290,7 +32296,7 @@
    "tags": [
     "短期入所"
    ],
-   "url": "",
+   "url": "https://www.bochibochi-shalom.net/",
    "ward": "長田区"
   },
   {
@@ -32340,7 +32346,7 @@
    "tags": [
     "短期入所"
    ],
-   "url": "",
+   "url": "https://www.rakuchin-kaigo.jp/",
    "ward": "須磨区"
   },
   {
@@ -32463,7 +32469,13 @@
     "短期入所"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/56/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区須磨本町1丁目1番6号ホーリーツリー",
@@ -32724,7 +32736,7 @@
    "tags": [
     "短期入所"
    ],
-   "url": "",
+   "url": "http://www.3rai.jp",
    "ward": "長田区"
   },
   {
@@ -32774,8 +32786,14 @@
    "tags": [
     "短期入所"
    ],
-   "url": "",
-   "ward": "長田区"
+   "url": "http://www.3rai.jp",
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/miraiomoike/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区神楽町1丁目2−3宇野ビル201",
@@ -32824,7 +32842,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://www.luce-kobe.net/",
    "ward": "長田区"
   },
   {
@@ -32874,7 +32892,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://konohana-kobe.com/",
    "ward": "長田区"
   },
   {
@@ -32924,7 +32942,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://for-plan.co.jp/shop-more.php?id=4863",
    "ward": "長田区"
   },
   {
@@ -32974,7 +32992,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://safeway.jp/olive/",
    "ward": "長田区"
   },
   {
@@ -33174,7 +33192,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://www.primastella.net/",
    "ward": "長田区"
   },
   {
@@ -33280,7 +33298,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://ruolo-kobe.com/",
    "ward": "須磨区"
   },
   {
@@ -33336,7 +33354,7 @@
    "tags": [
     "就労継続支援Ａ型"
    ],
-   "url": "",
+   "url": "https://www.kobejiritsushien.com/",
    "ward": "須磨区"
   },
   {
@@ -33748,7 +33766,7 @@
    "tags": [
     "生活介護"
    ],
-   "url": "",
+   "url": "https://npo-withus.org/",
    "ward": "長田区"
   },
   {
@@ -34171,7 +34189,13 @@
     "生活介護"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/56/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区友が丘",
@@ -34221,7 +34245,13 @@
     "生活介護"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/58",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区友が丘9-2603-43",
@@ -34282,7 +34312,13 @@
     "生活介護"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/59",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区弥栄台1-4-3株式会社　シミズ",
@@ -34343,7 +34379,13 @@
     "生活介護"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/59",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区須磨本町1丁目1番6号",
@@ -34398,7 +34440,7 @@
    "tags": [
     "生活介護"
    ],
-   "url": "",
+   "url": "http://www.shinjyu.or.jp/",
    "ward": "須磨区"
   },
   {
@@ -34936,7 +34978,7 @@
    "tags": [
     "生活介護"
    ],
-   "url": "",
+   "url": "http://hyoufuku.main.jp/fukurou/fukurou-top/",
    "ward": "長田区"
   },
   {
@@ -35053,7 +35095,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05N02/",
    "ward": "長田区"
   },
   {
@@ -35114,7 +35156,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://www.care21.co.jp/",
    "ward": "須磨区"
   },
   {
@@ -35541,7 +35583,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://www.ciel-3123.com/",
    "ward": "長田区"
   },
   {
@@ -35846,7 +35888,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://pinzo.co.jp/",
    "ward": "長田区"
   },
   {
@@ -35907,7 +35949,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://carecenter-bell.jimdosite.com/",
    "ward": "長田区"
   },
   {
@@ -36090,7 +36132,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://www.karin2018.com/",
    "ward": "長田区"
   },
   {
@@ -36395,7 +36437,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://kea-ace.com/",
    "ward": "長田区"
   },
   {
@@ -36456,7 +36498,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "http://www.kotanicare.com",
+   "url": "https://www.kotanicare.com/",
    "ward": "長田区"
   },
   {
@@ -36761,7 +36803,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://tokowakagroup.jp/",
    "ward": "須磨区"
   },
   {
@@ -37127,7 +37169,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://www.kobe-tasukeai.com/",
    "ward": "須磨区"
   },
   {
@@ -37310,7 +37352,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://www.life-pt.info/",
    "ward": "須磨区"
   },
   {
@@ -37615,7 +37657,7 @@
    "tags": [
     "同行援護"
    ],
-   "url": "",
+   "url": "https://ivy-care.co.jp/",
    "ward": "長田区"
   },
   {
@@ -37966,7 +38008,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://plast-project.jp/service/quonchoco-kobe",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/quon_kobe/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区野田町４丁目１−２サーティービル１階",
@@ -38115,7 +38163,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "http://www.crayon.or.jp",
+   "url": "https://www.crayon.or.jp/branches/with/",
    "ward": "長田区"
   },
   {
@@ -38165,7 +38213,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://www.suehirokc.com/",
    "ward": "長田区"
   },
   {
@@ -38266,7 +38314,17 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://sumauniversalbeach.com/base.html",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumauniversalbeach/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumauniversalbeach/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区長田町3丁目２番２号",
@@ -38315,7 +38373,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://enjoycreate.jp/",
    "ward": "長田区"
   },
   {
@@ -38471,7 +38529,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://yokayokaclub.atsumaro.co.jp/",
    "ward": "長田区"
   },
   {
@@ -38527,7 +38585,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://www.atsumaro.co.jp/",
    "ward": "長田区"
   },
   {
@@ -38628,7 +38686,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://kobe-medaka.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/medaka_kobe"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区六番町8丁目2セントラルプラザ202",
@@ -38727,7 +38791,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "https://iroha-shurob.crayonsite.info",
+   "url": "https://iroha-hirari.com/",
    "ward": "須磨区"
   },
   {
@@ -38877,7 +38941,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://happy-osekkai.com/",
    "ward": "長田区"
   },
   {
@@ -38927,7 +38991,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://safeway.jp/smiling/",
    "ward": "長田区"
   },
   {
@@ -38977,7 +39041,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://nagatavc.wixsite.com/happyarea",
    "ward": "長田区"
   },
   {
@@ -39027,7 +39091,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://3kobuta.wixsite.com/rise",
    "ward": "長田区"
   },
   {
@@ -39077,7 +39141,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "http://wapcorp.co.jp/encourage/",
+   "url": "https://wapcorp.co.jp/encourage/",
    "ward": "長田区"
   },
   {
@@ -39445,7 +39509,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "http://kobeyumekobo.com/",
    "ward": "長田区"
   },
   {
@@ -39495,7 +39559,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://nagatavc.wixsite.com/7-tsu-no-umi",
    "ward": "長田区"
   },
   {
@@ -39545,7 +39609,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://kurara-b.com/",
    "ward": "長田区"
   },
   {
@@ -39595,7 +39659,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://p-tanhouse.com/",
    "ward": "長田区"
   },
   {
@@ -39695,7 +39759,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://www.kobedarc.org/",
    "ward": "長田区"
   },
   {
@@ -40257,7 +40321,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://kotobanomichi.jp/",
    "ward": "須磨区"
   },
   {
@@ -40307,7 +40371,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://dream10.biz/",
    "ward": "須磨区"
   },
   {
@@ -40408,7 +40472,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "http://www.kobeseirei.or.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区友が丘1丁目1番地",
@@ -40458,7 +40528,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://www.kobeseirei.or.jp/pages/57",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区弥栄台3-3-7林タオル販売配送センター３F",
@@ -40519,7 +40595,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/59",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/Kobe.seirei/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区北落合2丁目8-12",
@@ -40618,7 +40700,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://www.kobe-tasukeai.com/",
    "ward": "須磨区"
   },
   {
@@ -40694,7 +40776,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "https://website-863717438420385270789-disabilityservicesandsupport.business.site/",
+   "url": "https://nposumamirai.blogspot.com/",
    "ward": "須磨区"
   },
   {
@@ -40932,7 +41014,7 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "",
+   "url": "https://suma-cosmoservice.jp/service/jobassistance",
    "ward": "須磨区"
   },
   {
@@ -41351,7 +41433,17 @@
     "就労継続支援Ｂ型"
    ],
    "url": "http://omoike.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/miraiomoike/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/miraiomoikeen/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区長田町1-3-1サンドール南館207",
@@ -41411,7 +41503,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05N02/",
    "ward": "長田区"
   },
   {
@@ -41467,7 +41559,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05X45/",
    "ward": "長田区"
   },
   {
@@ -41523,8 +41615,18 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05L48/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nichii_kaigo_saiyo"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@nichii_kaigo_saiyo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区大黒町３−４−１１小角ビル２０１号",
@@ -41579,8 +41681,18 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05X36/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nichii_kaigo_saiyo"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@nichii_kaigo_saiyo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区横尾１丁目８番リファーレ横尾業務棟２階",
@@ -41635,8 +41747,18 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05N34/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nichii_kaigo_saiyo"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@nichii_kaigo_saiyo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区松野通三丁目３番３号　キャッツビル１０１号室",
@@ -41691,7 +41813,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "https://solasto-kaigo.com/care/area/post.html",
+   "url": "https://solasto-kaigo.com/service/homecare/shinnagata",
    "ward": "長田区"
   },
   {
@@ -41791,7 +41913,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.starts-care.jp/service/visitingcare/kirara_itayado_cs_h/",
    "ward": "須磨区"
   },
   {
@@ -41847,7 +41969,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://c-human.co.jp/office/care_hibari",
    "ward": "長田区"
   },
   {
@@ -41903,7 +42025,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://sanyo-kaigo.net/",
    "ward": "須磨区"
   },
   {
@@ -41959,7 +42081,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.care21.co.jp/",
    "ward": "長田区"
   },
   {
@@ -42020,8 +42142,26 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.care21.co.jp/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/care21official/"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/care21official"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@21100"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@care21official"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区妙法寺乗越２１８‐３",
@@ -42076,8 +42216,14 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.heartkaigo.jp",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御船通１丁目２−１−１０３",
@@ -42132,7 +42278,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.heartkaigo.jp/list",
    "ward": "長田区"
   },
   {
@@ -42188,8 +42334,14 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "http://www.heartkaigo.jp",
-   "ward": "須磨区"
+   "url": "https://www.heartkaigo.jp",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区四番町2丁目1番地6",
@@ -42244,7 +42396,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "http://www.k-nsa.co.jp",
+   "url": "https://www.k-nsa.co.jp/institution/camelotnagata/",
    "ward": "長田区"
   },
   {
@@ -42417,7 +42569,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.kobe-fukuseikai.com/facility/nagata/",
    "ward": "長田区"
   },
   {
@@ -42762,7 +42914,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://juzenkai-group.or.jp/yukari/",
    "ward": "長田区"
   },
   {
@@ -43163,7 +43315,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://kobe-medaka.com/",
    "ward": "長田区"
   },
   {
@@ -43580,7 +43732,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "http://www.pinzo.co.jp",
    "ward": "長田区"
   },
   {
@@ -44632,7 +44784,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://kea-ace.com/",
    "ward": "長田区"
   },
   {
@@ -45217,7 +45369,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.caremeisterkobe.com/",
    "ward": "須磨区"
   },
   {
@@ -45278,7 +45430,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://tokowakagroup.jp/",
    "ward": "須磨区"
   },
   {
@@ -45395,7 +45547,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.lifesupport-sanya.com/",
    "ward": "須磨区"
   },
   {
@@ -45507,7 +45659,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "https://harunohi.blue",
+   "url": "https://harunohi.blue/",
    "ward": "須磨区"
   },
   {
@@ -45663,7 +45815,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://bonheur-france.com/",
    "ward": "須磨区"
   },
   {
@@ -45836,7 +45988,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://rakuchin-kaigo.jp/",
    "ward": "須磨区"
   },
   {
@@ -46365,7 +46517,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.kobe-tasukeai.com/",
    "ward": "須磨区"
   },
   {
@@ -46477,7 +46629,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "https://.keasentaharuka.wepage.com/.",
+   "url": "https://keasentaharuka.wepage.com/",
    "ward": "須磨区"
   },
   {
@@ -46583,7 +46735,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "http://www.hfc-kobe.jp",
    "ward": "須磨区"
   },
   {
@@ -46812,7 +46964,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://suma-cosmoservice.jp/",
    "ward": "須磨区"
   },
   {
@@ -46990,7 +47142,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.life-pt.info/",
    "ward": "須磨区"
   },
   {
@@ -47168,7 +47320,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "https://dainitigaoka-sakouju.com",
+   "url": "https://dainichigaoka-sakouju.com/",
    "ward": "須磨区"
   },
   {
@@ -47407,7 +47559,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://enpitsunoie.com/",
    "ward": "長田区"
   },
   {
@@ -47463,7 +47615,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "http://www.smile-kouseikai.or.jp/",
+   "url": "https://www.smile-kouseikai.com/index.html",
    "ward": "須磨区"
   },
   {
@@ -47513,8 +47665,18 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.saint-care.com/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/saint_care_nishi/"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UCYnbU7XwWuctAz65C4cHsww"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区白川台１丁目34-3神出町東１１８８−３４５",
@@ -47742,7 +47904,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://ivy-care.co.jp",
    "ward": "長田区"
   },
   {
@@ -47798,7 +47960,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "http://www.lives-ltd.jp",
    "ward": "須磨区"
   },
   {
@@ -47920,7 +48082,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05N02/",
    "ward": "長田区"
   },
   {
@@ -47976,7 +48138,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05X45/",
    "ward": "長田区"
   },
   {
@@ -48032,8 +48194,18 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05L48/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nichii_kaigo_saiyo"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@nichii_kaigo_saiyo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区大黒町３−４−１１小角ビル２０１号",
@@ -48088,8 +48260,18 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05X36/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nichii_kaigo_saiyo"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@nichii_kaigo_saiyo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区横尾１丁目８番リファーレ横尾業務棟２階",
@@ -48144,8 +48326,18 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.nichii-kaigo.jp/base/base-result/05N34/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nichii_kaigo_saiyo"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@nichii_kaigo_saiyo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区松野通三丁目３番３号　キャッツビル１０１号室",
@@ -48200,7 +48392,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "https://solasto-kaigo.com/care/area/post.html",
+   "url": "https://solasto-kaigo.com/service/homecare/shinnagata",
    "ward": "長田区"
   },
   {
@@ -48256,7 +48448,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://c-human.co.jp/office/care_hibari",
    "ward": "長田区"
   },
   {
@@ -48312,7 +48504,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://sanyo-kaigo.net/",
    "ward": "須磨区"
   },
   {
@@ -48368,7 +48560,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.care21.co.jp/",
    "ward": "長田区"
   },
   {
@@ -48429,8 +48621,26 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.care21.co.jp/",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/care21official/"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/care21official"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@21100"
+    },
+    {
+     "type": "TikTok",
+     "url": "https://www.tiktok.com/@care21official"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区妙法寺乗越２１８‐３",
@@ -48485,8 +48695,14 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.heartkaigo.jp",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御船通１丁目２−１−１０３",
@@ -48541,7 +48757,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.heartkaigo.jp/list",
    "ward": "長田区"
   },
   {
@@ -48597,8 +48813,14 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
-   "ward": "須磨区"
+   "url": "https://www.heartkaigo.jp",
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区四番町2丁目1番地6",
@@ -48653,7 +48875,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "http://www.k-nsa.co.jp",
+   "url": "https://www.k-nsa.co.jp/institution/camelotnagata/",
    "ward": "長田区"
   },
   {
@@ -48826,7 +49048,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.kobe-fukuseikai.com/facility/nagata/",
    "ward": "長田区"
   },
   {
@@ -49121,7 +49343,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://juzenkai-group.or.jp/yukari/",
    "ward": "長田区"
   },
   {
@@ -49833,7 +50055,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "http://www.pinzo.co.jp",
    "ward": "長田区"
   },
   {
@@ -50362,7 +50584,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.karin2018.com",
    "ward": "長田区"
   },
   {
@@ -50723,7 +50945,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://kea-ace.com/",
    "ward": "長田区"
   },
   {
@@ -51191,7 +51413,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.caremeisterkobe.com/",
    "ward": "須磨区"
   },
   {
@@ -51252,7 +51474,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://tokowakagroup.jp/",
    "ward": "須磨区"
   },
   {
@@ -51481,7 +51703,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "https://harunohi.blue",
+   "url": "https://harunohi.blue/",
    "ward": "須磨区"
   },
   {
@@ -52183,7 +52405,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.kobe-tasukeai.com/",
    "ward": "須磨区"
   },
   {
@@ -52295,7 +52517,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://keasentaharuka.wepage.com/",
    "ward": "須磨区"
   },
   {
@@ -52580,7 +52802,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://suma-cosmoservice.jp/",
    "ward": "須磨区"
   },
   {
@@ -52758,7 +52980,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.life-pt.info/",
    "ward": "須磨区"
   },
   {
@@ -53175,7 +53397,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://enpitsunoie.com/",
    "ward": "長田区"
   },
   {
@@ -53231,7 +53453,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "http://www.smile-kouseikai.or.jp/",
+   "url": "https://www.smile-kouseikai.com/index.html",
    "ward": "須磨区"
   },
   {
@@ -53460,7 +53682,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://ivy-care.co.jp",
    "ward": "長田区"
   },
   {
@@ -53516,7 +53738,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "http://www.lives-ltd.jp",
    "ward": "須磨区"
   },
   {
@@ -54579,7 +54801,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://kobe-medaka.com/",
    "ward": "長田区"
   },
   {
@@ -55082,7 +55304,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.kaijojo.jp/form.html",
    "ward": "須磨区"
   },
   {
@@ -55138,7 +55360,7 @@
    "tags": [
     "居宅介護"
    ],
-   "url": "",
+   "url": "https://www.cherrybell-kobe.com/",
    "ward": "須磨区"
   },
   {
@@ -55194,7 +55416,7 @@
    "tags": [
     "重度訪問介護"
    ],
-   "url": "",
+   "url": "https://www.cherrybell-kobe.com/",
    "ward": "須磨区"
   },
   {
@@ -55251,7 +55473,13 @@
     "居宅介護"
    ],
    "url": "",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区北落合２-７-５",
@@ -55307,7 +55535,13 @@
     "重度訪問介護"
    ],
    "url": "",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   }
  ]
 }
