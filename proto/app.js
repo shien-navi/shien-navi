@@ -136,6 +136,12 @@ function getConditionTags(f) {
   if (tags.has("送迎あり") || String(qi.transport || "").includes("あり")) out.push("送迎あり");
   if (tags.has("車いす対応") || String(qi.wheelchair || "").includes("あり")) out.push("車いす対応");
   if (tags.has("土日祝開所")) out.push("土日祝開所");
+  // 専門職配置：専門職が1人でも在籍していれば該当（専門職タグ全体への傘タグ）
+  if (getSpecialistTags(f).length > 0) out.push("専門職配置");
+  // 土曜開所：利用時間（土曜）・開所曜日・土日祝開所タグから判定
+  const satHours = String((f.hours || {}).saturday || "").trim();
+  const satOpenDay = (qi.open_days || []).some((d) => String(d).includes("土"));
+  if (satHours || satOpenDay || tags.has("土日祝開所")) out.push("土曜開所");
   return out;
 }
 
