@@ -36227,8 +36227,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "【事業休止中】2026年4月30日から事業を休止しています（再開時期は未定です）。利用を検討する場合は、事前に事業所へ確認してください。",
+   "message_source_note": "出典：兵庫県高齢者生活協同組合 公式サイト「事業休止のお知らせ」（2026年4月）",
    "name": "高齢者生協ケアステーションながた",
    "official": {
     "corporation_no": "3140005002512",
@@ -36260,7 +36260,7 @@
     "manual_survey": false,
     "mymap": false,
     "source": "wam_opendata",
-    "status": "active",
+    "status": "suspended",
     "wam": false
    },
    "tags": [
@@ -44527,8 +44527,8 @@
     "sunday": "09:00-18:00",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "【事業休止中】2026年4月30日から事業を休止しています（再開時期は未定です）。利用を検討する場合は、事前に事業所へ確認してください。",
+   "message_source_note": "出典：兵庫県高齢者生活協同組合 公式サイト「事業休止のお知らせ」（2026年4月）",
    "name": "高齢者生協ケアステーションながた",
    "official": {
     "corporation_no": "3140005002512",
@@ -44560,7 +44560,7 @@
     "manual_survey": false,
     "mymap": false,
     "source": "wam_opendata",
-    "status": "active",
+    "status": "suspended",
     "wam": false
    },
    "tags": [
@@ -50750,8 +50750,8 @@
     "sunday": "",
     "holiday": "09:00-18:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "【事業休止中】2026年4月30日から事業を休止しています（再開時期は未定です）。利用を検討する場合は、事前に事業所へ確認してください。",
+   "message_source_note": "出典：兵庫県高齢者生活協同組合 公式サイト「事業休止のお知らせ」（2026年4月）",
    "name": "高齢者生協ケアステーションながた",
    "official": {
     "corporation_no": "3140005002512",
@@ -50783,7 +50783,7 @@
     "manual_survey": false,
     "mymap": false,
     "source": "wam_opendata",
-    "status": "active",
+    "status": "suspended",
     "wam": false
    },
    "tags": [
