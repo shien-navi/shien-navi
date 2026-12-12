@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>支援ナビ（shien-navi）</title>
+  <title>地域支援ナビ</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -16,6 +16,7 @@
 
     <div class="news-box">
       <h2>新着情報</h2>
+      <div class="news-list-wrap collapsed" id="newsListWrap">
       <ul id="newsList">
         <li>2026-12-13：紹介文の整備を進め、全939件のうち767件に紹介文を掲載しました。WAM NETの公表ページへのリンク（642件）の整備も完了しています。</li>
         <li>2026-12-12：須磨区・長田区の障害福祉サービスを全種別掲載しました。居宅介護・重度訪問介護・生活介護・就労継続支援など、訪問系・日中活動系のサービスが加わり、全941件になりました（その後、重複していたカードの統合で939件になっています）。</li>
@@ -25,6 +26,8 @@
         <li>2026-12-08：障害児相談支援事業所16件を追加しました（掲載は全146件）。受け入れ状況は2026年12月時点の神戸市公表一覧によります。</li>
         <li>2026-12-08：掲載データを更新しました（事業所×サービスで130件）。休止・廃止が確認できた事業所を取り下げ、新しく指定された事業所3件を追加しました。</li>
       </ul>
+      </div>
+      <button type="button" id="newsMoreBtn" class="btn-secondary news-more-btn">さらに表示</button>
     </div>
 
     <div class="intro-cta">
@@ -55,7 +58,7 @@
   <header class="app-header" id="appView">
     <div class="header-inner">
       <div class="brand-block">
-        <h1 id="siteTitle">支援ナビ（shien-navi）</h1>
+        <h1 id="siteTitle">地域支援ナビ</h1>
         <p id="siteSubtitle" class="subtitle">神戸市 須磨区・長田区 地域資源ガイド</p>
       </div>
       <div class="header-actions">
@@ -155,7 +158,7 @@
       </div>
       <div class="modal-body">
         <section class="intro-section intro-points">
-          <p>このサイトは、<ruby>障害<rt>しょうがい</rt></ruby>のある<ruby>人<rt>ひと</rt></ruby>や<ruby>子<rt>こ</rt></ruby>どもが<ruby>使<rt>つか</rt></ruby>えるサービス（<ruby>事業所<rt>じぎょうしょ</rt></ruby>）を<ruby>探<rt>さが</rt></ruby>すためのサイトです。</p>
+          <p>このサイトは、<ruby>支援<rt>しえん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>やご<ruby>家族<rt>かぞく</rt></ruby>が、<ruby>地域<rt>ちいき</rt></ruby>のサービス（<ruby>事業所<rt>じぎょうしょ</rt></ruby>）や<ruby>相談先<rt>そうだんさき</rt></ruby>を<ruby>探<rt>さが</rt></ruby>すためのサイトです。</p>
           <p><ruby>神戸市<rt>こうべし</rt></ruby><ruby>須磨区<rt>すまく</rt></ruby>・<ruby>長田区<rt>ながたく</rt></ruby>の<ruby>事業所<rt>じぎょうしょ</rt></ruby>が<ruby>中心<rt>ちゅうしん</rt></ruby>です。</p>
           <p><ruby>事業所<rt>じぎょうしょ</rt></ruby>の<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話<rt>でんわ</rt></ruby>、メール、SNSを<ruby>見<rt>み</rt></ruby>ることができます。</p>
           <p><ruby>場所<rt>ばしょ</rt></ruby>やサービスの<ruby>種類<rt>しゅるい</rt></ruby>などの<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶと、<ruby>合<rt>あ</rt></ruby>う<ruby>事業所<rt>じぎょうしょ</rt></ruby>だけを<ruby>表示<rt>ひょうじ</rt></ruby>できます。</p>
@@ -181,7 +184,7 @@
         <section class="intro-section">
           <h2>このアプリについて</h2>
           <p>病気や障害、介護、子育てなどで支援が必要になったとき、「地域のどこに行けばいいのか」「どんな事業所があるのか」が、なかなか一度に見られません。</p>
-          <p>地域支援ナビは、神戸市須磨区と長田区にある福祉の事業所・サービスを、サービス種別や専門職、送迎の有無などの「タグ」で横断的に探せる検索ページです。現在は、児童・成人それぞれの障害福祉サービス（須磨区・長田区は全種別）、相談支援、障害児入所支援に、学校・相談機関・行政の窓口・地域の居場所まで、全<span data-intro-count>939</span>件を掲載しています。公的機関・窓口と福祉避難所は神戸市全域を対象にしています。障害福祉から始めて、高齢・医療・住まいなど、暮らしの支援全般へ広げていくことを目指しています。</p>
+          <p>地域支援ナビは、神戸市須磨区と長田区にある福祉の事業所・サービスを、サービス種別や専門職、送迎の有無などの「タグ」で横断的に探せる検索ページです。現在は、障害福祉サービス（須磨区・長田区は全種別）や相談支援、障害児入所支援に、学校・相談機関・行政の窓口・地域の居場所・福祉避難所まで、全<span data-intro-count>939</span>件を掲載しています。対象は障害福祉に限りません。公的機関・窓口と福祉避難所は神戸市全域を対象にしています。障害福祉から始めて、高齢・医療・住まいなど、暮らしの支援全般へ広げていくことを目指しています。</p>
           <p>掲載情報は、障害福祉サービス等情報公表システム（WAM NET）などの公的データと、地域での調査をもとに整理しています。<span data-count-wam>642</span>件にはWAM NETの公表ページへのリンク、<span data-count-email>118</span>件にはメールアドレス、<span data-count-sns>123</span>件にはSNS（公式ホームページ等で確認できたもの）を載せています。<span data-count-message>767</span>件には紹介文を載せており、WAM NETの公表情報や公式ホームページなどをもとに作成したものには、出典の注記を付けています。このページは相談支援専門員など専門職の判断に代わるものではありません。支援先選びや相談の入口としてご利用ください。</p>
         </section>
 
@@ -235,7 +238,7 @@
             <li><strong>短期入所／施設入所支援</strong>：短期間の宿泊と、施設での夜間を含めた支援</li>
           </ul>
           <p>障害児相談支援と計画相談支援の受け入れ状況は、神戸市の公表一覧（月次更新）をもとに表示しています（現在の表示は2026年12月時点の一覧によります）。</p>
-          <p>須磨区・長田区の障害福祉サービスは、全種別を掲載しました。今後は、掲載地域の拡大や、介護など隣接分野への掲載を検討しています。</p>
+          <p>障害福祉サービスは、須磨区・長田区の全種別を掲載しました。対象は障害福祉に限らず、今後は掲載地域の拡大とあわせて、介護・高齢・子育てなど、暮らしの支援全般へ広げていく予定です。</p>
         </section>
 
         <section class="intro-section">

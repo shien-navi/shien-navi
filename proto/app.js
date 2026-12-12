@@ -274,6 +274,10 @@ function fillIntro() {
         frag.appendChild(li);
       });
       newsList.insertBefore(frag, newsList.firstChild);
+      const moreBtn = document.getElementById("newsMoreBtn");
+      if (moreBtn) {
+        moreBtn.classList.toggle("hidden", newsList.children.length <= 3);
+      }
     }
   }
   document.querySelectorAll("[data-intro-count]").forEach((el) => {
@@ -295,7 +299,7 @@ function fillIntro() {
 }
 
 function applyConfigToHeader() {
-  document.getElementById("siteTitle").textContent = state.config.siteName || "支援ナビ";
+  document.getElementById("siteTitle").textContent = state.config.siteName || "地域支援ナビ";
   document.getElementById("siteSubtitle").textContent = state.config.subtitle || "";
   const introNotice = document.getElementById("introNotice");
   if (introNotice) {
@@ -872,6 +876,14 @@ function renderCustomKmlList() {
 }
 
 function bindEvents() {
+  const newsMoreBtn = document.getElementById("newsMoreBtn");
+  if (newsMoreBtn) {
+    newsMoreBtn.addEventListener("click", () => {
+      const wrap = document.getElementById("newsListWrap");
+      const collapsed = wrap.classList.toggle("collapsed");
+      newsMoreBtn.textContent = collapsed ? "さらに表示" : "閉じる";
+    });
+  }
   document.querySelectorAll(".tab-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
