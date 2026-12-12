@@ -32792,7 +32792,10 @@
    "tags": [
     "短期入所"
    ],
-   "url": "http://www.3rai.jp",
+   "url": [
+    "http://www.3rai.jp",
+    "http://omoike.com/"
+   ],
    "ward": "長田区",
    "sns": [
     {
@@ -35040,7 +35043,10 @@
    "tags": [
     "生活介護"
    ],
-   "url": "http://www.3rai.jp",
+   "url": [
+    "http://www.3rai.jp",
+    "http://omoike.com/"
+   ],
    "ward": "長田区"
   },
   {
@@ -41438,7 +41444,10 @@
    "tags": [
     "就労継続支援Ｂ型"
    ],
-   "url": "http://omoike.com/",
+   "url": [
+    "http://www.3rai.jp",
+    "http://omoike.com/"
+   ],
    "ward": "長田区",
    "sns": [
     {
