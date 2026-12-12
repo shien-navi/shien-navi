@@ -687,19 +687,8 @@ html {
   position: relative;
 }
 
-.news-list-wrap.collapsed {
-  max-height: 11em;
-  overflow: hidden;
-}
-
-.news-list-wrap.collapsed::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 2.5em;
-  background: linear-gradient(to bottom, transparent, var(--surface));
+.news-list-wrap.collapsed li:nth-child(n + 4) {
+  display: none;
 }
 
 .news-more-btn {
