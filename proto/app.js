@@ -398,6 +398,7 @@ function makeChip(item, targetSet) {
   btn.type = "button";
   btn.className = "filter-chip" + (targetSet.has(item) ? " selected" : "");
   btn.textContent = item;
+  btn.dataset.chipValue = item;
   btn.addEventListener("click", () => {
     if (targetSet.has(item)) {
       targetSet.delete(item);
@@ -405,6 +406,11 @@ function makeChip(item, targetSet) {
       targetSet.add(item);
     }
     btn.classList.toggle("selected");
+    document.querySelectorAll("#tagChips .filter-chip, #quickTagChips .filter-chip").forEach((el) => {
+      if (el.dataset.chipValue === item) {
+        el.classList.toggle("selected", targetSet.has(item));
+      }
+    });
     render();
   });
   return btn;
@@ -486,6 +492,13 @@ function renderServiceChips(services) {
 }
 
 function renderTagChips(tags, specialistSet) {
+  const quickEl = document.getElementById("quickTagChips");
+  if (quickEl) {
+    quickEl.innerHTML = "";
+    (state.config.quickTags || [])
+      .filter((t) => tags.includes(t))
+      .forEach((t) => quickEl.appendChild(makeChip(t, state.selectedTags)));
+  }
   const el = document.getElementById("tagChips");
   el.innerHTML = "";
   const used = new Set();
