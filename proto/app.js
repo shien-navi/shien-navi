@@ -792,7 +792,7 @@ function openDetailModal(f) {
       <dt>WAM情報</dt><dd>${
         official.wam_url
           ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
-          : "—"
+          : "掲載なし"
       }</dd>
     </dl>
   `;
