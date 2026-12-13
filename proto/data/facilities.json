@@ -650,7 +650,13 @@
     "送迎あり"
    ],
    "url": "https://skykids-kobe.hp.peraichi.com",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/JfohFGo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区長田町1-3-1サンドール長田南館131",
@@ -825,7 +831,25 @@
     "送迎あり"
    ],
    "url": "https://universallife-momiji.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/group_home_momiji/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/momijishinnagata/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/JIHATSU_MOMIJI/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/jidoumomiji/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区五番町８丁目16",
@@ -1704,7 +1728,17 @@
     "送迎あり"
    ],
    "url": "https://www.axis-mirise.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukumusubi_kobe/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goodkitchen_goodcare/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区水笠通4丁目5‐2デコール神戸Ⅱ101号室",
@@ -1768,7 +1802,17 @@
     "送迎あり"
    ],
    "url": "https://www.axis-mirise.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukumusubi_kobe/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goodkitchen_goodcare/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区若松町11-1-12ボシュケ鷹取1階",
@@ -1830,7 +1874,17 @@
     "送迎あり"
    ],
    "url": "https://www.with-ac.com/shisetu/takatori/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/withyoudayservice"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/across_with_you/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区若松町11-1-12ボシュケ鷹取1階",
@@ -1892,7 +1946,17 @@
     "送迎あり"
    ],
    "url": "https://www.with-ac.com/shisetu/takatori/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/withyoudayservice"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/across_with_you/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区細田町1-4-17",
@@ -2102,7 +2166,13 @@
     "児童発達支援"
    ],
    "url": "https://junior.litalico.jp/school/hyogo/lj-6112/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/litalico_junior/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区西尻池町1丁目2-23暁星あかつきビル4F",
@@ -2160,7 +2230,13 @@
     "児童発達支援"
    ],
    "url": "https://junior.litalico.jp/school/hyogo/lj-6112/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/litalico_junior/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区若松町８丁目１-30巨人ビル南館103",
@@ -2599,7 +2675,13 @@
     "送迎あり"
    ],
    "url": "https://skykids-kobe.hp.peraichi.com",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/JfohFGo"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区若松町4丁目4番10号アスタクエスタ北棟401号室",
@@ -3141,7 +3223,17 @@
     "医療的ケア"
    ],
    "url": "https://ongakudou.org/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ongakudou_cafe01/"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@ongakudou-music"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区神楽町2丁目3-1第1丸鹿ビル402",
@@ -6207,7 +6299,17 @@
     "運動療育"
    ],
    "url": "https://www.axis-mirise.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukumusubi_kobe/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goodkitchen_goodcare/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区清水台一丁目8-5　グレーシィ須磨アルテピア1番街1Ｆ1号",
@@ -6267,7 +6369,17 @@
     "運動療育"
    ],
    "url": "https://www.axis-mirise.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukumusubi_kobe/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goodkitchen_goodcare/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区南落合1丁目19-6",
@@ -8688,7 +8800,13 @@
    ],
    "target_note": "対象（障害児のみ／障害者も）、担当エリア、相談支援専門員の体制は未調査。同PDFの区分欄（特定相談／一般相談／障害児相談、身体・知的・精神・難病）で確認予定",
    "url": "https://ruolo-kobe.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ruolo.kobe/"
+    }
+   ]
   },
   {
    "acceptance": {
@@ -8862,7 +8980,21 @@
    "target_note": "対象（障害児のみ／障害者も）、担当エリア、相談支援専門員の体制は未調査。同PDFの区分欄（特定相談／一般相談／障害児相談、身体・知的・精神・難病）で確認予定",
    "url": "https://www.reha-reha.jp/",
    "ward": "須磨区",
-   "message_source_note": "出典：事業所公式ホームページ（調査日2026-12-12）"
+   "message_source_note": "出典：事業所公式ホームページ（調査日2026-12-12）",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/therapit0325/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@142hjvbg"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+    }
+   ]
   },
   {
    "acceptance": {
@@ -9854,7 +9986,13 @@
    ],
    "target_note": "対象（障害児のみ／障害者も）、担当エリア、相談支援専門員の体制は未調査。同PDFの区分欄（特定相談／一般相談／障害児相談、身体・知的・精神・難病）で確認予定",
    "url": "http://hyoufuku.main.jp/fukurou/fukurou-top/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukurou.2004/"
+    }
+   ]
   },
   {
    "acceptance": {
@@ -9985,7 +10123,12 @@
    "services": [
     "医療型障害児入所支援"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UCJ6ut2C4s00hg2dgsemH3tg"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "designated_list+wam+booklet",
@@ -10041,7 +10184,12 @@
    "services": [
     "障害児入所支援"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/uenooka_satukikai/"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "designated_list+wam+booklet",
@@ -10095,7 +10243,16 @@
    "services": [
     "障害児入所支援"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "note",
+     "url": "https://note.com/aoitori2025"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/hyogosocialwelfarecorporation/"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "designated_list+wam+booklet",
@@ -10205,7 +10362,12 @@
    "services": [
     "医療型障害児入所支援"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UCJ6ut2C4s00hg2dgsemH3tg"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "designated_list+wam+booklet",
@@ -10261,7 +10423,16 @@
    "services": [
     "障害児入所支援"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sfhyoukikai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/youkikai_recruit/"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "designated_list+wam+booklet",
@@ -12832,7 +13003,13 @@
    ],
    "url": "https://ruolo-kobe.com/",
    "ward": "須磨区",
-   "message_source_note": "出典：事業所公式ホームページ（調査日2026-12-12）"
+   "message_source_note": "出典：事業所公式ホームページ（調査日2026-12-12）",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ruolo.kobe/"
+    }
+   ]
   },
   {
    "acceptance": {
@@ -13493,7 +13670,25 @@
     "計画相談支援"
    ],
    "url": "https://nposumamirai.blogspot.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "acceptance": {
@@ -13884,7 +14079,21 @@
     "計画相談支援"
    ],
    "url": "https://www.reha-reha.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/therapit0325/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@142hjvbg"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+    }
+   ]
   },
   {
    "acceptance": {
@@ -14048,7 +14257,13 @@
     "計画相談支援"
    ],
    "url": "http://hyoufuku.main.jp/fukurou/fukurou-top/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukurou.2004/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御蔵通7-21巨人ビル４F",
@@ -14353,7 +14568,25 @@
     "地域移行支援"
    ],
    "url": "http://nposumamirai.blogspot.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区川西通5丁目101-1",
@@ -14658,7 +14891,13 @@
     "地域移行支援"
    ],
    "url": "http://hyoufuku.main.jp/fukurou/fukurou-top/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukurou.2004/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御蔵通7-21巨人ビル４F",
@@ -14912,7 +15151,25 @@
     "地域定着支援"
    ],
    "url": "http://nposumamirai.blogspot.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区川西通５−１０１−１",
@@ -15217,7 +15474,13 @@
     "地域定着支援"
    ],
    "url": "http://hyoufuku.main.jp/fukurou/fukurou-top/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukurou.2004/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区五番町5丁目1番13号",
@@ -17643,7 +17906,25 @@
     "小規模ホーム"
    ],
    "url": "http://nposumamirai.blogspot.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区北町3-2",
@@ -17703,7 +17984,25 @@
     "小規模ホーム"
    ],
    "url": "http://nposumamirai.blogspot.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区飛松町三丁目6-14",
@@ -18797,7 +19096,21 @@
     "共同生活援助"
    ],
    "url": "https://www.reha-reha.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/therapit0325/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@142hjvbg"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区重池町2丁目3-35",
@@ -19230,7 +19543,12 @@
    "services": [
     "相談（公的機関）"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UCDVo_1JHrKGN7GaItrimIUQ"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "aramashi-2026",
@@ -20002,7 +20320,20 @@
    "services": [
     "相談（公的機関）"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/Hyoshinkyo"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/hyoshinkyo/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://page.line.me/853hpdvk"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "aramashi-2026",
@@ -21442,7 +21773,16 @@
    "services": [
     "居場所（地域の場）"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fuwapon_kobe/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/fureai2011"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "aramashi-2026",
@@ -22382,7 +22722,16 @@
    "services": [
     "相談（公的機関）"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/nftrsorjp"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/nftrsorjp"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "aramashi-2026",
@@ -22438,7 +22787,12 @@
    "services": [
     "相談（公的機関）"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/yometel"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "aramashi-2026",
@@ -22605,7 +22959,24 @@
    "services": [
     "相談（公的機関）"
    ],
-   "sns": [],
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/hex_info"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/hanshin.exp"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@954gykbw"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-9Rjqxmwtwm-Lttht9tFIw"
+    }
+   ],
    "source_flags": {
     "manual_survey": false,
     "source": "aramashi-2026",
@@ -31722,7 +32093,17 @@
     "就労選択支援"
    ],
    "url": "https://itamisuginoko.or.jp/service/youyou/",
-   "ward": "伊丹市"
+   "ward": "伊丹市",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/itamisuginoko"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/itamisuginoko/"
+    }
+   ]
   },
   {
    "address": "兵庫県三田市南が丘1-22-4",
@@ -31772,7 +32153,13 @@
     "就労選択支援"
    ],
    "url": "https://cominus.co.jp/",
-   "ward": "三田市"
+   "ward": "三田市",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/cominus.jp"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区水笠通４丁目１番１２号",
@@ -33249,7 +33636,13 @@
     "就労継続支援Ａ型"
    ],
    "url": "https://ruolo-kobe.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ruolo.kobe/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区妙法寺前田65-8",
@@ -34569,7 +34962,25 @@
     "生活介護"
    ],
    "url": "https://nposumamirai.blogspot.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区天神町4丁目4‐35アスミビル1階",
@@ -35011,7 +35422,13 @@
     "生活介護"
    ],
    "url": "http://hyoufuku.main.jp/fukurou/fukurou-top/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukurou.2004/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区重池町２丁目３番１号",
@@ -40608,7 +41025,33 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://gilberto.co.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@002ylljc"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@657xenql"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@gilberto8680"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/gilberto_works/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/gilberto.co.jp"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/gilberto_0522"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区若松町5-5-1ジョイプラザ4階",
@@ -43527,7 +43970,17 @@
     "居宅介護"
    ],
    "url": "https://enjoycreate.jp/contact/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/enjoy_create593"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/enjoy_create593/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区西代通3丁目12-7",
@@ -43633,7 +44086,13 @@
     "居宅介護"
    ],
    "url": "https://kobe-medaka.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/medaka_kobe/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区腕塚町8-5-6",
@@ -44653,7 +45112,21 @@
     "身体障害"
    ],
    "url": "https://biscuit-cil.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/kobenagatabescuit"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/think.ing.your.life/"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@bescuitkensyuu"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御蔵通７丁目３６",
@@ -45370,7 +45843,25 @@
     "居宅介護"
    ],
    "url": "https://universallife-momiji.com/homevisitcare/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/group_home_momiji/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/momijishinnagata/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/JIHATSU_MOMIJI/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/jidoumomiji/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区久保町8丁目５−８",
@@ -50095,7 +50586,17 @@
     "精神障害"
    ],
    "url": "https://enjoycreate.jp/contact/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/enjoy_create593"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/enjoy_create593/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区腕塚町8-5-6",
@@ -51010,7 +51511,21 @@
     "身体障害"
    ],
    "url": "https://biscuit-cil.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/kobenagatabescuit"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/think.ing.your.life/"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@bescuitkensyuu"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御蔵通７丁目３６",
@@ -51615,7 +52130,25 @@
     "重度訪問介護"
    ],
    "url": "https://universallife-momiji.com/homevisitcare/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/group_home_momiji/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/momijishinnagata/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/JIHATSU_MOMIJI/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/jidoumomiji/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区久保町8丁目５−８",
@@ -55346,7 +55879,13 @@
     "重度訪問介護"
    ],
    "url": "https://kobe-medaka.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/medaka_kobe/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区磯馴町3丁目2-13　コーポラス栄里1階",
