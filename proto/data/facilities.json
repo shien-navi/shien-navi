@@ -13764,7 +13764,7 @@
     "sunday": "",
     "weekday": "08:45-17:30"
    },
-   "message": "",
+   "message": "身近な地域の相談窓口として、子どもの発達相談や子育て相談に応じます。障害児相談支援専門員等が、面談や電話相談などを行います。",
    "name": "神戸市総合療育センター",
    "official": {
     "corporation_no": "9000020281000",
@@ -13808,7 +13808,8 @@
     "計画相談支援"
    ],
    "url": "https://www.city.kobe.lg.jp/documents/27811/sougou_pamphlet.pdf",
-   "ward": "長田区"
+   "ward": "長田区",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「提供内容に関する特色等」（調査日2026-12-13）"
   },
   {
    "acceptance": {
@@ -48914,8 +48915,8 @@
     "sunday": "",
     "holiday": "09:00-17:30"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "可能な限り自立した生活を送ることができるように、その人らしく生活を送ることができるように寄り添った支援を行います。",
+   "message_source_note": "出典：WAM NET 障害福祉サービス等情報公表システム「提供内容に関する特色等」（調査日2026-12-13）",
    "name": "ニッシンケアサービスみくら",
    "official": {
     "corporation_no": "6140001022123",
