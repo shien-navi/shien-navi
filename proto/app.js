@@ -353,7 +353,7 @@ const KOBE_WARD_ORDER = ["東灘区", "灘区", "中央区", "兵庫区", "北�
 const CITY_ORDER = ["明石市", "伊丹市", "三田市"];
 
 // 支援の種類の並び順（カテゴリ別の見出しの中でこの順に並べる）
-const SERVICE_ORDER = ["居宅介護", "重度訪問介護", "行動援護", "同行援護", "短期入所", "生活介護", "施設入所支援", "障害者グループホーム", "計画相談支援", "地域移行支援", "地域定着支援", "自立生活援助", "地域活動支援センター", "自立訓練（生活訓練）", "就労移行支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労選択支援", "就労定着支援", "児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援", "障害児入所支援", "医療型障害児入所支援", "障害児相談支援", "相談・申請（行政）", "相談（公的機関）", "相談・判定（行政）", "教育（学校・相談）", "居場所（地域の場）", "スポーツ施設", "福祉避難所", "緊急通報・災害情報"];
+const SERVICE_ORDER = ["居宅介護", "重度訪問介護", "行動援護", "同行援護", "短期入所", "生活介護", "施設入所支援", "障害者グループホーム", "障害児相談支援", "計画相談支援", "地域移行支援", "地域定着支援", "自立生活援助", "地域活動支援センター", "自立訓練（生活訓練）", "就労移行支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労選択支援", "就労定着支援", "児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援", "障害児入所支援", "医療型障害児入所支援", "相談・申請（行政）", "相談（公的機関）", "相談・判定（行政）", "教育（学校・相談）", "居場所（地域の場）", "スポーツ施設", "福祉避難所", "緊急通報・災害情報"];
 
 // こだわり・特徴タグのまとまり（同種のものを寄せる）
 const TAG_GROUPS = [
@@ -473,9 +473,15 @@ function renderServiceChips(services) {
     const f = state.facilities.find((x) => (x._normalizedServices || []).includes(svc));
     if (f) homeCategory.set(svc, f.category);
   });
+  // 居場所（地域の場）とスポーツ施設は、公的機関・窓口とは別のグループにする
+  const SERVICE_HOME_OVERRIDE = { "居場所（地域の場）": "居場所", "スポーツ施設": "スポーツ" };
+  Object.entries(SERVICE_HOME_OVERRIDE).forEach(([svc, grp]) => {
+    if (services.includes(svc)) homeCategory.set(svc, grp);
+  });
+  const GROUP_ORDER = [...CATEGORY_ORDER.slice(0, 5), "居場所", "スポーツ", CATEGORY_ORDER[5]];
   const orderIdx = new Map(SERVICE_ORDER.map((s, i) => [s, i]));
   const used = new Set();
-  CATEGORY_ORDER.forEach((cat, idx) => {
+  GROUP_ORDER.forEach((cat, idx) => {
     const items = services
       .filter((s) => homeCategory.get(s) === cat)
       .sort((a, b) => (orderIdx.get(a) ?? 999) - (orderIdx.get(b) ?? 999));
