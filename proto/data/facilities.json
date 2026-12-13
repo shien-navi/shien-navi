@@ -10500,7 +10500,7 @@
    "ward": "西区"
   },
   {
-   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所2階",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号 須磨区役所2階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -10556,7 +10556,7 @@
    "ward": "須磨区"
   },
   {
-   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル4階",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-6 名谷センタービル5階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -10612,7 +10612,7 @@
    "ward": "須磨区"
   },
   {
-   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所3階",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号 須磨区役所3階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -10669,7 +10669,7 @@
    "ward": "須磨区"
   },
   {
-   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル4階",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-6 名谷センタービル5階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -10726,7 +10726,7 @@
    "ward": "須磨区"
   },
   {
-   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所3階",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号 須磨区役所3階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -10947,7 +10947,7 @@
    "ward": "中央区"
   },
   {
-   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所3階",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号 須磨区役所3階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -12512,7 +12512,7 @@
    "ward": "中央区"
   },
   {
-   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル4階",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-6 名谷センタービル5階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20737,7 +20737,7 @@
    "ward": "垂水区"
   },
   {
-   "address": "兵庫県神戸市須磨区大黒町4丁目1-6 須磨区役所",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号 須磨区役所",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20794,7 +20794,7 @@
    "ward": "須磨区"
   },
   {
-   "address": "兵庫県神戸市須磨区中落合2丁目2-5 名谷センタービル",
+   "address": "兵庫県神戸市須磨区中落合2丁目2-6 名谷センタービル",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -25037,7 +25037,7 @@
    "ward": "長田区"
   },
   {
-   "address": "兵庫県神戸市須磨区大黒町4丁目1-6",
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -56637,6 +56637,622 @@
      "url": "https://www.instagram.com/heartkaigo/"
     }
    ]
+  },
+  {
+   "address": "兵庫県神戸市東灘区住吉東町5丁目2番1号 1階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.720364,
+    "lng": 135.265847,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "東灘区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-841-4131",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-517",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "東灘区"
+  },
+  {
+   "address": "兵庫県神戸市灘区桜口町4丁目2番1号 1階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.712548,
+    "lng": 135.239613,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "灘区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-843-7001",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-518",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "灘区"
+  },
+  {
+   "address": "兵庫県神戸市中央区東町115番地 2階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.689537,
+    "lng": 135.194977,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "中央区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-335-7511",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-519",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "中央区"
+  },
+  {
+   "address": "兵庫県神戸市兵庫区荒田町1丁目21番1号 7階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.680406,
+    "lng": 135.165447,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "兵庫区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-511-2111",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-520",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "兵庫区"
+  },
+  {
+   "address": "兵庫県神戸市北区鈴蘭台北町1丁目9番1号 6階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.724784,
+    "lng": 135.146346,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "北区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-593-1111",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-521",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "北区"
+  },
+  {
+   "address": "兵庫県神戸市北区藤原台中町1丁目2-1 北神中央ビル5階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.821107,
+    "lng": 135.221504,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "北神区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-981-5377",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-522",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "北区"
+  },
+  {
+   "address": "兵庫県神戸市長田区北町3丁目4番地の3 2階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.66578,
+    "lng": 135.150774,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "長田区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-579-2311",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-523",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区大黒町4丁目1番1号 3階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.658651,
+    "lng": 135.13367,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "須磨区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-731-4341",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-524",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区中落合2丁目2-6 5階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.678098,
+    "lng": 135.09318,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "北須磨支所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-793-1806",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-525",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市垂水区日向1丁目5番1号 1階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.630596,
+    "lng": 135.056981,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "垂水区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-708-5151",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-526",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "垂水区"
+  },
+  {
+   "address": "兵庫県神戸市西区糀台5丁目4-1 2階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "",
+   "geo": {
+    "lat": 34.720966,
+    "lng": 135.019357,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "経済的な困りごとなど、くらしの相談窓口。専任の相談員が状況を聞き、解決に向けて寄り添った支援を行います。家族や地域の方からの相談も受け付け、必要に応じて区社会福祉協議会と連携した訪問もできます。就労支援、住居確保給付金、家計改善支援などにつなぎます。電話は区役所お問い合わせセンターにつながるので、「くらし支援窓口に生活相談をしたい」と伝えてください。",
+   "message_source_note": "※この情報は神戸市ホームページ「生活にお困りの方への相談窓口」（2026年12月13日確認）をもとにしています。",
+   "name": "西区役所 くらし支援窓口",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": "https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html"
+   },
+   "phone": "078-940-9501",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-527",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "kobe-city-hp-2026-12-13",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "くらし支援窓口",
+    "生活困窮",
+    "生活相談"
+   ],
+   "url": "",
+   "ward": "西区"
   }
  ]
 }
