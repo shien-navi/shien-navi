@@ -63,7 +63,6 @@ const state = {
   activeTab: "list",
   keyword: "",
   selectedWards: new Set(),
-  selectedCategories: new Set(),
   selectedServices: new Set(),
   selectedTags: new Set(),
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
@@ -353,16 +352,8 @@ const CATEGORY_ORDER = ["障害児対象", "成老人対象", "相談", "教育"
 const KOBE_WARD_ORDER = ["東灘区", "灘区", "中央区", "兵庫区", "北区", "長田区", "須磨区", "垂水区", "西区"];
 const CITY_ORDER = ["明石市", "伊丹市", "三田市"];
 
-// サービス種別の小見出しと並び（障害福祉サービスはWAM NETのサービス種別コード順）
-const SERVICE_GROUPS = [
-  { title: "障害福祉サービス", services: ["居宅介護", "重度訪問介護", "行動援護", "同行援護", "短期入所", "生活介護", "施設入所支援", "障害者グループホーム", "計画相談支援", "地域移行支援", "地域定着支援", "自立生活援助", "地域活動支援センター", "自立訓練（生活訓練）", "就労移行支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労選択支援", "就労定着支援", "児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援", "障害児入所支援", "医療型障害児入所支援", "障害児相談支援"] },
-  { title: "相談・申請機関", services: ["相談・申請（行政）", "相談（公的機関）"] },
-  { title: "判定機関", services: ["相談・判定（行政）"] },
-  { title: "教育（学校・相談）", services: ["教育（学校・相談）"] },
-  { title: "居場所（地域の場）", services: ["居場所（地域の場）"] },
-  { title: "スポーツ", services: ["スポーツ施設"] },
-  { title: "災害・緊急", services: ["福祉避難所", "緊急通報・災害情報"] }
-];
+// 支援の種類の並び順（カテゴリ別の見出しの中でこの順に並べる）
+const SERVICE_ORDER = ["居宅介護", "重度訪問介護", "行動援護", "同行援護", "短期入所", "生活介護", "施設入所支援", "障害者グループホーム", "計画相談支援", "地域移行支援", "地域定着支援", "自立生活援助", "地域活動支援センター", "自立訓練（生活訓練）", "就労移行支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労選択支援", "就労定着支援", "児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援", "障害児入所支援", "医療型障害児入所支援", "障害児相談支援", "相談・申請（行政）", "相談（公的機関）", "相談・判定（行政）", "教育（学校・相談）", "居場所（地域の場）", "スポーツ施設", "福祉避難所", "緊急通報・災害情報"];
 
 // こだわり・特徴タグのまとまり（同種のものを寄せる）
 const TAG_GROUPS = [
@@ -386,9 +377,6 @@ function buildFilterChips() {
     ...CITY_ORDER.filter((c) => presentWards.includes(c)),
     ...presentWards.filter((w) => !KOBE_WARD_ORDER.includes(w) && !CITY_ORDER.includes(w))
   ];
-  const categories = CATEGORY_ORDER.filter((c) =>
-    state.facilities.some((f) => f.category === c)
-  );
   const services = [...new Set(state.facilities.flatMap((f) => f._normalizedServices || []).filter(Boolean))];
   const serviceLabels = new Set(Object.values(SERVICE_LABEL_MAP));
   const specialistSet = new Set(state.facilities.flatMap((f) => getSpecialistTags(f)));
@@ -401,7 +389,6 @@ function buildFilterChips() {
   ].filter((t) => !serviceLabels.has(t));
 
   renderWardChips(kobeWards, otherCities);
-  renderChipGroup("categoryChips", categories, state.selectedCategories);
   renderServiceChips(services);
   renderTagChips(tags, specialistSet);
 }
@@ -475,15 +462,29 @@ function renderWardChips(kobeWards, otherCities) {
 function renderServiceChips(services) {
   const el = document.getElementById("serviceChips");
   el.innerHTML = "";
+  // 各サービスを、そのサービスを主サービスとするレコードのカテゴリへ振り分ける
+  const homeCategory = new Map();
+  state.facilities.forEach((f) => {
+    const primary = (f._normalizedServices || [])[0];
+    if (primary && !homeCategory.has(primary)) homeCategory.set(primary, f.category);
+  });
+  services.forEach((svc) => {
+    if (homeCategory.has(svc)) return;
+    const f = state.facilities.find((x) => (x._normalizedServices || []).includes(svc));
+    if (f) homeCategory.set(svc, f.category);
+  });
+  const orderIdx = new Map(SERVICE_ORDER.map((s, i) => [s, i]));
   const used = new Set();
-  SERVICE_GROUPS.forEach((group, idx) => {
-    const items = group.services.filter((s) => services.includes(s));
+  CATEGORY_ORDER.forEach((cat, idx) => {
+    const items = services
+      .filter((s) => homeCategory.get(s) === cat)
+      .sort((a, b) => (orderIdx.get(a) ?? 999) - (orderIdx.get(b) ?? 999));
     if (!items.length) return;
     items.forEach((s) => used.add(s));
     const head = document.createElement("button");
     head.type = "button";
     head.className = "filter-accordion-head";
-    head.textContent = group.title;
+    head.textContent = cat;
     head.setAttribute("aria-expanded", idx === 0 ? "true" : "false");
     const wrap = document.createElement("div");
     wrap.className = "chip-wrap" + (idx === 0 ? "" : " hidden");
@@ -503,7 +504,6 @@ function renderServiceChips(services) {
     el.appendChild(wrap);
   }
 }
-
 function renderTagChips(tags, specialistSet) {
   const quickEl = document.getElementById("quickTagChips");
   if (quickEl) {
@@ -570,9 +570,6 @@ function getFilteredFacilities() {
       return false;
     }
     if (state.selectedWards.size > 0 && !state.selectedWards.has(f.ward)) {
-      return false;
-    }
-    if (state.selectedCategories.size > 0 && !state.selectedCategories.has(f.category)) {
       return false;
     }
     if (state.selectedServices.size > 0) {
@@ -764,7 +761,6 @@ function goToRelated(targetId) {
     // 絞り込みで非表示の場合はフィルタを解除して一覧に戻す
     state.keyword = "";
     state.selectedWards.clear();
-    state.selectedCategories.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
     document.getElementById("keywordInput").value = "";
@@ -949,7 +945,6 @@ function bindEvents() {
   document.getElementById("resetFilterBtn").addEventListener("click", () => {
     state.keyword = "";
     state.selectedWards.clear();
-    state.selectedCategories.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
     document.getElementById("keywordInput").value = "";
