@@ -378,7 +378,7 @@ function buildFilterChips() {
     ...presentWards.filter((w) => !KOBE_WARD_ORDER.includes(w) && !CITY_ORDER.includes(w))
   ];
   const services = [...new Set(state.facilities.flatMap((f) => f._normalizedServices || []).filter(Boolean))];
-  const serviceLabels = new Set(Object.values(SERVICE_LABEL_MAP));
+  const serviceLabels = new Set([...Object.keys(SERVICE_LABEL_MAP), ...Object.values(SERVICE_LABEL_MAP)]);
   const specialistSet = new Set(state.facilities.flatMap((f) => getSpecialistTags(f)));
   const tags = [
     ...new Set([
@@ -708,7 +708,7 @@ function render() {
           ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
         </div>
         <div class="card-comment">
-          <span class="comment-heading">事業所からのコメント</span>
+          <span class="comment-heading">事業所紹介</span>
           <p class="card-message">${escapeHtml(f.message || "")}</p>
         </div>
       </div>
@@ -747,12 +747,13 @@ function render() {
 function relatedBtnLabel(current, rel) {
   // 同一サービス種別のリンクが複数あるときだけ、遷移先の住所の要点を添えて判別できるようにする
   const sameType = (current.related_services || []).filter((r) => r.service_type === rel.service_type);
-  if (sameType.length <= 1) return rel.service_type;
+  const displayType = SERVICE_LABEL_MAP[rel.service_type] || rel.service_type;
+  if (sameType.length <= 1) return displayType;
   const target = state.facilities.find((x) => x.resource_id === rel.resource_id);
   const addr = String((target && target.address) || "");
   const m = addr.match(/(須磨区|長田区|兵庫区)(.*)/);
   const place = m ? m[1] + m[2].slice(0, 12).replace(/[^0-9]*$/, "") : "";
-  return place ? `${rel.service_type}（${place}）` : rel.service_type;
+  return place ? `${displayType}（${place}）` : displayType;
 }
 
 function goToRelated(targetId) {
@@ -806,6 +807,7 @@ function openDetailModal(f) {
     ["平日", hours.weekday], ["土曜", hours.saturday], ["日曜", hours.sunday], ["祝日", hours.holiday],
   ].filter(([, v]) => v).map(([k, v]) => `${k} ${v}`).join(" / ");
   document.getElementById("modalBody").innerHTML = `
+    ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
     <p>${escapeHtml(f.message || "")}</p>
     ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
     <div class="modal-actions-row">
