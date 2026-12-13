@@ -681,16 +681,7 @@ function render() {
           <span class="service-label">サービス種類</span>
           <span class="service-names">${escapeHtml(serviceDisplayText)}</span>
         </div>
-        ${
-          Array.isArray(f.related_services) && f.related_services.length > 0
-            ? `<div class="card-service-line related-line">
-                <span class="service-label">併設サービス</span>
-                <span class="related-buttons">
-                  ${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
-                </span>
-              </div>`
-            : ""
-        }
+        ${renderRelatedLines(f)}
         ${
           ["障害児相談支援", "計画相談支援"].includes(f.service_type)
             ? `<div class="card-service-line acceptance-line">
@@ -742,6 +733,37 @@ function render() {
 
     cardsView.appendChild(card);
   });
+}
+
+
+// 同じ場所（約100m以内）のサービスは「併設サービス」、離れた場所の同じ事業所・法人は「同一法人のサービス」として分けて出す
+function geoDistanceM(a, b) {
+  if (!a || !b || !a.lat || !b.lat) return Infinity;
+  const dy = (a.lat - b.lat) * 111000;
+  const dx = (a.lng - b.lng) * 92000;
+  return Math.hypot(dx, dy);
+}
+
+function renderRelatedLines(f) {
+  const rels = Array.isArray(f.related_services) ? f.related_services : [];
+  if (!rels.length) return "";
+  const samePlace = [];
+  const sameCorp = [];
+  rels.forEach((rel) => {
+    const target = state.facilities.find((x) => x.resource_id === rel.resource_id);
+    if (target && geoDistanceM(f.geo, target.geo) < 100) samePlace.push(rel);
+    else sameCorp.push(rel);
+  });
+  const line = (label, items) =>
+    items.length
+      ? `<div class="card-service-line related-line">
+                <span class="service-label">${label}</span>
+                <span class="related-buttons">
+                  ${items.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}" title="${escapeHtml(rel.name || "")}">${escapeHtml(relatedBtnLabel(f, rel))}</button>`).join("")}
+                </span>
+              </div>`
+      : "";
+  return line("併設サービス", samePlace) + line("同一法人のサービス", sameCorp);
 }
 
 function relatedBtnLabel(current, rel) {
