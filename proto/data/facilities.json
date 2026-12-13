@@ -9424,7 +9424,7 @@
     "sunday": "",
     "weekday": ""
    },
-   "message": "",
+   "message": "長田区にお住まいの障がいのある方が、住み慣れた地域で自立した生活を送れるよう相談を受け付けています。「その人らしい地域生活」を応援することを掲げ、障害福祉サービスのことなどを本人・家族・関係機関から相談できるとしています。",
    "message_source": "",
    "name": "にしだい障害者相談支援センター",
    "official": {
@@ -9481,7 +9481,8 @@
    ],
    "target_note": "対象（障害児のみ／障害者も）、担当エリア、相談支援専門員の体制は未調査。同PDFの区分欄（特定相談／一般相談／障害児相談、身体・知的・精神・難病）で確認予定",
    "url": "https://www.kobe-meiwakai.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。"
   },
   {
    "acceptance": {
@@ -13519,7 +13520,7 @@
     "sunday": "09:00-17:00",
     "weekday": "09:00-19:00"
    },
-   "message": "",
+   "message": "長田区にお住まいの障がいのある方が、住み慣れた地域で自立した生活を送れるよう相談を受け付けています。「その人らしい地域生活」を応援することを掲げ、障害福祉サービスのことなどを本人・家族・関係機関から相談できるとしています。",
    "name": "にしだい障害者相談支援センター",
    "official": {
     "corporation_no": "4140005002346",
@@ -13573,7 +13574,8 @@
     "計画相談支援"
    ],
    "url": "https://www.kobe-meiwakai.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。"
   },
   {
    "acceptance": {
@@ -14371,7 +14373,7 @@
     "sunday": "09:00-17:00",
     "weekday": "09:00-19:00"
    },
-   "message": "",
+   "message": "長田区にお住まいの障がいのある方が、住み慣れた地域で自立した生活を送れるよう相談を受け付けています。「その人らしい地域生活」を応援することを掲げ、障害福祉サービスのことなどを本人・家族・関係機関から相談できるとしています。",
    "name": "にしだい障害者相談支援センター",
    "official": {
     "corporation_no": "4140005002346",
@@ -14410,7 +14412,8 @@
     "地域移行支援"
    ],
    "url": "https://www.kobe-meiwakai.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。"
   },
   {
    "address": "兵庫県神戸市須磨区大田町7-3-15須磨在宅福祉センター",
@@ -14929,7 +14932,7 @@
     "sunday": "09:00-17:00",
     "weekday": "09:00-19:00"
    },
-   "message": "",
+   "message": "長田区にお住まいの障がいのある方が、住み慣れた地域で自立した生活を送れるよう相談を受け付けています。「その人らしい地域生活」を応援することを掲げ、障害福祉サービスのことなどを本人・家族・関係機関から相談できるとしています。",
    "name": "にしだい障害者相談支援センター",
    "official": {
     "corporation_no": "4140005002346",
@@ -14968,7 +14971,8 @@
     "地域定着支援"
    ],
    "url": "https://www.kobe-meiwakai.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。"
   },
   {
    "address": "兵庫県神戸市須磨区大田町7-3-15須磨在宅福祉センター",
@@ -31126,7 +31130,8 @@
     "wam": true
    },
    "tags": [
-    "施設入所支援"
+    "施設入所支援",
+    "強度行動障害対応"
    ],
    "url": "http://www.kobeseirei.or.jp/publics/index/56/",
    "ward": "須磨区",
@@ -31787,8 +31792,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "障がいがあってもなくても、暮らしたい地域で自分らしく暮らせる当たり前の社会を目指して活動していると紹介しています。ヘルパー派遣では、重度な障がいがあっても住みたい街でその人らしく生活できるよう、本人の思いに寄り添いながら一緒に考え実現していくことを目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "特定非営利活動法人ウィズアス",
    "official": {
     "corporation_no": "1140005003834",
@@ -32175,7 +32180,8 @@
     "wam": false
    },
    "tags": [
-    "短期入所"
+    "短期入所",
+    "強度行動障害対応"
    ],
    "url": "https://www.crayon.or.jp/",
    "ward": "長田区"
@@ -32509,7 +32515,8 @@
     "wam": false
    },
    "tags": [
-    "短期入所"
+    "短期入所",
+    "強度行動障害対応"
    ],
    "url": "https://kusunokikai.org/",
    "ward": "長田区"
@@ -32565,7 +32572,8 @@
     "wam": false
    },
    "tags": [
-    "短期入所"
+    "短期入所",
+    "強度行動障害対応"
    ],
    "url": "https://www.with-kobe.or.jp/zaitaku/",
    "ward": "須磨区"
@@ -32665,7 +32673,8 @@
     "wam": false
    },
    "tags": [
-    "短期入所"
+    "短期入所",
+    "強度行動障害対応"
    ],
    "url": "http://www.3rai.jp",
    "ward": "長田区",
@@ -33345,7 +33354,33 @@
     "就労継続支援Ａ型"
    ],
    "url": "https://gilberto.co.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@002ylljc"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@657xenql"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/@gilberto8680"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/gilberto_works/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/gilberto.co.jp"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/gilberto_0522"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区飛松町3丁目6-14プリネスト須磨201号",
@@ -33657,7 +33692,13 @@
     "生活介護"
    ],
    "url": "https://www.shafuku-ikuseikai.or.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/kobeikuseikai"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区松野通１丁目１０−１２　Ｒｅ−Ｓｍｉｌｅ　１Ｆ",
@@ -33707,7 +33748,21 @@
     "生活介護"
    ],
    "url": "https://npo-withus.org/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/NPO13587084"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/npo_withus/"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UCKCuPJplYfBfELx_FNtuzLQ"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区川西通5丁目101-1",
@@ -33957,7 +34012,13 @@
     "生活介護"
    ],
    "url": "https://kotobanomichi.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kotobano_michi/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区友が丘３丁目１２６番地",
@@ -34557,7 +34618,17 @@
     "生活介護"
    ],
    "url": "https://helpergogo.or.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/helpergogo.net"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/helpergogo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区菅の台5丁目1−1",
@@ -34813,7 +34884,13 @@
     "生活介護"
    ],
    "url": "http://www.ikkoukai.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/3CvXXxPX7"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区飛松町2丁目5-17",
@@ -34863,7 +34940,21 @@
     "生活介護"
    ],
    "url": "https://www.reha-reha.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/therapit0325/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://line.me/R/ti/p/@142hjvbg"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC-z08nzF09yi55gurn7u4LA"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区神楽町5丁目３-14-１",
@@ -35659,7 +35750,29 @@
     "同行援護"
    ],
    "url": "https://happy-osekkai.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/happyrokken"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/rokken.happy.home"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC74wJScOmH9sqh_Pligtdcw"
+    },
+    {
+     "type": "note",
+     "url": "https://note.com/happy_house"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/happy_no_ie_rokken/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区三番町1丁目1番地2−2F",
@@ -35863,8 +35976,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "神戸市長田区の地域密着の訪問介護事業所で、住み慣れた地域や家庭で自立した生活を営めるよう、身体介護や生活援助を中心に寄り添うケアを行っています。高齢者支援だけでなく、障害のある方への居宅介護・移動支援や介護タクシーも提供し、幅広いニーズに応える体制を整えています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ケアセンターベル",
    "official": {
     "corporation_no": "1140001034131",
@@ -36351,8 +36464,8 @@
     "sunday": "00:00-00:00",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「家族のような仲間と一緒に、笑顔を送り合える場所」を目指し、児童支援・就労支援・介護など、子どもから高齢者まで幅広いサポートを提供しています。日常生活で難しいと感じる場面を全力でサポートし、困ったときや少し助けが欲しいときに気軽に相談できる、もうひとつの家族・ホームのような存在を目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "神戸ケアエース",
    "official": {
     "corporation_no": "2140002025104",
@@ -36391,7 +36504,17 @@
     "同行援護"
    ],
    "url": "https://kea-ace.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobekeakea/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/Y3J62xM"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区大橋町4丁目3-5303",
@@ -36635,7 +36758,17 @@
     "同行援護"
    ],
    "url": "https://ult.care/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/p2kJc3D"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/ult.care"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区磯馴町３丁目２−１３コーポラス栄里１階",
@@ -36778,8 +36911,8 @@
     "sunday": "09:00-22:00",
     "holiday": "09:00-22:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "須磨地域で、高齢者や障がいのある方などが安心して自立した生活を送れるよう支援しています。一人ひとりの想いに寄り添い、「あなたらしい楽しい毎日」を大切に、地域とのつながりを重視した温かく丁寧なケアを心がけています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "楽ちん訪問介護ステーション",
    "official": {
     "corporation_no": "3140005021330",
@@ -37571,8 +37704,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "グループホームへの入所が難しい状況の中で、家族の将来を見据えた計画の重要性を挙げ、一人暮らしを含む自立した生活を全面的にサポートすると紹介しています。食事・移乗・排せつの介助や外出の支援を行い、重度訪問介護や医療的ケアに対応した利用者の声も掲載されています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "訪問介護あいびー長田事業所",
    "official": {
     "corporation_no": "5140003019069",
@@ -37611,7 +37744,13 @@
     "同行援護"
    ],
    "url": "https://ivy-care.co.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goudougaisha_ivy/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区白川台6-12-2新森ビル2F",
@@ -37711,7 +37850,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://itayado.hffp-b.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/bQvGHsjN"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区上池田6丁目3-10",
@@ -38167,7 +38312,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://www.suehirokc.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/chatora_tarou/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区花山町2丁目1-39戸建",
@@ -38327,7 +38478,17 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://enjoycreate.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/enjoy_create593"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/enjoy_create593/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区西丸山町二丁目1番13号",
@@ -38483,7 +38644,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://yokayokaclub.atsumaro.co.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/yokayokaclub/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区川西通2丁目4-4",
@@ -38895,7 +39062,29 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://happy-osekkai.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/happyrokken"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/rokken.happy.home"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC74wJScOmH9sqh_Pligtdcw"
+    },
+    {
+     "type": "note",
+     "url": "https://note.com/happy_house"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/happy_no_ie_rokken/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区細田町2丁目1-25　サンナイトビル1階",
@@ -39151,7 +39340,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://www.shafuku-ikuseikai.or.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/kobeikuseikai"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区五番町一丁目５番地の１",
@@ -39613,7 +39808,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://p-tanhouse.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ptanhouse6431/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区東尻池町1丁目３番2号",
@@ -39663,7 +39864,17 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://kea-ace.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobekeakea/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/Y3J62xM"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区久保町７丁目7−18",
@@ -39813,7 +40024,21 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://ippo-kobe.jp/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UCFr41DZeMi3jxiyjUz16aTw"
+    },
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/TeDBr3Z"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobe_ippo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区白川台３丁目６４−１フローラルハイツ１F",
@@ -40169,7 +40394,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://neoshia2525.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/neoshia.2525/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区多井畑南町20-4",
@@ -40730,7 +40961,25 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://nposumamirai.blogspot.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区飛松町４−２−４　アベニューＫ１Ｆ",
@@ -40806,7 +41055,25 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://nposumamirai.blogspot.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/sumamirai"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/sumamirai"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/sumamirai/"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cafe_amico_/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区須磨本町2丁目１−３６",
@@ -40862,7 +41129,17 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://foryou-sashiko.com",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/for_you_suma/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/foryousuma"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区須磨本町2-1-36",
@@ -40883,8 +41160,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "刺し子を使った雑貨づくりに取り組む作業所です。手仕事の品づくりを通じて働く場を提供しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "こはるびより",
    "official": {
     "corporation_no": "9140005005014",
@@ -40918,7 +41195,17 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://foryou-sashiko.com",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/for_you_suma/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/foryousuma"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区妙法寺字地子田1035番2",
@@ -40968,7 +41255,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "https://suma-cosmoservice.jp/service/jobassistance",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/suma.cosmoservice"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区戎町３丁目５−１−４Ｆ",
@@ -41330,7 +41623,13 @@
     "就労継続支援Ｂ型"
    ],
    "url": "http://hyoufuku.main.jp/houjin/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/fukurou.2004/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区重池町２丁目３番１号",
@@ -41770,7 +42069,13 @@
     "居宅介護"
    ],
    "url": "https://solasto-kaigo.com/service/homecare/shinnagata",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://page.line.me/587mjzaj"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区四番町6-2モアベル神戸108",
@@ -41820,7 +42125,25 @@
     "居宅介護"
    ],
    "url": "https://www.careritz.co.jp/station/branch/nagata/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/careritz"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/careritzPR"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC546fhEC3_xo3kFrbV07-Lw"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/careritz_official/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区寺田町1-1-16　フェニックスビル２階",
@@ -41891,8 +42214,8 @@
     "sunday": "00:00-23:59",
     "holiday": "00:00-23:59"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "運営法人の株式会社シーヒューマンは、一人ひとりに寄り添った安心で温もりのあるサポートの提供を掲げています。高品質なサービスを通じて、利用者に必要とされ愛される会社を目指すとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ケアセンターヒバリ",
    "official": {
     "corporation_no": "8120001187346",
@@ -41926,7 +42249,13 @@
     "居宅介護"
    ],
    "url": "https://c-human.co.jp/office/care_hibari",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/chuman.media/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区西落合２丁目２番９号",
@@ -42235,7 +42564,17 @@
     "居宅介護"
    ],
    "url": "https://www.heartkaigo.jp/list",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/heartkaigo"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区前池町ゼフィール板宿102",
@@ -42353,7 +42692,21 @@
     "居宅介護"
    ],
    "url": "https://www.k-nsa.co.jp/institution/camelotnagata/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/kChn4eA"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nsa.co.jp/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/nsa.co.jp"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御蔵通一丁目93　ユニテンコーポⅡ303号",
@@ -42491,8 +42844,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "長田区で最初の特別養護老人ホームとして開設され、地域の人が住み慣れた街で暮らし続けられる街づくりの一環として、相談援助や24時間対応のホームヘルプなど在宅支援の体制を築いてきたと紹介しています。現在は介護保険に加え、障害者総合支援法を活用した訪問介護も提供しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "高齢者ケアセンターながたホームヘルプサービス",
    "official": {
     "corporation_no": "4140005002379",
@@ -42526,7 +42879,13 @@
     "居宅介護"
    ],
    "url": "https://www.kobe-fukuseikai.com/facility/nagata/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobe_fukuseikai/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区池田新町11-19",
@@ -43075,8 +43434,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「共に歩み、共に楽しむ支援」を理念とし、上から目線の支援ではなく、利用者とスタッフがお互いの立場を尊重しながら、その人らしく生きがいのある生活を送れるよう支援しています。居宅介護・重度訪問介護などの障害福祉サービスを提供しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ＫＡＲＵＲＡ",
    "official": {
     "corporation_no": "2140001125210",
@@ -43506,7 +43865,29 @@
     "居宅介護"
    ],
    "url": "https://happy-osekkai.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/happyrokken"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/rokken.happy.home"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC74wJScOmH9sqh_Pligtdcw"
+    },
+    {
+     "type": "note",
+     "url": "https://note.com/happy_house"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/happy_no_ie_rokken/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区三番町1丁目12−2F",
@@ -44167,8 +44548,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "障がいがあってもなくても、暮らしたい地域で自分らしく暮らせる当たり前の社会を目指して活動していると紹介しています。ヘルパー派遣では、重度な障がいがあっても住みたい街でその人らしく生活できるよう、本人の思いに寄り添いながら一緒に考え実現していくことを目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "特定非営利活動法人ウィズアス",
    "official": {
     "corporation_no": "1140005003834",
@@ -44234,8 +44615,8 @@
     "sunday": "00:00-00:00",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "自立生活センター神戸Beすけっとが運営する事業所で、「自立する主役は本人」という考えのもと、障害のある人の自立生活をサポートしています。介助派遣のほか、自立生活プログラムやピアカウンセリング、相談事業などを通じて、仲間とともに力を取り戻す支援を行っています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "サポートステーションＢｅすけっと",
    "official": {
     "corporation_no": "1140005003909",
@@ -44707,8 +45088,8 @@
     "sunday": "00:00-00:00",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「家族のような仲間と一緒に、笑顔を送り合える場所」を目指し、児童支援・就労支援・介護など、子どもから高齢者まで幅広いサポートを提供しています。日常生活で難しいと感じる場面を全力でサポートし、困ったときや少し助けが欲しいときに気軽に相談できる、もうひとつの家族・ホームのような存在を目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "神戸ケアエース",
    "official": {
     "corporation_no": "2140002025104",
@@ -44747,7 +45128,17 @@
     "居宅介護"
    ],
    "url": "https://kea-ace.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobekeakea/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/Y3J62xM"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区大橋町4丁目3-5303",
@@ -45159,7 +45550,17 @@
     "居宅介護"
    ],
    "url": "http://ult.care",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/p2kJc3D"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/ult.care"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区庄山町3丁目1-11　2階　",
@@ -45587,8 +45988,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「冬の暖かな日のように」必要とされる事業所を目指し、利用者の自己選択・自己決定に基づく、より良い生活につながるサービス提供を理念としています。他業種との連携やチームワークを大切にしながら支援を行っています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ヘルパーステーション暖の日",
    "official": {
     "corporation_no": "9140003016046",
@@ -45672,7 +46073,13 @@
     "居宅介護"
    ],
    "url": "https://www.cueu-0222.com",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/cueu0222/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区衣掛町5丁目1番17号",
@@ -45749,8 +46156,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "神戸市須磨区を拠点とする地域密着型の訪問介護で、高齢の方だけでなく障がいのある方にも、身体介護から生活援助まで一人ひとりに寄り添ったサポートを行っていると紹介しています。「より近く、より温かく」をモットーに、利用者と家族の生活を支えるパートナーでありたいとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ボヌール",
    "official": {
     "corporation_no": "9140001070227",
@@ -45911,8 +46318,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "須磨地域で、高齢者や障がいのある方などが安心して自立した生活を送れるよう支援しています。一人ひとりの想いに寄り添い、「あなたらしい楽しい毎日」を大切に、地域とのつながりを重視した温かく丁寧なケアを心がけています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "楽ちん訪問介護ステーション",
    "official": {
     "corporation_no": "3140005021330",
@@ -46536,7 +46943,17 @@
     "居宅介護"
    ],
    "url": "https://helpergogo.or.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/helpergogo.net"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/helpergogo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区多井畑東町４番地の１　ピア東町１０３号室",
@@ -46927,7 +47344,13 @@
     "居宅介護"
    ],
    "url": "https://suma-cosmoservice.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/suma.cosmoservice"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区高倉台４丁目２−５近隣センターＢ棟１０番",
@@ -47659,8 +48082,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "社会福祉法人神港園は、「自分がしてほしいと思うことを人にしてさしあげる」という黄金律を理念の原点に掲げています。その人らしさを尊重する個別の支援・介護により、いつでも安心できる暮らしの実現を目指すとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "神港園ホームヘルプ白川",
    "official": {
     "corporation_no": "7140005002351",
@@ -47694,7 +48117,17 @@
     "居宅介護"
    ],
    "url": "https://www.shinkouen.or.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/shinkoen_kobe/"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/shinkoen_kobe"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区一番町５丁目１−１グランメゾンMIKURA１階B号室",
@@ -47771,8 +48204,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "グループホームへの入所が難しい状況の中で、家族の将来を見据えた計画の重要性を挙げ、一人暮らしを含む自立した生活を全面的にサポートすると紹介しています。食事・移乗・排せつの介助や外出の支援を行い、重度訪問介護や医療的ケアに対応した利用者の声も掲載されています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "訪問介護あいびー神戸事業所",
    "official": {
     "corporation_no": "5140003019069",
@@ -47806,7 +48239,13 @@
     "居宅介護"
    ],
    "url": "https://ivy-care.co.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goudougaisha_ivy/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区大橋町10丁目1番9号302",
@@ -47827,8 +48266,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "グループホームへの入所が難しい状況の中で、家族の将来を見据えた計画の重要性を挙げ、一人暮らしを含む自立した生活を全面的にサポートすると紹介しています。食事・移乗・排せつの介助や外出の支援を行い、重度訪問介護や医療的ケアに対応した利用者の声も掲載されています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "訪問介護あいびー長田事業所",
    "official": {
     "corporation_no": "5140003019069",
@@ -47867,7 +48306,13 @@
     "居宅介護"
    ],
    "url": "https://ivy-care.co.jp",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goudougaisha_ivy/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区大黒町３丁目１−４ハイツ板宿１Ｆ",
@@ -48355,7 +48800,13 @@
     "重度訪問介護"
    ],
    "url": "https://solasto-kaigo.com/service/homecare/shinnagata",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://page.line.me/587mjzaj"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区雲雀ケ丘３丁目８−２３",
@@ -48376,8 +48827,8 @@
     "sunday": "00:00-23:59",
     "holiday": "00:00-23:59"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "運営法人の株式会社シーヒューマンは、一人ひとりに寄り添った安心で温もりのあるサポートの提供を掲げています。高品質なサービスを通じて、利用者に必要とされ愛される会社を目指すとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ケアセンターヒバリ",
    "official": {
     "corporation_no": "8120001187346",
@@ -48411,7 +48862,13 @@
     "重度訪問介護"
    ],
    "url": "https://c-human.co.jp/office/care_hibari",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/chuman.media/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区西落合２丁目２番９号",
@@ -48720,7 +49177,17 @@
     "重度訪問介護"
    ],
    "url": "https://www.heartkaigo.jp/list",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/heartkaigo"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/heartkaigo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区前池町2丁目1-12　ゼフィール板宿102",
@@ -48838,7 +49305,21 @@
     "重度訪問介護"
    ],
    "url": "https://www.k-nsa.co.jp/institution/camelotnagata/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/kChn4eA"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/nsa.co.jp/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/nsa.co.jp"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区御蔵通一丁目93　ユニテンコーポⅡ303号",
@@ -48976,8 +49457,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "長田区で最初の特別養護老人ホームとして開設され、地域の人が住み慣れた街で暮らし続けられる街づくりの一環として、相談援助や24時間対応のホームヘルプなど在宅支援の体制を築いてきたと紹介しています。現在は介護保険に加え、障害者総合支援法を活用した訪問介護も提供しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "高齢者ケアセンターながたホームヘルプサービス",
    "official": {
     "corporation_no": "4140005002379",
@@ -49011,7 +49492,13 @@
     "重度訪問介護"
    ],
    "url": "https://www.kobe-fukuseikai.com/facility/nagata/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobe_fukuseikai/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区菅の台１丁目３番６２号",
@@ -49510,8 +49997,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「共に歩み、共に楽しむ支援」を理念とし、上から目線の支援ではなく、利用者とスタッフがお互いの立場を尊重しながら、その人らしく生きがいのある生活を送れるよう支援しています。居宅介護・重度訪問介護などの障害福祉サービスを提供しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ＫＡＲＵＲＡ",
    "official": {
     "corporation_no": "2140001125210",
@@ -49835,7 +50322,29 @@
     "重度訪問介護"
    ],
    "url": "https://happy-osekkai.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "X",
+     "url": "https://x.com/happyrokken"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/rokken.happy.home"
+    },
+    {
+     "type": "YouTube",
+     "url": "https://www.youtube.com/channel/UC74wJScOmH9sqh_Pligtdcw"
+    },
+    {
+     "type": "note",
+     "url": "https://note.com/happy_house"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/happy_no_ie_rokken/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区三番町1丁目1-2-2Ｆ",
@@ -50039,8 +50548,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "神戸市長田区の地域密着の訪問介護事業所で、住み慣れた地域や家庭で自立した生活を営めるよう、身体介護や生活援助を中心に寄り添うケアを行っています。高齢者支援だけでなく、障害のある方への居宅介護・移動支援や介護タクシーも提供し、幅広いニーズに応える体制を整えています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ケアセンターベル",
    "official": {
     "corporation_no": "1140001034131",
@@ -50390,8 +50899,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "障がいがあってもなくても、暮らしたい地域で自分らしく暮らせる当たり前の社会を目指して活動していると紹介しています。ヘルパー派遣では、重度な障がいがあっても住みたい街でその人らしく生活できるよう、本人の思いに寄り添いながら一緒に考え実現していくことを目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "特定非営利活動法人ウィズアス",
    "official": {
     "corporation_no": "1140005003834",
@@ -50457,8 +50966,8 @@
     "sunday": "00:00-00:00",
     "holiday": "00:00-00:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "自立生活センター神戸Beすけっとが運営する事業所で、「自立する主役は本人」という考えのもと、障害のある人の自立生活をサポートしています。介助派遣のほか、自立生活プログラムやピアカウンセリング、相談事業などを通じて、仲間とともに力を取り戻す支援を行っています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "サポートステーションＢｅすけっと",
    "official": {
     "corporation_no": "1140005003909",
@@ -50874,8 +51383,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "「家族のような仲間と一緒に、笑顔を送り合える場所」を目指し、児童支援・就労支援・介護など、子どもから高齢者まで幅広いサポートを提供しています。日常生活で難しいと感じる場面を全力でサポートし、困ったときや少し助けが欲しいときに気軽に相談できる、もうひとつの家族・ホームのような存在を目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "神戸ケアエース",
    "official": {
     "corporation_no": "2140002025104",
@@ -50914,7 +51423,17 @@
     "重度訪問介護"
    ],
    "url": "https://kea-ace.com/",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/kobekeakea/"
+    },
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/Y3J62xM"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区大橋町4丁目3-5303",
@@ -51270,7 +51789,17 @@
     "重度訪問介護"
    ],
    "url": "http://ult.care",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "LINE",
+     "url": "https://lin.ee/p2kJc3D"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/ult.care"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区庄山町3丁目1-11　2階　",
@@ -51861,8 +52390,8 @@
     "sunday": "09:00-22:00",
     "holiday": "09:00-22:00"
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "須磨地域で、高齢者や障がいのある方などが安心して自立した生活を送れるよう支援しています。一人ひとりの想いに寄り添い、「あなたらしい楽しい毎日」を大切に、地域とのつながりを重視した温かく丁寧なケアを心がけています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "楽ちん訪問介護ステーション",
    "official": {
     "corporation_no": "3140005021330",
@@ -52395,8 +52924,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "重い障がいのある方とそのご家族が安心して暮らせる地域社会を目指し、マンツーマンで利用者一人ひとりに寄り添った支援を行っています。生活のあらゆる場面を支えるサービスを展開し、「GOGOがいてくれて良かった」と感じてもらえる存在を目指しています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "特定非営利活動法人ヘルパーＧＯＧＯ",
    "official": {
     "corporation_no": "5140005004390",
@@ -52430,7 +52959,17 @@
     "重度訪問介護"
    ],
    "url": "https://helpergogo.or.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/helpergogo.net"
+    },
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/helpergogo/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区多井畑東町４番地の１　ピア東町１０３号室",
@@ -52771,7 +53310,13 @@
     "重度訪問介護"
    ],
    "url": "https://suma-cosmoservice.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/suma.cosmoservice"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区高倉台４丁目２−５近隣センターＢ棟１０番",
@@ -53443,8 +53988,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "社会福祉法人神港園は、「自分がしてほしいと思うことを人にしてさしあげる」という黄金律を理念の原点に掲げています。その人らしさを尊重する個別の支援・介護により、いつでも安心できる暮らしの実現を目指すとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "神港園ホームヘルプ白川",
    "official": {
     "corporation_no": "7140005002351",
@@ -53478,7 +54023,17 @@
     "重度訪問介護"
    ],
    "url": "https://www.shinkouen.or.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/shinkoen_kobe/"
+    },
+    {
+     "type": "X",
+     "url": "https://x.com/shinkoen_kobe"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区一番町５丁目１−１グランメゾンMIKURA１階B号室",
@@ -53555,8 +54110,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "グループホームへの入所が難しい状況の中で、家族の将来を見据えた計画の重要性を挙げ、一人暮らしを含む自立した生活を全面的にサポートすると紹介しています。食事・移乗・排せつの介助や外出の支援を行い、重度訪問介護や医療的ケアに対応した利用者の声も掲載されています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "訪問介護あいびー神戸事業所",
    "official": {
     "corporation_no": "5140003019069",
@@ -53590,7 +54145,13 @@
     "重度訪問介護"
    ],
    "url": "https://ivy-care.co.jp/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goudougaisha_ivy/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市長田区大橋町10丁目1番9号302",
@@ -53611,8 +54172,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "グループホームへの入所が難しい状況の中で、家族の将来を見据えた計画の重要性を挙げ、一人暮らしを含む自立した生活を全面的にサポートすると紹介しています。食事・移乗・排せつの介助や外出の支援を行い、重度訪問介護や医療的ケアに対応した利用者の声も掲載されています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "訪問介護あいびー長田事業所",
    "official": {
     "corporation_no": "5140003019069",
@@ -53651,7 +54212,13 @@
     "重度訪問介護"
    ],
    "url": "https://ivy-care.co.jp",
-   "ward": "長田区"
+   "ward": "長田区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/goudougaisha_ivy/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区大黒町３丁目１−４ハイツ板宿１Ｆ",
@@ -54069,8 +54636,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "下町にある小さな事業所として、人と人との絆を大切にし、介護を通じて日々の生活の中で生きがいや楽しみを見つけるお手伝いを考えていると紹介しています。小規模制のため、相談しながらきめ細かいサービスを提供できるとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "ヘルパー・カンパニー",
    "official": {
     "corporation_no": "",
@@ -54349,8 +54916,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "運営法人の合同会社QOLIVELYは、「生活の質（QOL）」と「元気・活発（Lively）」を名に込め、最高のサービスの提供を掲げています。活気のあるスタッフが利用者に寄り添い、生活の質の向上を支えるとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "居宅介護事業所れれもん",
    "official": {
     "corporation_no": "",
@@ -54405,8 +54972,8 @@
     "sunday": "",
     "holiday": ""
    },
-   "message": "",
-   "message_source_note": "",
+   "message": "運営法人の合同会社QOLIVELYは、「生活の質（QOL）」と「元気・活発（Lively）」を名に込め、最高のサービスの提供を掲げています。活気のあるスタッフが利用者に寄り添い、生活の質の向上を支えるとしています。",
+   "message_source_note": "※このコメントは、事業所の公式ホームページの掲載内容をもとに作成したものです（調査日2026-12-13）。",
    "name": "居宅介護事業所れれもん",
    "official": {
     "corporation_no": "",
@@ -55167,7 +55734,13 @@
     "居宅介護"
    ],
    "url": "https://ruolo-kobe.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ruolo.kobe/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区菊池町１丁目２-５　石津ビル４階",
@@ -55223,7 +55796,13 @@
     "重度訪問介護"
    ],
    "url": "https://ruolo-kobe.com/",
-   "ward": "須磨区"
+   "ward": "須磨区",
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/ruolo.kobe/"
+    }
+   ]
   },
   {
    "address": "兵庫県神戸市須磨区車字古川1325-1、フルール妙法寺101",
