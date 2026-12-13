@@ -142,6 +142,13 @@ function getConditionTags(f) {
   const satHours = String((f.hours || {}).saturday || "").trim();
   const satOpenDay = (qi.open_days || []).some((d) => String(d).includes("土"));
   if (satHours || satOpenDay || tags.has("土日祝開所")) out.push("土曜開所");
+  // 日曜開所・土日祝開所：利用時間から判定（「00:00-00:00」は開所とみなさない）
+  const realTime = (v) => { const s = String(v || "").trim(); return !!s && s !== "00:00-00:00"; };
+  const sunHours = realTime((f.hours || {}).sunday);
+  const sunOpenDay = (qi.open_days || []).some((d) => String(d).includes("日"));
+  const allThree = realTime((f.hours || {}).saturday) && realTime((f.hours || {}).sunday) && realTime((f.hours || {}).holiday);
+  if (allThree && !out.includes("土日祝開所")) out.push("土日祝開所");
+  if (sunHours || sunOpenDay || tags.has("土日祝開所") || allThree) out.push("日曜開所");
   return out;
 }
 
@@ -361,7 +368,7 @@ const SERVICE_GROUPS = [
 const TAG_GROUPS = [
   { title: "ニーズ・医療", tags: ["医療的ケア", "重症心身障害", "重度障害者支援", "強度行動障害対応", "医療的ケア児等コーディネーター配置"] },
   { title: "対象・障害種別", tags: ["身体障害", "知的障害", "精神障害", "発達障害", "障害児", "難病", "聴覚障害", "視覚障害", "肢体不自由", "病弱", "情緒障害", "言語障害", "ひきこもり"] },
-  { title: "利用条件", tags: ["送迎あり", "車いす対応", "土日祝開所", "予約制", "15歳以上", "夜間支援あり"] },
+  { title: "利用条件", tags: ["送迎あり", "車いす対応", "土日祝開所", "日曜開所", "予約制", "15歳以上", "夜間支援あり"] },
   { title: "専門職", tags: [] },
   { title: "療育・支援内容", tags: ["学習支援", "運動療育", "個別療育", "感覚統合", "音楽療法", "SST", "言語支援", "プログラミング", "少人数", "入浴支援", "療育支援"] },
   { title: "相談・手続き", tags: ["発達相談", "子育て相談", "保育相談", "手帳申請", "手当申請", "受給者証", "利用相談", "就学相談", "教育相談", "療育手帳判定", "施設入所相談", "児童相談所", "すこやか保育", "電話相談", "不登校", "いじめ"] },
