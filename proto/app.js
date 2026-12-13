@@ -310,7 +310,7 @@ function fillIntro() {
       el.textContent = String(value);
     });
   };
-  setCount("data-count-wam", state.facilities.filter((f) => f.official && f.official.wam_url).length);
+  setCount("data-count-wam", state.facilities.filter((f) => f.category !== "公的機関・窓口" && f.official && f.official.wam_url).length);
   setCount("data-count-email", state.facilities.filter((f) => f.email).length);
   setCount("data-count-sns", state.facilities.filter((f) => Array.isArray(f.sns) && f.sns.length).length);
   setCount("data-count-message", state.facilities.filter((f) => (f.message || "").trim()).length);
@@ -869,11 +869,16 @@ function openDetailModal(f) {
       }
       ${f.url ? `<dt>ホームページ</dt><dd>${(Array.isArray(f.url) ? f.url : [f.url]).map((u) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)}</a>`).join("<br>")}</dd>` : ""}
       ${Array.isArray(f.sns) && f.sns.length > 0 ? `<dt>SNS</dt><dd>${f.sns.map((s) => s.url ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.type)}</a>` : `${escapeHtml(s.type)}（${escapeHtml(s.label || "")}）`).join(" / ")}</dd>` : ""}
-      <dt>WAM情報</dt><dd>${
-        official.wam_url
-          ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
-          : "掲載なし"
-      }</dd>
+      ${f.category === "公的機関・窓口"
+        ? (official.wam_url
+            ? `<dt>自治体ホームページ</dt><dd><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">自治体ホームページを開く</a></dd>`
+            : "")
+        : `<dt>WAM情報</dt><dd>${
+            official.wam_url
+              ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
+              : "掲載なし"
+          }</dd>`
+      }
     </dl>
   `;
 
