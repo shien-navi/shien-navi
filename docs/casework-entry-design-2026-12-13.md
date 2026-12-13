@@ -170,3 +170,8 @@
 - 神戸市HP「生活にお困りの方への相談窓口」（くらし支援窓口）— https://www.city.kobe.lg.jp/a38463/kenko/chiikifukushi/sekatsukonkyusha/gaiyou.html
 - 神戸市HP「障害福祉サービス等事業者・障害者福祉施設等一覧」— https://www.city.kobe.lg.jp/a97737/jigyousyaitiran.html
 - 神戸市須磨区HP「保育施設や幼稚園への入園」（須磨区内保育所・認定こども園・地域型保育一覧PDF）— http://www.city.kobe.lg.jp/i06706/kuyakusho/sumaku/kosodate/hoikuen.html
+
+---
+
+## 追記（2026-12-13）：§4の判断7件はすべて決定済み
+確定内容は `docs/casework-entry-decisions-2026-12-13.md` の「決定事項」に集約した。実装の順序は、データ側（くらし支援窓口の追加／相談カテゴリの他区展開／居宅介護支援・訪問看護の取り込み準備）→画面側（案内は毎回表示＋入口10区分＋全域対象32件の常時表示＋自区のみ初期表示で隣接区は広げる）。
