@@ -8713,10 +8713,10 @@
     "lng": 135.131715
    },
    "hours": {
-    "holiday": "",
-    "saturday": "",
-    "sunday": "",
-    "weekday": ""
+    "weekday": "09:00-19:00",
+    "saturday": "09:00-17:00",
+    "sunday": "09:00-17:00",
+    "holiday": "09:00-17:00"
    },
    "message": "社会福祉法人神戸市社会福祉協議会が運営する、須磨区障害者地域生活支援拠点の相談支援事業所。障がいのある方やその家族の、日常生活の困りごとや仕事、制度のことなど、生活に関するさまざまな相談に応じている。",
    "message_source": "",
@@ -8730,7 +8730,7 @@
    "quick_info": {
     "staff": "相談支援専門員・社会福祉士・介護福祉士・医療的ケア児等コーディネーター養成研修受講者",
     "transport": "",
-    "wheelchair": ""
+    "wheelchair": "あり"
    },
    "related_services": [
     {
@@ -13614,7 +13614,7 @@
    "quick_info": {
     "staff": "",
     "transport": "",
-    "wheelchair": ""
+    "wheelchair": "あり"
    },
    "related_services": [
     {
@@ -14446,7 +14446,7 @@
    "quick_info": {
     "staff": "",
     "transport": "",
-    "wheelchair": ""
+    "wheelchair": "あり"
    },
    "related_services": [
     {
@@ -15005,7 +15005,7 @@
    "quick_info": {
     "staff": "",
     "transport": "",
-    "wheelchair": ""
+    "wheelchair": "あり"
    },
    "related_services": [
     {
