@@ -279,7 +279,7 @@
    "quick_info": {
     "staff": "医師・看護師・保育士・児童指導員",
     "transport": "なし",
-    "wheelchair": "なし"
+    "wheelchair": "あり"
    },
    "related_services": [
     {
@@ -343,7 +343,7 @@
    "quick_info": {
     "staff": "医師・看護師・保育士・児童指導員",
     "transport": "なし",
-    "wheelchair": "なし"
+    "wheelchair": "あり"
    },
    "related_services": [
     {
@@ -407,7 +407,7 @@
    "quick_info": {
     "staff": "医師・看護師・保育士・児童指導員",
     "transport": "なし",
-    "wheelchair": "なし"
+    "wheelchair": "あり"
    },
    "related_services": [
     {
