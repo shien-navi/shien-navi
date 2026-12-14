@@ -43619,6 +43619,11 @@
      "name": "愛和ケアサービス",
      "resource_id": "12810601654_12",
      "service_type": "重度訪問介護"
+    },
+    {
+     "name": "愛和ケアサービス",
+     "resource_id": "22870603269_K43",
+     "service_type": "居宅介護支援"
     }
    ],
    "resource_id": "12810601654_11",
@@ -50315,6 +50320,11 @@
      "name": "愛和ケアサービス",
      "resource_id": "12810601654_11",
      "service_type": "居宅介護"
+    },
+    {
+     "name": "愛和ケアサービス",
+     "resource_id": "22870603269_K43",
+     "service_type": "居宅介護支援"
     }
    ],
    "resource_id": "12810601654_12",
@@ -87836,7 +87846,18 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "愛和ケアサービス",
+     "resource_id": "12810601654_11",
+     "service_type": "居宅介護"
+    },
+    {
+     "name": "愛和ケアサービス",
+     "resource_id": "12810601654_12",
+     "service_type": "重度訪問介護"
+    }
+   ],
    "official": {},
    "sns": [],
    "source_flags": {
