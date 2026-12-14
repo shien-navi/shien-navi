@@ -9129,6 +9129,11 @@
      "name": "相談支援事業所　ホーリー須磨",
      "resource_id": "2830700080_52",
      "service_type": "計画相談支援"
+    },
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
     }
    ],
    "resource_id": "2870700081_soudan",
@@ -13435,6 +13440,11 @@
      "name": "相談支援事業所　ホーリー須磨",
      "resource_id": "2870700081_soudan",
      "service_type": "障害児相談支援"
+    },
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
     }
    ],
    "resource_id": "2830700080_52",
@@ -17778,7 +17788,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
+    }
+   ],
    "resource_id": "2820700041_33",
    "resource_type": "facility",
    "service_type": "共同生活援助",
@@ -32840,6 +32856,11 @@
      "name": "ホーリーステイ",
      "resource_id": "2810700720_22",
      "service_type": "生活介護"
+    },
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
     }
    ],
    "resource_id": "2810700720_24",
@@ -34820,6 +34841,11 @@
      "name": "ホーリーステイ",
      "resource_id": "2810700720_24",
      "service_type": "短期入所"
+    },
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
     }
    ],
    "resource_id": "2810700720_22",
@@ -34871,7 +34897,13 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
+    }
+   ],
    "resource_id": "2810701116_22",
    "resource_type": "facility",
    "service_type": "生活介護",
@@ -47306,6 +47338,11 @@
      "name": "ステーションしんじゅ",
      "resource_id": "2810700746_12",
      "service_type": "重度訪問介護"
+    },
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
     }
    ],
    "resource_id": "2810700746_11",
@@ -53368,6 +53405,11 @@
      "name": "ステーションしんじゅ",
      "resource_id": "2810700746_11",
      "service_type": "居宅介護"
+    },
+    {
+     "name": "社会福祉法人しんじゅ",
+     "resource_id": "org2-529",
+     "service_type": "相談（公的機関）"
     }
    ],
    "resource_id": "2810700746_12",
@@ -57342,7 +57384,48 @@
     "transport": "",
     "wheelchair": ""
    },
-   "related_services": [],
+   "related_services": [
+    {
+     "name": "相談支援事業所　ホーリー須磨",
+     "resource_id": "2870700081_soudan",
+     "service_type": "障害児相談支援"
+    },
+    {
+     "name": "相談支援事業所　ホーリー須磨",
+     "resource_id": "2830700080_52",
+     "service_type": "計画相談支援"
+    },
+    {
+     "name": "ホーリーハウス",
+     "resource_id": "2820700041_33",
+     "service_type": "共同生活援助"
+    },
+    {
+     "name": "ホーリーステイ",
+     "resource_id": "2810700720_24",
+     "service_type": "短期入所"
+    },
+    {
+     "name": "ホーリーツリー西部",
+     "resource_id": "2810700720_22",
+     "service_type": "生活介護"
+    },
+    {
+     "name": "ホーリー離宮",
+     "resource_id": "2810701116_22",
+     "service_type": "生活介護"
+    },
+    {
+     "name": "ステーションしんじゅ",
+     "resource_id": "2810700746_11",
+     "service_type": "居宅介護"
+    },
+    {
+     "name": "ステーションしんじゅ",
+     "resource_id": "2810700746_12",
+     "service_type": "重度訪問介護"
+    }
+   ],
    "resource_id": "org2-529",
    "resource_type": "organization",
    "service_type": "相談（公的機関）",
