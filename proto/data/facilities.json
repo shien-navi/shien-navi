@@ -10582,7 +10582,7 @@
     "wam_no": "",
     "wam_url": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/madoguchiannai/madoguchi/kumado.html"
    },
-   "phone": "078-793-1212",
+   "phone": "078-793-1806",
    "quick_info": {
     "staff": "",
     "transport": "",
@@ -10695,7 +10695,7 @@
     "wam_no": "",
     "wam_url": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/madoguchiannai/madoguchi/kumado.html"
    },
-   "phone": "078-793-1212",
+   "phone": "078-793-1806",
    "quick_info": {
     "staff": "",
     "transport": "",
@@ -12538,7 +12538,7 @@
     "wam_no": "",
     "wam_url": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/madoguchiannai/madoguchi/kumado.html"
    },
-   "phone": "078-793-1212",
+   "phone": "078-793-1806",
    "quick_info": {
     "staff": "",
     "transport": "",
@@ -20820,7 +20820,7 @@
     "wam_no": "",
     "wam_url": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/madoguchiannai/madoguchi/kumado.html"
    },
-   "phone": "078-793-1212",
+   "phone": "078-793-1806",
    "quick_info": {
     "staff": "",
     "transport": "",
@@ -57253,6 +57253,224 @@
    ],
    "url": "",
    "ward": "西区"
+  },
+  {
+   "address": "兵庫県神戸市長田区御蔵通4-205-2 育成会会館内",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "078-515-5244",
+   "geo": {
+    "lat": 34.6649547,
+    "lng": 135.1543347,
+    "source": "geocode"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "知的障害のある人の家族会（親の会）。昭和32年に「神戸市手をつなぐ親の会」として結成され、市内各支部で研修・交流・地域啓発を行うほか、本人活動の支援や相談支援事業所「つなぐ」などの事業を行っています。",
+   "message_source_note": "※この情報は一般社団法人神戸市手をつなぐ育成会の公式ホームページをもとにしています。",
+   "name": "一般社団法人神戸市手をつなぐ育成会",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": ""
+   },
+   "phone": "078-515-5242",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-528",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "official-site-2026",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "家族会",
+    "知的障害"
+   ],
+   "url": "https://www.kobe-ikuseikai.or.jp/",
+   "ward": "長田区"
+  },
+  {
+   "address": "兵庫県神戸市須磨区須磨本町1丁目1-6",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "",
+   "facility_no": "",
+   "fax": "078-739-5335",
+   "geo": {
+    "lat": 34.643917,
+    "lng": 135.118134,
+    "source": "gsi"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "昭和47年に障害のある人の保護者・卒業生・教員らが創設した任意団体「神樹の会」を前身とする社会福祉法人。生活介護・共同生活援助・短期入所・相談支援などを神戸市内3拠点（ホーリーツリー東部・西部・離宮）で運営しています。※神樹の会自体は法人化により現存しません。",
+   "message_source_note": "※この情報は社会福祉法人しんじゅの公式ホームページをもとにしています。",
+   "name": "社会福祉法人しんじゅ",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": ""
+   },
+   "phone": "078-739-5350",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-529",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "official-site-2026",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）"
+   ],
+   "url": "https://www.shinjyu.or.jp",
+   "ward": "須磨区"
+  },
+  {
+   "address": "兵庫県神戸市中央区橘通3丁目4番1号 神戸市立総合福祉センター内",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "npo.kobedeaf@gmail.com",
+   "facility_no": "",
+   "fax": "078-371-3052",
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149,
+    "source": "gsi"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "神戸市に住む聴覚障害者の当事者団体（1921年設立）。聴覚障害者の社会参加と福祉・文化の向上を目的に、手話通訳者・要約筆記者の派遣、手話講座、交流事業などを行っています。",
+   "message_source_note": "※この情報は特定非営利活動法人神戸ろうあ協会の公式ホームページをもとにしています。",
+   "name": "特定非営利活動法人神戸ろうあ協会",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": ""
+   },
+   "phone": "078-371-3071",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-530",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "official-site-2026",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "当事者団体",
+    "聴覚障害"
+   ],
+   "url": "https://deafkobe-hp.normanet.ne.jp/",
+   "ward": "中央区"
+  },
+  {
+   "address": "兵庫県神戸市中央区橘通3丁目4-1 神戸市立総合福祉センター4階",
+   "capacity": null,
+   "category": "公的機関・窓口",
+   "closed_days": "",
+   "email": "shinkaren@juno.ocn.ne.jp",
+   "facility_no": "",
+   "fax": "078-382-0105",
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149,
+    "source": "gsi"
+   },
+   "hours": {
+    "holiday": "",
+    "saturday": "",
+    "sunday": "",
+    "weekday": ""
+   },
+   "message": "神戸市内で活動する精神障害者家族会の連合体。講演会や機関紙「神家連詩」の発行のほか、家族による電話相談（相談専用078-954-5012、金曜日）を行っています。各区の地域家族会への案内もできます。",
+   "message_source_note": "※この情報は神戸市ホームページ「家族支援情報」と特定非営利活動法人神戸市精神障がい者家族会連合会の公式ホームページをもとにしています。",
+   "name": "特定非営利活動法人神戸市精神障がい者家族会連合会",
+   "official": {
+    "corporation_no": "",
+    "wam_no": "",
+    "wam_url": ""
+   },
+   "phone": "078-382-0105",
+   "quick_info": {
+    "staff": "",
+    "transport": "",
+    "wheelchair": ""
+   },
+   "related_services": [],
+   "resource_id": "org2-531",
+   "resource_type": "organization",
+   "service_type": "相談（公的機関）",
+   "services": [
+    "相談（公的機関）"
+   ],
+   "sns": [],
+   "source_flags": {
+    "manual_survey": false,
+    "source": "city-kobe-2026",
+    "status": "active",
+    "wam": false
+   },
+   "tags": [
+    "相談（公的機関）",
+    "家族会",
+    "精神障害"
+   ],
+   "url": "https://www.shinkaren.com",
+   "ward": "中央区"
   }
  ]
 }
