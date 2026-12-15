@@ -19465,7 +19465,7 @@
    "ward": "垂水区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区磯上通3-1-32 こうべ市民福祉交流センター",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -19473,9 +19473,9 @@
    "facility_no": "",
    "fax": "078-200-5329",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.692993,
+    "lng": 135.201996,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -19517,7 +19517,7 @@
     "権利擁護"
    ],
    "url": "https://www.with-kobe.or.jp/kouken/",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市灘区岸地通1-1-1 灘区民ホール2階",
@@ -19970,7 +19970,7 @@
    "ward": "中央区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区三宮町1丁目9 センタープラザ西館",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -19978,9 +19978,9 @@
    "facility_no": "",
    "fax": "078-322-1876",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.691673,
+    "lng": 135.192444,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20021,10 +20021,10 @@
     "難病"
    ],
    "url": "https://kobe-nanbyo.com/",
-   "ward": ""
+   "ward": "中央区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区楠町7-5-2 神戸大学医学部附属病院内",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20032,9 +20032,9 @@
    "facility_no": "",
    "fax": "078-382-6601",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.685452,
+    "lng": 135.171051,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20075,10 +20075,10 @@
     "難病"
    ],
    "url": "https://www.hosp.kobe-u.ac.jp/knanbyo/",
-   "ward": ""
+   "ward": "中央区"
   },
   {
-   "address": "",
+   "address": "兵庫県尼崎市東難波町二丁目17番77号",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20086,9 +20086,9 @@
    "facility_no": "",
    "fax": "06-6480-7731",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.730434,
+    "lng": 135.412354,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20129,10 +20129,10 @@
     "難病"
    ],
    "url": "https://www.agmc.hyogo.jp/nanbyo/about.html",
-   "ward": ""
+   "ward": "尼崎市"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市西区曙町1070",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20140,9 +20140,9 @@
    "facility_no": "",
    "fax": "",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.670815,
+    "lng": 134.976166,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20183,7 +20183,7 @@
     "高次脳機能障害"
    ],
    "url": "https://www.hwc.or.jp/rihacenter/koujinoukinou/",
-   "ward": ""
+   "ward": "西区"
   },
   {
    "address": "",
@@ -20242,7 +20242,7 @@
    "ward": ""
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区加納町6-5-1",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20250,9 +20250,9 @@
    "facility_no": "",
    "fax": "078-322-6044",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.69009,
+    "lng": 135.195206,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20294,7 +20294,7 @@
     "合理的配慮"
    ],
    "url": "",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市中央区坂口通2-1-1 兵庫県福祉センター内",
@@ -20586,7 +20586,7 @@
    "ward": "中央区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区脇浜海岸通1-3-2",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20594,9 +20594,9 @@
    "facility_no": "",
    "fax": "",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.696205,
+    "lng": 135.212784,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20638,7 +20638,7 @@
     "専門相談"
    ],
    "url": "",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市東灘区本山南町8丁目3-4",
@@ -20867,7 +20867,7 @@
    "ward": "須磨区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区浜辺通5-1-14 神戸商工貿易センタービル11階",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -20875,9 +20875,9 @@
    "facility_no": "",
    "fax": "078-271-7603",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.688068,
+    "lng": 135.199326,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -20919,7 +20919,7 @@
     "介護料"
    ],
    "url": "https://www.nasva.go.jp/gaiyou/access/osaka_03.html",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市中央区下山手通5-10-1 兵庫県庁内",
@@ -21585,7 +21585,7 @@
    "ward": "東灘区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区磯上通3丁目1-32 こうべ市民福祉交流センター4階",
    "capacity": null,
    "category": "その他",
    "closed_days": "",
@@ -21593,9 +21593,9 @@
    "facility_no": "",
    "fax": "078-271-5367",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.692863,
+    "lng": 135.201492,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -21636,7 +21636,7 @@
     "障害者スポーツ"
    ],
    "url": "https://kobesad.jp",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市西区曙町1070",
@@ -21924,7 +21924,7 @@
    "ward": "長田区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市北区しあわせの村1番18号",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -21932,9 +21932,9 @@
    "facility_no": "",
    "fax": "078-743-8326",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.709728,
+    "lng": 135.107468,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -21976,7 +21976,7 @@
     "助成制度"
    ],
    "url": "http://www.kzc.jp",
-   "ward": ""
+   "ward": "北区"
   },
   {
    "address": "兵庫県神戸市中央区磯上通3-1-32 こうべ市民福祉交流センター内",
@@ -22090,7 +22090,7 @@
    "ward": "中央区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市兵庫区水木通2丁目1番9号 中山記念会館",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -22098,9 +22098,9 @@
    "facility_no": "",
    "fax": "078-579-7603",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.675423,
+    "lng": 135.167496,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -22142,10 +22142,10 @@
     "通訳・介助員派遣"
    ],
    "url": "https://hyogo-db.com/",
-   "ward": ""
+   "ward": "兵庫区"
   },
   {
-   "address": "",
+   "address": "兵庫県淡路市志筑7番4 関西総合リハビリテーション専門学校言語聴覚学科",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -22153,9 +22153,9 @@
    "facility_no": "",
    "fax": "078-793-5070",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.434189,
+    "lng": 134.899994,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -22197,10 +22197,10 @@
     "意思疎通支援"
    ],
    "url": "https://sthyogo.com/",
-   "ward": ""
+   "ward": "淡路市"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区橘通3丁目4-1 神戸市立総合福祉センター",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -22208,9 +22208,9 @@
    "facility_no": "",
    "fax": "078-335-8509",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.681423,
+    "lng": 135.174149,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -22252,7 +22252,7 @@
     "リフト付福祉バス"
    ],
    "url": "https://kobe-jyushin.com/",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市中央区脇浜海岸通1-4-5",
@@ -22366,7 +22366,7 @@
    "ward": "兵庫区"
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区橘通3-4-1 神戸市立総合福祉センター",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -22374,9 +22374,9 @@
    "facility_no": "",
    "fax": "",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.681423,
+    "lng": 135.174149,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -22418,7 +22418,7 @@
     "当事者団体"
    ],
    "url": "https://kobe-sisikyo.eek.jp/",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市中央区坂口通2-1-1 兵庫県福祉センター2階",
@@ -22533,7 +22533,7 @@
    "ward": ""
   },
   {
-   "address": "",
+   "address": "兵庫県神戸市中央区楠町5丁目4-8 宮野医療器株式会社本社ビル2F",
    "capacity": null,
    "category": "公的機関・窓口",
    "closed_days": "",
@@ -22541,9 +22541,9 @@
    "facility_no": "",
    "fax": "",
    "geo": {
-    "lat": null,
-    "lng": null,
-    "source": "unconfirmed"
+    "lat": 34.682682,
+    "lng": 135.173019,
+    "source": "gsi_address_search_2026-12-15"
    },
    "hours": {
     "holiday": "",
@@ -22585,7 +22585,7 @@
     "当事者団体"
    ],
    "url": "",
-   "ward": ""
+   "ward": "中央区"
   },
   {
    "address": "兵庫県神戸市須磨区大田町7-3-15 須磨在宅福祉センター（たかとり障害者相談支援センター）",
