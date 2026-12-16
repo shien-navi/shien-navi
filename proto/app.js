@@ -140,12 +140,11 @@ function getConditionTags(f) {
   if (tags.has("土日祝開所")) out.push("土日祝開所");
   // 専門職配置：専門職が1人でも在籍していれば該当（専門職タグ全体への傘タグ）
   if (getSpecialistTags(f).length > 0) out.push("専門職配置");
-  // 土曜開所：利用時間（土曜）・開所曜日・土日祝開所タグから判定
-  const satHours = String((f.hours || {}).saturday || "").trim();
+  // 土曜・日曜開所：利用時間から判定（「00:00-00:00」は開所とみなさない。土曜も日曜と同じ基準に揃える）
+  const realTime = (v) => { const s = String(v || "").trim(); return !!s && s !== "00:00-00:00"; };
+  const satHours = realTime((f.hours || {}).saturday);
   const satOpenDay = (qi.open_days || []).some((d) => String(d).includes("土"));
   if (satHours || satOpenDay || tags.has("土日祝開所")) out.push("土曜開所");
-  // 日曜開所・土日祝開所：利用時間から判定（「00:00-00:00」は開所とみなさない）
-  const realTime = (v) => { const s = String(v || "").trim(); return !!s && s !== "00:00-00:00"; };
   const sunHours = realTime((f.hours || {}).sunday);
   const sunOpenDay = (qi.open_days || []).some((d) => String(d).includes("日"));
   const allThree = realTime((f.hours || {}).saturday) && realTime((f.hours || {}).sunday) && realTime((f.hours || {}).holiday);
