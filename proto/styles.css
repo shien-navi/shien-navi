@@ -809,3 +809,12 @@ html {
 
 /* エリアの各ブロックは全幅にして、チップの先頭位置をそろえる */
 .chip-groups > * { width: 100%; }
+
+/* お気に入り地図（アプリ内表示） */
+.fav-map-wrap { margin-top: 10px; }
+#favMap { height: 420px; width: 100%; border-radius: 8px; z-index: 0; background: #eef1ea; }
+.fav-map-note { font-size: 0.85em; color: #666; margin-top: 6px; }
+.fav-map-popup .popup-name { font-weight: 700; }
+.fav-map-popup button { margin-top: 6px; }
+.fav-pin { background: transparent; border: none; }
+.fav-pin span { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--primary, #14532d); color: #ffd34d; font-size: 15px; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }

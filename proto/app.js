@@ -707,8 +707,13 @@ function buildFavoritesExportPanel() {
       ${favs.length > withGeo ? `座標のない${favs.length - withGeo}件（電話・オンライン窓口など）はKMLに入らないため、CSVで全件を書き出してください。` : ""}
     </p>
     <div style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;">
+      <button type="button" class="action-btn" data-export="map" ${withGeo === 0 ? "disabled" : ""}>アプリの地図で見る</button>
       <button type="button" class="action-btn" data-export="kml" ${withGeo === 0 ? "disabled" : ""}>KMLを書き出す（マイマップ用）</button>
       <button type="button" class="action-btn" data-export="csv" ${favs.length === 0 ? "disabled" : ""}>CSVを書き出す（全件）</button>
+    </div>
+    <div class="fav-map-wrap hidden" data-map-wrap>
+      <div id="favMap" role="application" aria-label="お気に入り事業所の地図"></div>
+      <p class="fav-map-note">ピンを押すと事業所名と電話番号が出ます。座標のない事業所（電話・オンライン窓口など）は地図に表示されません。地図：地理院タイル（国土地理院）</p>
     </div>`;
   panel.querySelector('[data-export="kml"]').addEventListener("click", () => {
     const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, "");
@@ -726,7 +731,72 @@ function buildFavoritesExportPanel() {
       "text/csv;charset=utf-8"
     );
   });
+  const mapWrap = panel.querySelector("[data-map-wrap]");
+  panel.querySelector('[data-export="map"]').addEventListener("click", () => {
+    const willShow = mapWrap.classList.contains("hidden");
+    mapWrap.classList.toggle("hidden", !willShow);
+    if (willShow) renderFavMap();
+  });
+  panel.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-fav-detail]");
+    if (!btn) return;
+    const f = state.facilities.find((x) => x.resource_id === btn.dataset.favDetail);
+    if (f) openDetailModal(f);
+  });
   return panel;
+}
+
+let favMap = null;
+let favMapLayer = null;
+function renderFavMap() {
+  const container = document.getElementById("favMap");
+  if (!container) return;
+  if (typeof L === "undefined") {
+    container.innerHTML = "<p style=\"padding:12px;\">地図を読み込めませんでした。各事業所のカードにある地図リンクをご利用ください。</p>";
+    return;
+  }
+  const favs = favoriteFacilities().filter(
+    (f) => f.geo && typeof f.geo.lat === "number" && typeof f.geo.lng === "number"
+  );
+  if (favMap && favMap.getContainer() !== container) {
+    favMap.remove();
+    favMap = null;
+    favMapLayer = null;
+  }
+  if (!favMap) {
+    favMap = L.map("favMap");
+    L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+      maxZoom: 18,
+    }).addTo(favMap);
+  }
+  if (favMapLayer) favMapLayer.remove();
+  favMapLayer = L.layerGroup().addTo(favMap);
+  const favPinIcon = L.divIcon({
+    className: "fav-pin",
+    html: "<span>★</span>",
+    iconSize: [28, 28],
+    iconAnchor: [14, 14],
+    popupAnchor: [0, -14],
+  });
+  const pts = [];
+  favs.forEach((f) => {
+    const phone = f.phone
+      ? `<br>電話：<a href="tel:${String(f.phone).replace(/[^0-9+]/g, "")}">${escapeHtml(f.phone)}</a>`
+      : "";
+    L.marker([f.geo.lat, f.geo.lng], { icon: favPinIcon })
+      .addTo(favMapLayer)
+      .bindPopup(
+        `<div class="fav-map-popup"><span class="popup-name">${escapeHtml(f.name)}</span><br>${escapeHtml(f.service_type || "")}${phone}<br><button type="button" data-fav-detail="${escapeHtml(f.resource_id)}">詳細を見る</button></div>`
+      );
+    pts.push([f.geo.lat, f.geo.lng]);
+  });
+  setTimeout(() => {
+    favMap.invalidateSize();
+    if (pts.length === 1) favMap.setView(pts[0], 15);
+    else if (pts.length > 1) favMap.fitBounds(pts, { padding: [24, 24] });
+    else favMap.setView([34.69, 135.19], 11);
+  }, 50);
 }
 
 function render() {
