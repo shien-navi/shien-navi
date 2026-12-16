@@ -30255,6 +30255,2151 @@
    }
   },
   {
+   "resource_id": "12830100018_52",
+   "resource_type": "facility",
+   "facility_no": "12830100018",
+   "category": "相談",
+   "name": "おかもと障害者相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区西岡本2-25-1",
+   "phone": "078-452-1510",
+   "url": "https://kobe-meiwakai.jp/information/higashinada/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人神戸明輪会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.723862,
+    "lng": 135.265152
+   },
+   "official": {
+    "wam_no": "2830100018"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100018_53",
+   "resource_type": "facility",
+   "facility_no": "12830100018",
+   "category": "相談",
+   "name": "おかもと障害者相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区西岡本2-25-1",
+   "phone": "078-452-1510",
+   "url": "https://kobe-meiwakai.jp/information/higashinada/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人神戸明輪会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.723862,
+    "lng": 135.265152
+   },
+   "official": {
+    "wam_no": "2830100018"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100018_54",
+   "resource_type": "facility",
+   "facility_no": "12830100018",
+   "category": "相談",
+   "name": "おかもと障害者相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区西岡本2-25-1",
+   "phone": "078-452-1510",
+   "url": "https://kobe-meiwakai.jp/information/higashinada/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人神戸明輪会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.723862,
+    "lng": 135.265152
+   },
+   "official": {
+    "wam_no": "2830100018"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100059_52",
+   "resource_type": "facility",
+   "facility_no": "12830100059",
+   "category": "相談",
+   "name": "相談支援事業所 みかげ中町",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影中町1-14-10御影ｲｼｶﾜﾋﾞﾙ204号",
+   "phone": "078-842-6673",
+   "service_type": "計画相談支援",
+   "corporation_name": "有限会社クラウド",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.716759,
+    "lng": 135.255829
+   },
+   "official": {
+    "wam_no": "2830100059"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100083_52",
+   "resource_type": "facility",
+   "facility_no": "12830100083",
+   "category": "相談",
+   "name": "神戸市東部療育センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区本山南町８丁目３番４号",
+   "phone": "078-451-7552",
+   "url": "https://www.city.kobe.lg.jp/a86732/tobubarrier-free.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "神戸市",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.723019,
+    "lng": 135.281158
+   },
+   "official": {
+    "wam_no": "2830100083"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100109_52",
+   "resource_type": "facility",
+   "facility_no": "12830100109",
+   "category": "相談",
+   "name": "ある相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区森南町1-12-13",
+   "phone": "078-414-3277",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社ＲＬ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.729877,
+    "lng": 135.291855
+   },
+   "official": {
+    "wam_no": "2830100109"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100117_52",
+   "resource_type": "facility",
+   "facility_no": "12830100117",
+   "category": "相談",
+   "name": "ひがしなだ障害者相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区魚崎中町４丁目３番18号",
+   "phone": "078-431-5003",
+   "url": "http://kyodo-no-sono.or.jp/facility/uozaki.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人 協同の苑",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.714134,
+    "lng": 135.271484
+   },
+   "official": {
+    "wam_no": "2830100117"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100117_53",
+   "resource_type": "facility",
+   "facility_no": "12830100117",
+   "category": "相談",
+   "name": "ひがしなだ障害者相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区魚崎中町４丁目３番18号",
+   "phone": "078-431-5003",
+   "url": "http://kyodo-no-sono.or.jp/facility/uozaki.html",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人 協同の苑",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.714134,
+    "lng": 135.271484
+   },
+   "official": {
+    "wam_no": "2830100117"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100117_54",
+   "resource_type": "facility",
+   "facility_no": "12830100117",
+   "category": "相談",
+   "name": "ひがしなだ障害者相談支援センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区魚崎中町４丁目３番18号",
+   "phone": "078-431-5003",
+   "url": "http://kyodo-no-sono.or.jp/facility/uozaki.html",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人 協同の苑",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.714134,
+    "lng": 135.271484
+   },
+   "official": {
+    "wam_no": "2830100117"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100125_52",
+   "resource_type": "facility",
+   "facility_no": "12830100125",
+   "category": "相談",
+   "name": "相談支援事業所 cuu",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影中町３丁目１番18号　プリンセスビル２階",
+   "phone": "078-843-2516",
+   "url": "https://hime-support.com/business/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社 hime",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.715878,
+    "lng": 135.256104
+   },
+   "official": {
+    "wam_no": "2830100125"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100125_53",
+   "resource_type": "facility",
+   "facility_no": "12830100125",
+   "category": "相談",
+   "name": "相談支援事業所 cuu",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影中町３丁目１番18号　プリンセスビル２階",
+   "phone": "078-843-2516",
+   "url": "https://hime-support.com/business/",
+   "service_type": "地域移行支援",
+   "corporation_name": "株式会社 hime",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.715878,
+    "lng": 135.256104
+   },
+   "official": {
+    "wam_no": "2830100125"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100125_54",
+   "resource_type": "facility",
+   "facility_no": "12830100125",
+   "category": "相談",
+   "name": "相談支援事業所 cuu",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影中町３丁目１番18号　プリンセスビル２階",
+   "phone": "078-843-2516",
+   "url": "https://hime-support.com/business/",
+   "service_type": "地域定着支援",
+   "corporation_name": "株式会社 hime",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.715878,
+    "lng": 135.256104
+   },
+   "official": {
+    "wam_no": "2830100125"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100133_52",
+   "resource_type": "facility",
+   "facility_no": "12830100133",
+   "category": "相談",
+   "name": "ケアステーション こころぷらねっと",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区魚崎北町６丁目９番10　甲ビル１階",
+   "phone": "078-771-6625",
+   "url": "https://www.kobe-npo-kokolo.org/carestation/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人こころ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.719509,
+    "lng": 135.273682
+   },
+   "official": {
+    "wam_no": "2830100133"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100141_52",
+   "resource_type": "facility",
+   "facility_no": "12830100141",
+   "category": "相談",
+   "name": "御影マール",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影本町４丁目８－10オフィス御影201号",
+   "phone": "078-200-5581",
+   "url": "https://sites.google.com/hatocone.com/top/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人ハートコネクト",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.713928,
+    "lng": 135.255249
+   },
+   "official": {
+    "wam_no": "2830100141"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100158_52",
+   "resource_type": "facility",
+   "facility_no": "12830100158",
+   "category": "相談",
+   "name": "相談支援事業所ハートフリー",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区甲南町３丁目７－１９　養老甲南ビル１階",
+   "phone": "078-441-6412",
+   "service_type": "計画相談支援",
+   "corporation_name": "ハートフリー株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.721817,
+    "lng": 135.273758
+   },
+   "official": {
+    "wam_no": "2830100158"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100158_53",
+   "resource_type": "facility",
+   "facility_no": "12830100158",
+   "category": "相談",
+   "name": "相談支援事業所ハートフリー",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区甲南町３丁目７－１９　養老甲南ビル１階",
+   "phone": "078-441-6412",
+   "service_type": "地域移行支援",
+   "corporation_name": "ハートフリー株式会社",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.721817,
+    "lng": 135.273758
+   },
+   "official": {
+    "wam_no": "2830100158"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100158_54",
+   "resource_type": "facility",
+   "facility_no": "12830100158",
+   "category": "相談",
+   "name": "相談支援事業所ハートフリー",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区甲南町３丁目７－１９　養老甲南ビル１階",
+   "phone": "078-441-6412",
+   "service_type": "地域定着支援",
+   "corporation_name": "ハートフリー株式会社",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.721817,
+    "lng": 135.273758
+   },
+   "official": {
+    "wam_no": "2830100158"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100166_52",
+   "resource_type": "facility",
+   "facility_no": "12830100166",
+   "category": "相談",
+   "name": "相談支援事業所 ＰＬＡＩＳＡＮＴ",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区青木６丁目４-８-303号",
+   "phone": "07032813671",
+   "url": "https://soudanplaisant.wixsite.com/kobe",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社 ＹＡＭＡＳＨＩＴＡ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.717102,
+    "lng": 135.28157
+   },
+   "official": {
+    "wam_no": "2830100166"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100182_52",
+   "resource_type": "facility",
+   "facility_no": "12830100182",
+   "category": "相談",
+   "name": "いろは",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影本町３丁目９番８号",
+   "phone": "078-843-0592",
+   "url": "https://kinomefukushikai.com/about/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人木の芽福祉会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.709816,
+    "lng": 135.257385
+   },
+   "official": {
+    "wam_no": "2830100182"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100190_52",
+   "resource_type": "facility",
+   "facility_no": "12830100190",
+   "category": "相談",
+   "name": "すずらん",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区北青木４丁目14-２",
+   "phone": "078-855-8743",
+   "url": "https://sundaycafe2019.wixsite.com/pokopoko2019/about-2",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人さんでーかふぇ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.717747,
+    "lng": 135.279434
+   },
+   "official": {
+    "wam_no": "2830100190"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100216_52",
+   "resource_type": "facility",
+   "facility_no": "12830100216",
+   "category": "相談",
+   "name": "相談支援事業所 蒼暖の凪",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区本山中町三丁目８番22号　パレ・プラス本山101号",
+   "phone": "09012410337",
+   "url": "https://soudan-nonagi.my.canva.site/soudan-nonagi",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社蒼暖の凪",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.727222,
+    "lng": 135.282852
+   },
+   "official": {
+    "wam_no": "2830100216"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100216_53",
+   "resource_type": "facility",
+   "facility_no": "12830100216",
+   "category": "相談",
+   "name": "相談支援事業所 蒼暖の凪",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区本山中町三丁目８番22号　パレ・プラス本山101号",
+   "phone": "09012410337",
+   "url": "https://soudan-nonagi.my.canva.site/soudan-nonagi",
+   "service_type": "地域移行支援",
+   "corporation_name": "合同会社蒼暖の凪",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.727222,
+    "lng": 135.282852
+   },
+   "official": {
+    "wam_no": "2830100216"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100216_54",
+   "resource_type": "facility",
+   "facility_no": "12830100216",
+   "category": "相談",
+   "name": "相談支援事業所 蒼暖の凪",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区本山中町三丁目８番22号　パレ・プラス本山101号",
+   "phone": "09012410337",
+   "url": "https://soudan-nonagi.my.canva.site/soudan-nonagi",
+   "service_type": "地域定着支援",
+   "corporation_name": "合同会社蒼暖の凪",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.727222,
+    "lng": 135.282852
+   },
+   "official": {
+    "wam_no": "2830100216"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100224_52",
+   "resource_type": "facility",
+   "facility_no": "12830100224",
+   "category": "相談",
+   "name": "こども相談支援さぽーる",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影本町８-９-13　弘南ハイツ101",
+   "phone": "078-891-6554",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社カスヤ工房",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.71286,
+    "lng": 135.253876
+   },
+   "official": {
+    "wam_no": "2830100224"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100232_52",
+   "resource_type": "facility",
+   "facility_no": "12830100232",
+   "category": "相談",
+   "name": "相談センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影本町六丁目２番９号イ・フラテッリ御影１階",
+   "phone": "078-842-3299",
+   "url": "http://shienken.jpn.org/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人生活支援研究会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.711815,
+    "lng": 135.2556
+   },
+   "official": {
+    "wam_no": "2830100232"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100232_53",
+   "resource_type": "facility",
+   "facility_no": "12830100232",
+   "category": "相談",
+   "name": "相談センター",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区御影本町六丁目２番９号イ・フラテッリ御影１階",
+   "phone": "078-842-3299",
+   "url": "http://shienken.jpn.org/",
+   "service_type": "地域移行支援",
+   "corporation_name": "特定非営利活動法人生活支援研究会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.711815,
+    "lng": 135.2556
+   },
+   "official": {
+    "wam_no": "2830100232"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830100240_52",
+   "resource_type": "facility",
+   "facility_no": "12830100240",
+   "category": "相談",
+   "name": "相談支援事業所Ａｒａｔａ",
+   "ward": "東灘区",
+   "address": "兵庫県神戸市東灘区青木５丁目６-14　磯辺ビル３階",
+   "phone": "078-891-3654",
+   "url": "https://morethan-kobe.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社ＭＯＲＥＴＨＡＮ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.717716,
+    "lng": 135.281921
+   },
+   "official": {
+    "wam_no": "2830100240"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200016_52",
+   "resource_type": "facility",
+   "facility_no": "12830200016",
+   "category": "相談",
+   "name": "なだ障害者相談支援センター",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区岩屋北町6-1-4",
+   "phone": "078-882-7013",
+   "url": "https://www.shinryoku.or.jp/outline/nada.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.705799,
+    "lng": 135.217667
+   },
+   "official": {
+    "wam_no": "2830200016"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200016_53",
+   "resource_type": "facility",
+   "facility_no": "12830200016",
+   "category": "相談",
+   "name": "なだ障害者相談支援センター",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区岩屋北町6-1-4",
+   "phone": "078-882-7013",
+   "url": "https://www.shinryoku.or.jp/outline/nada.html",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.705799,
+    "lng": 135.217667
+   },
+   "official": {
+    "wam_no": "2830200016"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200016_54",
+   "resource_type": "facility",
+   "facility_no": "12830200016",
+   "category": "相談",
+   "name": "なだ障害者相談支援センター",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区岩屋北町6-1-4",
+   "phone": "078-882-7013",
+   "url": "https://www.shinryoku.or.jp/outline/nada.html",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.705799,
+    "lng": 135.217667
+   },
+   "official": {
+    "wam_no": "2830200016"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200057_52",
+   "resource_type": "facility",
+   "facility_no": "12830200057",
+   "category": "相談",
+   "name": "相談支援事業所あ・ぷれぜんす",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区八幡町4丁目9番27号 六甲ビル302号室",
+   "phone": "078-861-1755",
+   "url": "https://kotoba-kokoro.jp/consultation/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社あさばスクウェア",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.7192,
+    "lng": 135.233612
+   },
+   "official": {
+    "wam_no": "2830200057"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200099_52",
+   "resource_type": "facility",
+   "facility_no": "12830200099",
+   "category": "相談",
+   "name": "相談支援事業所 あすなろ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区大和町３丁目３番10号２階202号",
+   "phone": "08094709332",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人 神戸あすなろの会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.717636,
+    "lng": 135.24469
+   },
+   "official": {
+    "wam_no": "2830200099"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200099_53",
+   "resource_type": "facility",
+   "facility_no": "12830200099",
+   "category": "相談",
+   "name": "相談支援事業所 あすなろ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区大和町３丁目３番10号２階202号",
+   "phone": "08094709332",
+   "service_type": "地域移行支援",
+   "corporation_name": "特定非営利活動法人 神戸あすなろの会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.717636,
+    "lng": 135.24469
+   },
+   "official": {
+    "wam_no": "2830200099"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200099_54",
+   "resource_type": "facility",
+   "facility_no": "12830200099",
+   "category": "相談",
+   "name": "相談支援事業所 あすなろ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区大和町３丁目３番10号２階202号",
+   "phone": "08094709332",
+   "service_type": "地域定着支援",
+   "corporation_name": "特定非営利活動法人 神戸あすなろの会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.717636,
+    "lng": 135.24469
+   },
+   "official": {
+    "wam_no": "2830200099"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200107_52",
+   "resource_type": "facility",
+   "facility_no": "12830200107",
+   "category": "相談",
+   "name": "相談支援事業所ゆるり",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区高徳町１丁目３番９号の２",
+   "phone": "078-771-3440",
+   "url": "https://mcares.co.jp/service/specialized-consultation/",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社エムケアーズ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.71999,
+    "lng": 135.244736
+   },
+   "official": {
+    "wam_no": "2830200107"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200115_52",
+   "resource_type": "facility",
+   "facility_no": "12830200115",
+   "category": "相談",
+   "name": "アソシアナビ神戸",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区泉通５-５-13",
+   "phone": "078-599-7706",
+   "url": "https://associa-lnd.co.jp/hyogo/social-support-kobe/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社アソシア",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.710457,
+    "lng": 135.223755
+   },
+   "official": {
+    "wam_no": "2830200115"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200123_52",
+   "resource_type": "facility",
+   "facility_no": "12830200123",
+   "category": "相談",
+   "name": "相談支援 梁山泊",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区城内通４丁目４－２－407",
+   "phone": "078-764-8600",
+   "url": "https://www.goshinkai.co.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社 護神會",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.707638,
+    "lng": 135.217148
+   },
+   "official": {
+    "wam_no": "2830200123"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200131_52",
+   "resource_type": "facility",
+   "facility_no": "12830200131",
+   "category": "相談",
+   "name": "相談支援事業所 れもん",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区城内通１丁目８番７　３階",
+   "phone": "078-802-7020",
+   "url": "https://www.somaka.biz/support.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社ＳＯＭＡＫＡ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.71022,
+    "lng": 135.220062
+   },
+   "official": {
+    "wam_no": "2830200131"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200131_53",
+   "resource_type": "facility",
+   "facility_no": "12830200131",
+   "category": "相談",
+   "name": "相談支援事業所 れもん",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区城内通１丁目８番７　３階",
+   "phone": "078-802-7020",
+   "url": "https://www.somaka.biz/support.html",
+   "service_type": "地域移行支援",
+   "corporation_name": "合同会社ＳＯＭＡＫＡ",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.71022,
+    "lng": 135.220062
+   },
+   "official": {
+    "wam_no": "2830200131"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200131_54",
+   "resource_type": "facility",
+   "facility_no": "12830200131",
+   "category": "相談",
+   "name": "相談支援事業所 れもん",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区城内通１丁目８番７　３階",
+   "phone": "078-802-7020",
+   "url": "https://www.somaka.biz/support.html",
+   "service_type": "地域定着支援",
+   "corporation_name": "合同会社ＳＯＭＡＫＡ",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.71022,
+    "lng": 135.220062
+   },
+   "official": {
+    "wam_no": "2830200131"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200149_52",
+   "resource_type": "facility",
+   "facility_no": "12830200149",
+   "category": "相談",
+   "name": "さんさん相談支援事業所",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区城内通４-４-２　１階東",
+   "phone": "078-861-1860",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社菩提樹",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.707638,
+    "lng": 135.217148
+   },
+   "official": {
+    "wam_no": "2830200149"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200156_52",
+   "resource_type": "facility",
+   "facility_no": "12830200156",
+   "category": "相談",
+   "name": "特定相談支援事業所 クオリティ・オブ・ライフ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区六甲町１-２-８　カステロディアリス202号室",
+   "phone": "078-764-3793",
+   "service_type": "計画相談支援",
+   "corporation_name": "クオリティ・オブ・ライフ合同会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.714813,
+    "lng": 135.235794
+   },
+   "official": {
+    "wam_no": "2830200156"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200164_52",
+   "resource_type": "facility",
+   "facility_no": "12830200164",
+   "category": "相談",
+   "name": "相談支援事業所はれくら",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区城内通２丁目３-３　１-Ａ",
+   "phone": "078-806-0166",
+   "url": "https://klastory.studio.site/harekura",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社クラストリー",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.708572,
+    "lng": 135.218918
+   },
+   "official": {
+    "wam_no": "2830200164"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200172_52",
+   "resource_type": "facility",
+   "facility_no": "12830200172",
+   "category": "相談",
+   "name": "相談支援事業所 おむすび",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区稗原町二丁目２-21ミレフィールド六甲道３階西",
+   "phone": "078-761-9550",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社 はち",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.713547,
+    "lng": 135.235672
+   },
+   "official": {
+    "wam_no": "2830200172"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200180_52",
+   "resource_type": "facility",
+   "facility_no": "12830200180",
+   "category": "相談",
+   "name": "フラネ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区灘南通４丁目３番22号クレッソ六甲203号",
+   "phone": "078-761-0753",
+   "url": "https://lien-nagomi.com/home/planningsupport/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社和",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.708523,
+    "lng": 135.226089
+   },
+   "official": {
+    "wam_no": "2830200180"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200180_53",
+   "resource_type": "facility",
+   "facility_no": "12830200180",
+   "category": "相談",
+   "name": "フラネ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区灘南通４丁目３番22号クレッソ六甲203号",
+   "phone": "078-761-0753",
+   "url": "https://lien-nagomi.com/home/planningsupport/",
+   "service_type": "地域移行支援",
+   "corporation_name": "株式会社和",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.708523,
+    "lng": 135.226089
+   },
+   "official": {
+    "wam_no": "2830200180"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200180_54",
+   "resource_type": "facility",
+   "facility_no": "12830200180",
+   "category": "相談",
+   "name": "フラネ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区灘南通４丁目３番22号クレッソ六甲203号",
+   "phone": "078-761-0753",
+   "url": "https://lien-nagomi.com/home/planningsupport/",
+   "service_type": "地域定着支援",
+   "corporation_name": "株式会社和",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.708523,
+    "lng": 135.226089
+   },
+   "official": {
+    "wam_no": "2830200180"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200198_52",
+   "resource_type": "facility",
+   "facility_no": "12830200198",
+   "category": "相談",
+   "name": "シエスタ舎",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区八幡町３丁目６-17六甲ヴィラ222",
+   "phone": "07015833384",
+   "url": "https://gajumaruship.jimdofree.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人ガジュマルの船",
+   "tags": [
+    "計画相談支援"
+   ],
+   "sns": [
+    {
+     "type": "Instagram",
+     "url": "https://www.instagram.com/gajumaruship/"
+    },
+    {
+     "type": "Facebook",
+     "url": "https://www.facebook.com/gajumaruship/"
+    }
+   ],
+   "geo": {
+    "lat": 34.718891,
+    "lng": 135.23407
+   },
+   "official": {
+    "wam_no": "2830200198"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200206_52",
+   "resource_type": "facility",
+   "facility_no": "12830200206",
+   "category": "相談",
+   "name": "愛のき相談支援センター",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区新在家南町４丁目11-10",
+   "phone": "078-805-3100",
+   "url": "https://ai-treehouse.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "有限会社梅河",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.705574,
+    "lng": 135.235199
+   },
+   "official": {
+    "wam_no": "2830200206"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200214_52",
+   "resource_type": "facility",
+   "facility_no": "12830200214",
+   "category": "相談",
+   "name": "ＹＯＨＡＫＵ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区泉通２丁目３-12　サルナートいずみ102",
+   "phone": "078-201-2389",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社こゆはる",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.711136,
+    "lng": 135.227264
+   },
+   "official": {
+    "wam_no": "2830200214"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200214_53",
+   "resource_type": "facility",
+   "facility_no": "12830200214",
+   "category": "相談",
+   "name": "ＹＯＨＡＫＵ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区泉通２丁目３-12　サルナートいずみ102",
+   "phone": "078-201-2389",
+   "service_type": "地域移行支援",
+   "corporation_name": "合同会社こゆはる",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.711136,
+    "lng": 135.227264
+   },
+   "official": {
+    "wam_no": "2830200214"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200214_54",
+   "resource_type": "facility",
+   "facility_no": "12830200214",
+   "category": "相談",
+   "name": "ＹＯＨＡＫＵ",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区泉通２丁目３-12　サルナートいずみ102",
+   "phone": "078-201-2389",
+   "service_type": "地域定着支援",
+   "corporation_name": "合同会社こゆはる",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.711136,
+    "lng": 135.227264
+   },
+   "official": {
+    "wam_no": "2830200214"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830200222_52",
+   "resource_type": "facility",
+   "facility_no": "12830200222",
+   "category": "相談",
+   "name": "ライフサポート結び",
+   "ward": "灘区",
+   "address": "兵庫県神戸市灘区神ノ木通３-５-30",
+   "phone": "078-891-3166",
+   "url": "https://www.lifesupport-musubi.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社ライフサポート結び",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.713795,
+    "lng": 135.230759
+   },
+   "official": {
+    "wam_no": "2830200222"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500019_52",
+   "resource_type": "facility",
+   "facility_no": "12830500019",
+   "category": "相談",
+   "name": "ひょうご障害者相談支援センター",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区駅南通5-1-1",
+   "phone": "078-686-1731",
+   "url": "https://www.kobeseirei.or.jp/pages/105/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.668053,
+    "lng": 135.165573
+   },
+   "official": {
+    "wam_no": "2830500019"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500019_53",
+   "resource_type": "facility",
+   "facility_no": "12830500019",
+   "category": "相談",
+   "name": "ひょうご障害者相談支援センター",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区駅南通5-1-1",
+   "phone": "078-686-1731",
+   "url": "https://www.kobeseirei.or.jp/pages/105/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.668053,
+    "lng": 135.165573
+   },
+   "official": {
+    "wam_no": "2830500019"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500019_54",
+   "resource_type": "facility",
+   "facility_no": "12830500019",
+   "category": "相談",
+   "name": "ひょうご障害者相談支援センター",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区駅南通5-1-1",
+   "phone": "078-686-1731",
+   "url": "https://www.kobeseirei.or.jp/pages/105/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人神戸聖隷福祉事業団",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.668053,
+    "lng": 135.165573
+   },
+   "official": {
+    "wam_no": "2830500019"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500043_52",
+   "resource_type": "facility",
+   "facility_no": "12830500043",
+   "category": "相談",
+   "name": "みなとがわ相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区菊水町５丁目２-３",
+   "phone": "078-330-3626",
+   "url": "https://www.minatogawa-assist.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "医療法人尚生会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.68523,
+    "lng": 135.161102
+   },
+   "official": {
+    "wam_no": "2830500043"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500043_53",
+   "resource_type": "facility",
+   "facility_no": "12830500043",
+   "category": "相談",
+   "name": "みなとがわ相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区菊水町５丁目２-３",
+   "phone": "078-330-3626",
+   "url": "https://www.minatogawa-assist.com/",
+   "service_type": "地域移行支援",
+   "corporation_name": "医療法人尚生会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.68523,
+    "lng": 135.161102
+   },
+   "official": {
+    "wam_no": "2830500043"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500043_54",
+   "resource_type": "facility",
+   "facility_no": "12830500043",
+   "category": "相談",
+   "name": "みなとがわ相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区菊水町５丁目２-３",
+   "phone": "078-330-3626",
+   "url": "https://www.minatogawa-assist.com/",
+   "service_type": "地域定着支援",
+   "corporation_name": "医療法人尚生会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.68523,
+    "lng": 135.161102
+   },
+   "official": {
+    "wam_no": "2830500043"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500068_52",
+   "resource_type": "facility",
+   "facility_no": "12830500068",
+   "category": "相談",
+   "name": "すまいるぴくちゃー",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区夢野町2丁目3番地",
+   "phone": "078-335-6378",
+   "url": "https://walnutkobe.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人ウォールナット",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.686024,
+    "lng": 135.159988
+   },
+   "official": {
+    "wam_no": "2830500068"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500068_53",
+   "resource_type": "facility",
+   "facility_no": "12830500068",
+   "category": "相談",
+   "name": "すまいるぴくちゃー",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区夢野町2丁目3番地",
+   "phone": "078-335-6378",
+   "url": "https://walnutkobe.com/",
+   "service_type": "地域移行支援",
+   "corporation_name": "一般社団法人ウォールナット",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.686024,
+    "lng": 135.159988
+   },
+   "official": {
+    "wam_no": "2830500068"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500068_54",
+   "resource_type": "facility",
+   "facility_no": "12830500068",
+   "category": "相談",
+   "name": "すまいるぴくちゃー",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区夢野町2丁目3番地",
+   "phone": "078-335-6378",
+   "url": "https://walnutkobe.com/",
+   "service_type": "地域定着支援",
+   "corporation_name": "一般社団法人ウォールナット",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.686024,
+    "lng": 135.159988
+   },
+   "official": {
+    "wam_no": "2830500068"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500084_52",
+   "resource_type": "facility",
+   "facility_no": "12830500084",
+   "category": "相談",
+   "name": "Ｌ’ＥＱＵＩＰＥ相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下沢通2丁目2-29",
+   "phone": "078-954-7010",
+   "url": "https://www.big-under.com/support.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "BIG UNDER 株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.677708,
+    "lng": 135.165771
+   },
+   "official": {
+    "wam_no": "2830500084"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500084_53",
+   "resource_type": "facility",
+   "facility_no": "12830500084",
+   "category": "相談",
+   "name": "Ｌ’ＥＱＵＩＰＥ相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下沢通2丁目2-29",
+   "phone": "078-954-7010",
+   "url": "https://www.big-under.com/support.html",
+   "service_type": "地域移行支援",
+   "corporation_name": "BIG UNDER 株式会社",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.677708,
+    "lng": 135.165771
+   },
+   "official": {
+    "wam_no": "2830500084"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500084_54",
+   "resource_type": "facility",
+   "facility_no": "12830500084",
+   "category": "相談",
+   "name": "Ｌ’ＥＱＵＩＰＥ相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下沢通2丁目2-29",
+   "phone": "078-954-7010",
+   "url": "https://www.big-under.com/support.html",
+   "service_type": "地域定着支援",
+   "corporation_name": "BIG UNDER 株式会社",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.677708,
+    "lng": 135.165771
+   },
+   "official": {
+    "wam_no": "2830500084"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500092_52",
+   "resource_type": "facility",
+   "facility_no": "12830500092",
+   "category": "相談",
+   "name": "相談支援事業所みのり",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区都由乃町1丁目１-2",
+   "phone": "078-223-8530",
+   "service_type": "計画相談支援",
+   "corporation_name": "みのり株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.690456,
+    "lng": 135.162842
+   },
+   "official": {
+    "wam_no": "2830500092"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500100_52",
+   "resource_type": "facility",
+   "facility_no": "12830500100",
+   "category": "相談",
+   "name": "すずらん相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下沢通７－２－26　ラフィーネ101",
+   "phone": "078-224-5112",
+   "url": "https://k-fukurou.com/suzuran/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社ふくろう",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.674141,
+    "lng": 135.159943
+   },
+   "official": {
+    "wam_no": "2830500100"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500100_53",
+   "resource_type": "facility",
+   "facility_no": "12830500100",
+   "category": "相談",
+   "name": "すずらん相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下沢通７－２－26　ラフィーネ101",
+   "phone": "078-224-5112",
+   "url": "https://k-fukurou.com/suzuran/",
+   "service_type": "地域移行支援",
+   "corporation_name": "株式会社ふくろう",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.674141,
+    "lng": 135.159943
+   },
+   "official": {
+    "wam_no": "2830500100"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500100_54",
+   "resource_type": "facility",
+   "facility_no": "12830500100",
+   "category": "相談",
+   "name": "すずらん相談支援事業所",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区下沢通７－２－26　ラフィーネ101",
+   "phone": "078-224-5112",
+   "url": "https://k-fukurou.com/suzuran/",
+   "service_type": "地域定着支援",
+   "corporation_name": "株式会社ふくろう",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.674141,
+    "lng": 135.159943
+   },
+   "official": {
+    "wam_no": "2830500100"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500118_52",
+   "resource_type": "facility",
+   "facility_no": "12830500118",
+   "category": "相談",
+   "name": "相談支援センタートラスト",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区駅前通二丁目２番18号303号室　兵庫ビル",
+   "phone": "078-330-7392",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人TMアソシエーション",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.667408,
+    "lng": 135.160919
+   },
+   "official": {
+    "wam_no": "2830500118"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500118_53",
+   "resource_type": "facility",
+   "facility_no": "12830500118",
+   "category": "相談",
+   "name": "相談支援センタートラスト",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区駅前通二丁目２番18号303号室　兵庫ビル",
+   "phone": "078-330-7392",
+   "service_type": "地域移行支援",
+   "corporation_name": "一般社団法人TMアソシエーション",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.667408,
+    "lng": 135.160919
+   },
+   "official": {
+    "wam_no": "2830500118"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500118_54",
+   "resource_type": "facility",
+   "facility_no": "12830500118",
+   "category": "相談",
+   "name": "相談支援センタートラスト",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区駅前通二丁目２番18号303号室　兵庫ビル",
+   "phone": "078-330-7392",
+   "service_type": "地域定着支援",
+   "corporation_name": "一般社団法人TMアソシエーション",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.667408,
+    "lng": 135.160919
+   },
+   "official": {
+    "wam_no": "2830500118"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500126_52",
+   "resource_type": "facility",
+   "facility_no": "12830500126",
+   "category": "相談",
+   "name": "神戸障害者・児相談支援サービススマイル",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町５丁目５－12",
+   "phone": "078-600-0470",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人スマイル工場",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.675564,
+    "lng": 135.181061
+   },
+   "official": {
+    "wam_no": "2830500126"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500126_53",
+   "resource_type": "facility",
+   "facility_no": "12830500126",
+   "category": "相談",
+   "name": "神戸障害者・児相談支援サービススマイル",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町５丁目５－12",
+   "phone": "078-600-0470",
+   "service_type": "地域移行支援",
+   "corporation_name": "特定非営利活動法人スマイル工場",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.675564,
+    "lng": 135.181061
+   },
+   "official": {
+    "wam_no": "2830500126"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500126_54",
+   "resource_type": "facility",
+   "facility_no": "12830500126",
+   "category": "相談",
+   "name": "神戸障害者・児相談支援サービススマイル",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区東川崎町５丁目５－12",
+   "phone": "078-600-0470",
+   "service_type": "地域定着支援",
+   "corporation_name": "特定非営利活動法人スマイル工場",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.675564,
+    "lng": 135.181061
+   },
+   "official": {
+    "wam_no": "2830500126"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500134_52",
+   "resource_type": "facility",
+   "facility_no": "12830500134",
+   "category": "相談",
+   "name": "相談支援センター ぐっどあどばんす",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区東山町２丁目12-１-１",
+   "phone": "078-945-8633",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社グッドケア",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.683052,
+    "lng": 135.163651
+   },
+   "official": {
+    "wam_no": "2830500134"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500134_53",
+   "resource_type": "facility",
+   "facility_no": "12830500134",
+   "category": "相談",
+   "name": "相談支援センター ぐっどあどばんす",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区東山町２丁目12-１-１",
+   "phone": "078-945-8633",
+   "service_type": "地域移行支援",
+   "corporation_name": "株式会社グッドケア",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.683052,
+    "lng": 135.163651
+   },
+   "official": {
+    "wam_no": "2830500134"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500134_54",
+   "resource_type": "facility",
+   "facility_no": "12830500134",
+   "category": "相談",
+   "name": "相談支援センター ぐっどあどばんす",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区東山町２丁目12-１-１",
+   "phone": "078-945-8633",
+   "service_type": "地域定着支援",
+   "corporation_name": "株式会社グッドケア",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.683052,
+    "lng": 135.163651
+   },
+   "official": {
+    "wam_no": "2830500134"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500142_52",
+   "resource_type": "facility",
+   "facility_no": "12830500142",
+   "category": "相談",
+   "name": "ジェルダ",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区水木通二丁目１番９号中山記念会館内",
+   "phone": "078-531-6340",
+   "url": "https://eyelight.eek.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人神戸アイライト協会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.675198,
+    "lng": 135.167297
+   },
+   "official": {
+    "wam_no": "2830500142"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830500159_52",
+   "resource_type": "facility",
+   "facility_no": "12830500159",
+   "category": "相談",
+   "name": "サンロード神戸",
+   "ward": "兵庫区",
+   "address": "兵庫県神戸市兵庫区大開通１丁目１-１　神鉄ビル６Ｆ",
+   "phone": "078-335-8723",
+   "url": "https://sun-village.net/office/sunroad-koube/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社サンヴィレッジ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.675617,
+    "lng": 135.169708
+   },
+   "official": {
+    "wam_no": "2830500159"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
    "resource_id": "12830600033_52",
    "resource_type": "facility",
    "facility_no": "12830600033",
@@ -32643,6 +34788,3136 @@
    },
    "source_flags": {
     "source": "wam_opendata",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800013_52",
+   "resource_type": "facility",
+   "facility_no": "12830800013",
+   "category": "相談",
+   "name": "たるみ障害者相談支援センター",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞7-2-3　西部在宅障害者福祉センター内",
+   "phone": "078-782-6661",
+   "url": "https://yohanekai.or.jp/place/east/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人ヨハネ会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.651768,
+    "lng": 135.042542
+   },
+   "official": {
+    "wam_no": "2830800013"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800013_53",
+   "resource_type": "facility",
+   "facility_no": "12830800013",
+   "category": "相談",
+   "name": "たるみ障害者相談支援センター",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞7-2-3　西部在宅障害者福祉センター内",
+   "phone": "078-782-6661",
+   "url": "https://yohanekai.or.jp/place/east/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人ヨハネ会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.651768,
+    "lng": 135.042542
+   },
+   "official": {
+    "wam_no": "2830800013"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800013_54",
+   "resource_type": "facility",
+   "facility_no": "12830800013",
+   "category": "相談",
+   "name": "たるみ障害者相談支援センター",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞7-2-3　西部在宅障害者福祉センター内",
+   "phone": "078-782-6661",
+   "url": "https://yohanekai.or.jp/place/east/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人ヨハネ会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.651768,
+    "lng": 135.042542
+   },
+   "official": {
+    "wam_no": "2830800013"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800021_52",
+   "resource_type": "facility",
+   "facility_no": "12830800021",
+   "category": "相談",
+   "name": "たるみみなみ障害者相談支援センター",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区日向２丁目２－４垂水日向ビル３階",
+   "phone": "078-704-3340",
+   "url": "https://www.sfsuisei.org/info/tarumi-minami/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人すいせい",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.630878,
+    "lng": 135.056641
+   },
+   "official": {
+    "wam_no": "2830800021"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800021_53",
+   "resource_type": "facility",
+   "facility_no": "12830800021",
+   "category": "相談",
+   "name": "たるみみなみ障害者相談支援センター",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区日向２丁目２－４垂水日向ビル３階",
+   "phone": "078-704-3340",
+   "url": "https://www.sfsuisei.org/info/tarumi-minami/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人すいせい",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.630878,
+    "lng": 135.056641
+   },
+   "official": {
+    "wam_no": "2830800021"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800070_52",
+   "resource_type": "facility",
+   "facility_no": "12830800070",
+   "category": "相談",
+   "name": "こぐまくらぶ",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区西舞子２丁目７番４号",
+   "phone": "078-201-6542",
+   "url": "https://kogumaclub.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人こぐまくらぶ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.638973,
+    "lng": 135.028229
+   },
+   "official": {
+    "wam_no": "2830800070"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800088_52",
+   "resource_type": "facility",
+   "facility_no": "12830800088",
+   "category": "相談",
+   "name": "神戸市西部療育センター",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区高丸8丁目11-14",
+   "phone": "078-708-0573",
+   "url": "https://www.city.kobe.lg.jp/a86732/seibubarrier-free.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "神戸市",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.642227,
+    "lng": 135.057205
+   },
+   "official": {
+    "wam_no": "2830800088"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800096_52",
+   "resource_type": "facility",
+   "facility_no": "12830800096",
+   "category": "相談",
+   "name": "ラ・リベルテ",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区下畑町498番地53 コ・クール垂水",
+   "phone": "078-798-7778",
+   "url": "https://www.qol-c.co.jp/la_liiberte/",
+   "service_type": "計画相談支援",
+   "corporation_name": "クオリティライフ株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.648941,
+    "lng": 135.089111
+   },
+   "official": {
+    "wam_no": "2830800096"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800161_52",
+   "resource_type": "facility",
+   "facility_no": "12830800161",
+   "category": "相談",
+   "name": "のぞみ",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区高丸７丁目７-17-101",
+   "phone": "078-380-6030",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社至誠一貫",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.640907,
+    "lng": 135.054688
+   },
+   "official": {
+    "wam_no": "2830800161"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800187_52",
+   "resource_type": "facility",
+   "facility_no": "12830800187",
+   "category": "相談",
+   "name": "ポライト",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞二丁目24番15号",
+   "phone": "078-742-7779",
+   "url": "https://u-no-enishi.com/free/care-polite",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社ゆうの縁",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.659519,
+    "lng": 135.045425
+   },
+   "official": {
+    "wam_no": "2830800187"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800187_53",
+   "resource_type": "facility",
+   "facility_no": "12830800187",
+   "category": "相談",
+   "name": "ポライト",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞二丁目24番15号",
+   "phone": "078-742-7779",
+   "url": "https://u-no-enishi.com/free/care-polite",
+   "service_type": "地域移行支援",
+   "corporation_name": "株式会社ゆうの縁",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.659519,
+    "lng": 135.045425
+   },
+   "official": {
+    "wam_no": "2830800187"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800187_54",
+   "resource_type": "facility",
+   "facility_no": "12830800187",
+   "category": "相談",
+   "name": "ポライト",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞二丁目24番15号",
+   "phone": "078-742-7779",
+   "url": "https://u-no-enishi.com/free/care-polite",
+   "service_type": "地域定着支援",
+   "corporation_name": "株式会社ゆうの縁",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.659519,
+    "lng": 135.045425
+   },
+   "official": {
+    "wam_no": "2830800187"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800195_52",
+   "resource_type": "facility",
+   "facility_no": "12830800195",
+   "category": "相談",
+   "name": "ライフサポートｈａnａ",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区星陵台四丁目４番22号　リッツハイツ星陵台303号室",
+   "phone": "078-754-8156",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社ｔｓｕｎａｇｕ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.646969,
+    "lng": 135.050186
+   },
+   "official": {
+    "wam_no": "2830800195"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800203_52",
+   "resource_type": "facility",
+   "facility_no": "12830800203",
+   "category": "相談",
+   "name": "相談支援センター懸け橋",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区桃山台四丁目８-８-103号",
+   "phone": "078-742-7533",
+   "url": "https://www.kakehashi1223.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人懸け橋",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.657993,
+    "lng": 135.079773
+   },
+   "official": {
+    "wam_no": "2830800203"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800211_52",
+   "resource_type": "facility",
+   "facility_no": "12830800211",
+   "category": "相談",
+   "name": "ひなた",
+   "ward": "垂水区",
+   "address": "兵庫県神戸市垂水区本多聞１丁目６-14グランデール本多聞402号",
+   "phone": "078-762-5401",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社縁counter",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.653526,
+    "lng": 135.039093
+   },
+   "official": {
+    "wam_no": "2830800211"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12830800229_52",
+   "resource_type": "facility",
+   "facility_no": "12830800229",
+   "category": "相談",
+   "name": "計画相談支援 ほっとプラン",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区学園西町４丁目１　１-03号",
+   "phone": "078-798-6246",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人ライフカラーサポート",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.683868,
+    "lng": 135.049759
+   },
+   "official": {
+    "wam_no": "2830800229"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000015_52",
+   "resource_type": "facility",
+   "facility_no": "12835000015",
+   "category": "相談",
+   "name": "ほくしん障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区藤原台中町１丁目２番２号 エコール・リラ１Ｆ",
+   "phone": "078-982-1122",
+   "url": "https://www.sw-friend.com/soudan.html",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人フレンド",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.821514,
+    "lng": 135.220642
+   },
+   "official": {
+    "wam_no": "2835000015"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000015_53",
+   "resource_type": "facility",
+   "facility_no": "12835000015",
+   "category": "相談",
+   "name": "ほくしん障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区藤原台中町１丁目２番２号 エコール・リラ１Ｆ",
+   "phone": "078-982-1122",
+   "url": "https://www.sw-friend.com/soudan.html",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人フレンド",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.821514,
+    "lng": 135.220642
+   },
+   "official": {
+    "wam_no": "2835000015"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000015_54",
+   "resource_type": "facility",
+   "facility_no": "12835000015",
+   "category": "相談",
+   "name": "ほくしん障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区藤原台中町１丁目２番２号 エコール・リラ１Ｆ",
+   "phone": "078-982-1122",
+   "url": "https://www.sw-friend.com/soudan.html",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人フレンド",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.821514,
+    "lng": 135.220642
+   },
+   "official": {
+    "wam_no": "2835000015"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000023_52",
+   "resource_type": "facility",
+   "facility_no": "12835000023",
+   "category": "相談",
+   "name": "たにがみ障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区谷上東町８－２１シャトーノールデューⅡ1階",
+   "phone": "078-582-4431",
+   "url": "https://kagayaki-kobe.jp/tanigami-support/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人かがやき神戸",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.762955,
+    "lng": 135.17218
+   },
+   "official": {
+    "wam_no": "2835000023"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000023_53",
+   "resource_type": "facility",
+   "facility_no": "12835000023",
+   "category": "相談",
+   "name": "たにがみ障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区谷上東町８－２１シャトーノールデューⅡ1階",
+   "phone": "078-582-4431",
+   "url": "https://kagayaki-kobe.jp/tanigami-support/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人かがやき神戸",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.762955,
+    "lng": 135.17218
+   },
+   "official": {
+    "wam_no": "2835000023"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000049_52",
+   "resource_type": "facility",
+   "facility_no": "12835000049",
+   "category": "相談",
+   "name": "陽気会相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野中町２丁目５番19号",
+   "phone": "078-981-7303",
+   "url": "https://youkikai.or.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人 陽気会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.825153,
+    "lng": 135.226135
+   },
+   "official": {
+    "wam_no": "2835000049"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000049_53",
+   "resource_type": "facility",
+   "facility_no": "12835000049",
+   "category": "相談",
+   "name": "陽気会相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野中町２丁目５番19号",
+   "phone": "078-981-7303",
+   "url": "https://youkikai.or.jp/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人 陽気会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.825153,
+    "lng": 135.226135
+   },
+   "official": {
+    "wam_no": "2835000049"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000049_54",
+   "resource_type": "facility",
+   "facility_no": "12835000049",
+   "category": "相談",
+   "name": "陽気会相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野中町２丁目５番19号",
+   "phone": "078-981-7303",
+   "url": "https://youkikai.or.jp/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人 陽気会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.825153,
+    "lng": 135.226135
+   },
+   "official": {
+    "wam_no": "2835000049"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000056_52",
+   "resource_type": "facility",
+   "facility_no": "12835000056",
+   "category": "相談",
+   "name": "地域コーディネートセンターぽてと",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区山田町上谷上字古々山29-221カワイケビル３階",
+   "phone": "078-581-3796",
+   "url": "https://www.hiyashinsu.org/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人ひやしんす",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.780319,
+    "lng": 135.192398
+   },
+   "official": {
+    "wam_no": "2835000056"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000056_53",
+   "resource_type": "facility",
+   "facility_no": "12835000056",
+   "category": "相談",
+   "name": "地域コーディネートセンターぽてと",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区山田町上谷上字古々山29-221カワイケビル３階",
+   "phone": "078-581-3796",
+   "url": "https://www.hiyashinsu.org/",
+   "service_type": "地域移行支援",
+   "corporation_name": "特定非営利活動法人ひやしんす",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.780319,
+    "lng": 135.192398
+   },
+   "official": {
+    "wam_no": "2835000056"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000056_54",
+   "resource_type": "facility",
+   "facility_no": "12835000056",
+   "category": "相談",
+   "name": "地域コーディネートセンターぽてと",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区山田町上谷上字古々山29-221カワイケビル３階",
+   "phone": "078-581-3796",
+   "url": "https://www.hiyashinsu.org/",
+   "service_type": "地域定着支援",
+   "corporation_name": "特定非営利活動法人ひやしんす",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.780319,
+    "lng": 135.192398
+   },
+   "official": {
+    "wam_no": "2835000056"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000072_52",
+   "resource_type": "facility",
+   "facility_no": "12835000072",
+   "category": "相談",
+   "name": "指定相談支援事業所 しらゆり",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区鈴蘭台東町１丁目８-16　扇野ビル２階",
+   "phone": "078-904-7111",
+   "url": "https://shirayuri-gakuen.or.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人白百合学園",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.722206,
+    "lng": 135.14682
+   },
+   "official": {
+    "wam_no": "2835000072"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000080_52",
+   "resource_type": "facility",
+   "facility_no": "12835000080",
+   "category": "相談",
+   "name": "相談支援事業所 めぐみ",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区若葉台4丁目2-17",
+   "phone": "078-597-7500",
+   "url": "https://keisenryo.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人恵泉寮",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.739483,
+    "lng": 135.153244
+   },
+   "official": {
+    "wam_no": "2835000080"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000080_53",
+   "resource_type": "facility",
+   "facility_no": "12835000080",
+   "category": "相談",
+   "name": "相談支援事業所 めぐみ",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区若葉台4丁目2-17",
+   "phone": "078-597-7500",
+   "url": "https://keisenryo.com/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人恵泉寮",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.739483,
+    "lng": 135.153244
+   },
+   "official": {
+    "wam_no": "2835000080"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000080_54",
+   "resource_type": "facility",
+   "facility_no": "12835000080",
+   "category": "相談",
+   "name": "相談支援事業所 めぐみ",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区若葉台4丁目2-17",
+   "phone": "078-597-7500",
+   "url": "https://keisenryo.com/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人恵泉寮",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.739483,
+    "lng": 135.153244
+   },
+   "official": {
+    "wam_no": "2835000080"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000106_52",
+   "resource_type": "facility",
+   "facility_no": "12835000106",
+   "category": "相談",
+   "name": "相談支援事業所 あさがお",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野町有野3419-1",
+   "phone": "078-981-5103",
+   "url": "https://yuwafukushikai.web.fc2.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人ゆうわ福祉会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.807121,
+    "lng": 135.214294
+   },
+   "official": {
+    "wam_no": "2835000106"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000155_52",
+   "resource_type": "facility",
+   "facility_no": "12835000155",
+   "category": "相談",
+   "name": "マザーリーフ相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野町有野944-2",
+   "phone": "078-595-7891",
+   "url": "https://motherleaf.group/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人マザーリーフ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.807896,
+    "lng": 135.217972
+   },
+   "official": {
+    "wam_no": "2835000155"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000163_52",
+   "resource_type": "facility",
+   "facility_no": "12835000163",
+   "category": "相談",
+   "name": "相談支援事業所 ハイ・にこ・ポン",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野町有野1079-7",
+   "phone": "078-982-0825",
+   "url": "https://www.hi-niko-pon.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人神戸総合支援センターｈｅａｒｔ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.811935,
+    "lng": 135.219208
+   },
+   "official": {
+    "wam_no": "2835000163"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000171_52",
+   "resource_type": "facility",
+   "facility_no": "12835000171",
+   "category": "相談",
+   "name": "きた障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区鈴蘭台西町１-26-２",
+   "phone": "078-592-1371",
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.725891,
+    "lng": 135.145508
+   },
+   "official": {
+    "wam_no": "2835000171"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000171_53",
+   "resource_type": "facility",
+   "facility_no": "12835000171",
+   "category": "相談",
+   "name": "きた障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区鈴蘭台西町１-26-２",
+   "phone": "078-592-1371",
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.725891,
+    "lng": 135.145508
+   },
+   "official": {
+    "wam_no": "2835000171"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000171_54",
+   "resource_type": "facility",
+   "facility_no": "12835000171",
+   "category": "相談",
+   "name": "きた障害者相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区鈴蘭台西町１-26-２",
+   "phone": "078-592-1371",
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.725891,
+    "lng": 135.145508
+   },
+   "official": {
+    "wam_no": "2835000171"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000189_52",
+   "resource_type": "facility",
+   "facility_no": "12835000189",
+   "category": "相談",
+   "name": "くすのき会相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区鈴蘭台南町９丁目１-14",
+   "phone": "078-597-7382",
+   "url": "https://kusunokikai.org/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人くすのき会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.718945,
+    "lng": 135.147217
+   },
+   "official": {
+    "wam_no": "2835000189"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000197_52",
+   "resource_type": "facility",
+   "facility_no": "12835000197",
+   "category": "相談",
+   "name": "ありまこうげん相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区長尾町上津4663番地の３",
+   "phone": "078-597-7369",
+   "url": "https://www.arimakougen.or.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会医療法人寿栄会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.886673,
+    "lng": 135.174118
+   },
+   "official": {
+    "wam_no": "2835000197"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000197_53",
+   "resource_type": "facility",
+   "facility_no": "12835000197",
+   "category": "相談",
+   "name": "ありまこうげん相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区長尾町上津4663番地の３",
+   "phone": "078-597-7369",
+   "url": "https://www.arimakougen.or.jp/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会医療法人寿栄会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.886673,
+    "lng": 135.174118
+   },
+   "official": {
+    "wam_no": "2835000197"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000197_54",
+   "resource_type": "facility",
+   "facility_no": "12835000197",
+   "category": "相談",
+   "name": "ありまこうげん相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区長尾町上津4663番地の３",
+   "phone": "078-597-7369",
+   "url": "https://www.arimakougen.or.jp/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会医療法人寿栄会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.886673,
+    "lng": 135.174118
+   },
+   "official": {
+    "wam_no": "2835000197"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000213_52",
+   "resource_type": "facility",
+   "facility_no": "12835000213",
+   "category": "相談",
+   "name": "みどりまち相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区緑町７丁目18－25",
+   "phone": "078-958-5019",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社パートナーズ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.74456,
+    "lng": 135.151154
+   },
+   "official": {
+    "wam_no": "2835000213"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000213_53",
+   "resource_type": "facility",
+   "facility_no": "12835000213",
+   "category": "相談",
+   "name": "みどりまち相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区緑町７丁目18－25",
+   "phone": "078-958-5019",
+   "service_type": "地域移行支援",
+   "corporation_name": "合同会社パートナーズ",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.74456,
+    "lng": 135.151154
+   },
+   "official": {
+    "wam_no": "2835000213"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000213_54",
+   "resource_type": "facility",
+   "facility_no": "12835000213",
+   "category": "相談",
+   "name": "みどりまち相談支援事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区緑町７丁目18－25",
+   "phone": "078-958-5019",
+   "service_type": "地域定着支援",
+   "corporation_name": "合同会社パートナーズ",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.74456,
+    "lng": 135.151154
+   },
+   "official": {
+    "wam_no": "2835000213"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000221_52",
+   "resource_type": "facility",
+   "facility_no": "12835000221",
+   "category": "相談",
+   "name": "かいてき支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区南五葉１丁目３番17号",
+   "phone": "078-597-8855",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社かいてき介護サービス",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.725193,
+    "lng": 135.135742
+   },
+   "official": {
+    "wam_no": "2835000221"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000239_52",
+   "resource_type": "facility",
+   "facility_no": "12835000239",
+   "category": "相談",
+   "name": "ぷちおてだま障害福祉サービスの相談ができる事業所",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区唐櫃台２-23-８",
+   "phone": "078-959-5111",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社おてだま",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.790924,
+    "lng": 135.212112
+   },
+   "official": {
+    "wam_no": "2835000239"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000247_52",
+   "resource_type": "facility",
+   "facility_no": "12835000247",
+   "category": "相談",
+   "name": "相談支援事業所 いごころ",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区有野町唐櫃4311番地の１",
+   "phone": "078-904-6211",
+   "url": "https://gradationplace.wixsite.com/my-site-3",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社 レガラ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.781654,
+    "lng": 135.199692
+   },
+   "official": {
+    "wam_no": "2835000247"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000254_52",
+   "resource_type": "facility",
+   "facility_no": "12835000254",
+   "category": "相談",
+   "name": "アテンティブ相談支援センター",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区山田町小部字宮ノ前２番地の１",
+   "phone": "078-597-7157",
+   "service_type": "計画相談支援",
+   "corporation_name": "アテンティブ株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.731087,
+    "lng": 135.150986
+   },
+   "official": {
+    "wam_no": "2835000254"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000262_52",
+   "resource_type": "facility",
+   "facility_no": "12835000262",
+   "category": "相談",
+   "name": "さんらいず",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区広陵町６丁目174-１　ジョイントセンター東棟６・７号室",
+   "phone": "078-583-1580",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社健伸会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.747627,
+    "lng": 135.158707
+   },
+   "official": {
+    "wam_no": "2835000262"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000262_53",
+   "resource_type": "facility",
+   "facility_no": "12835000262",
+   "category": "相談",
+   "name": "さんらいず",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区広陵町６丁目174-１　ジョイントセンター東棟６・７号室",
+   "phone": "078-583-1580",
+   "service_type": "地域移行支援",
+   "corporation_name": "合同会社健伸会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.747627,
+    "lng": 135.158707
+   },
+   "official": {
+    "wam_no": "2835000262"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000262_54",
+   "resource_type": "facility",
+   "facility_no": "12835000262",
+   "category": "相談",
+   "name": "さんらいず",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区広陵町６丁目174-１　ジョイントセンター東棟６・７号室",
+   "phone": "078-583-1580",
+   "service_type": "地域定着支援",
+   "corporation_name": "合同会社健伸会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.747627,
+    "lng": 135.158707
+   },
+   "official": {
+    "wam_no": "2835000262"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835000270_52",
+   "resource_type": "facility",
+   "facility_no": "12835000270",
+   "category": "相談",
+   "name": "相談支援事業所音の羽",
+   "ward": "北区",
+   "address": "兵庫県神戸市北区南五葉４丁目１-27",
+   "phone": "078-595-8838",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社スマイル・ライフ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.720448,
+    "lng": 135.135681
+   },
+   "official": {
+    "wam_no": "2835000270"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100013_52",
+   "resource_type": "facility",
+   "facility_no": "12835100013",
+   "category": "相談",
+   "name": "たちばな障害者相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区橘通３－４－１　神戸市総合福祉センター１Ｆ",
+   "phone": "078-367-6651",
+   "url": "https://www.shinryoku.or.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149
+   },
+   "official": {
+    "wam_no": "2835100013"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100013_53",
+   "resource_type": "facility",
+   "facility_no": "12835100013",
+   "category": "相談",
+   "name": "たちばな障害者相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区橘通３－４－１　神戸市総合福祉センター１Ｆ",
+   "phone": "078-367-6651",
+   "url": "https://www.shinryoku.or.jp/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149
+   },
+   "official": {
+    "wam_no": "2835100013"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100013_54",
+   "resource_type": "facility",
+   "facility_no": "12835100013",
+   "category": "相談",
+   "name": "たちばな障害者相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区橘通３－４－１　神戸市総合福祉センター１Ｆ",
+   "phone": "078-367-6651",
+   "url": "https://www.shinryoku.or.jp/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人新緑福祉会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.681423,
+    "lng": 135.174149
+   },
+   "official": {
+    "wam_no": "2835100013"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100021_52",
+   "resource_type": "facility",
+   "facility_no": "12835100021",
+   "category": "相談",
+   "name": "中央相談室",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区吾妻通4-1-6神戸市生涯学習支援センター北棟2階",
+   "phone": "078-262-7511",
+   "url": "http://chuomutumikai.com",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人中央むつみ会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.697968,
+    "lng": 135.205063
+   },
+   "official": {
+    "wam_no": "2835100021"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100021_53",
+   "resource_type": "facility",
+   "facility_no": "12835100021",
+   "category": "相談",
+   "name": "中央相談室",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区吾妻通4-1-6神戸市生涯学習支援センター北棟2階",
+   "phone": "078-262-7511",
+   "url": "http://chuomutumikai.com",
+   "service_type": "地域移行支援",
+   "corporation_name": "特定非営利活動法人中央むつみ会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.697968,
+    "lng": 135.205063
+   },
+   "official": {
+    "wam_no": "2835100021"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100021_54",
+   "resource_type": "facility",
+   "facility_no": "12835100021",
+   "category": "相談",
+   "name": "中央相談室",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区吾妻通4-1-6神戸市生涯学習支援センター北棟2階",
+   "phone": "078-262-7511",
+   "url": "http://chuomutumikai.com",
+   "service_type": "地域定着支援",
+   "corporation_name": "特定非営利活動法人中央むつみ会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.697968,
+    "lng": 135.205063
+   },
+   "official": {
+    "wam_no": "2835100021"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100070_52",
+   "resource_type": "facility",
+   "facility_no": "12835100070",
+   "category": "相談",
+   "name": "あんじゅ総合相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区国香通一丁目１－17、3F",
+   "phone": "078-855-5858",
+   "url": "https://ange-field.hp.peraichi.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人ライフフィールド会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.704124,
+    "lng": 135.206024
+   },
+   "official": {
+    "wam_no": "2835100070"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100070_53",
+   "resource_type": "facility",
+   "facility_no": "12835100070",
+   "category": "相談",
+   "name": "あんじゅ総合相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区国香通一丁目１－17、3F",
+   "phone": "078-855-5858",
+   "url": "https://ange-field.hp.peraichi.com/",
+   "service_type": "地域移行支援",
+   "corporation_name": "一般社団法人ライフフィールド会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.704124,
+    "lng": 135.206024
+   },
+   "official": {
+    "wam_no": "2835100070"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100070_54",
+   "resource_type": "facility",
+   "facility_no": "12835100070",
+   "category": "相談",
+   "name": "あんじゅ総合相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区国香通一丁目１－17、3F",
+   "phone": "078-855-5858",
+   "url": "https://ange-field.hp.peraichi.com/",
+   "service_type": "地域定着支援",
+   "corporation_name": "一般社団法人ライフフィールド会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.704124,
+    "lng": 135.206024
+   },
+   "official": {
+    "wam_no": "2835100070"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100088_52",
+   "resource_type": "facility",
+   "facility_no": "12835100088",
+   "category": "相談",
+   "name": "相談支援事業所誕生日ありがとう",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区相生町四丁目３番１号　神戸ストークビル８０５",
+   "phone": "078-381-6428",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人誕生日ありがとう運動本部",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.678482,
+    "lng": 135.177643
+   },
+   "official": {
+    "wam_no": "2835100088"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100088_53",
+   "resource_type": "facility",
+   "facility_no": "12835100088",
+   "category": "相談",
+   "name": "相談支援事業所誕生日ありがとう",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区相生町四丁目３番１号　神戸ストークビル８０５",
+   "phone": "078-381-6428",
+   "service_type": "地域移行支援",
+   "corporation_name": "特定非営利活動法人誕生日ありがとう運動本部",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.678482,
+    "lng": 135.177643
+   },
+   "official": {
+    "wam_no": "2835100088"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100088_54",
+   "resource_type": "facility",
+   "facility_no": "12835100088",
+   "category": "相談",
+   "name": "相談支援事業所誕生日ありがとう",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区相生町四丁目３番１号　神戸ストークビル８０５",
+   "phone": "078-381-6428",
+   "service_type": "地域定着支援",
+   "corporation_name": "特定非営利活動法人誕生日ありがとう運動本部",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.678482,
+    "lng": 135.177643
+   },
+   "official": {
+    "wam_no": "2835100088"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100112_52",
+   "resource_type": "facility",
+   "facility_no": "12835100112",
+   "category": "相談",
+   "name": "いそがみ障害者相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区磯上通３丁目１-32　こうべ市民福祉交流センター",
+   "phone": "078-200-5611",
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人 神戸市社会福祉協議会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.692993,
+    "lng": 135.201996
+   },
+   "official": {
+    "wam_no": "2835100112"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100112_53",
+   "resource_type": "facility",
+   "facility_no": "12835100112",
+   "category": "相談",
+   "name": "いそがみ障害者相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区磯上通３丁目１-32　こうべ市民福祉交流センター",
+   "phone": "078-200-5611",
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人 神戸市社会福祉協議会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.692993,
+    "lng": 135.201996
+   },
+   "official": {
+    "wam_no": "2835100112"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100112_54",
+   "resource_type": "facility",
+   "facility_no": "12835100112",
+   "category": "相談",
+   "name": "いそがみ障害者相談支援センター",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区磯上通３丁目１-32　こうべ市民福祉交流センター",
+   "phone": "078-200-5611",
+   "url": "https://www.with-kobe.or.jp/zaitaku/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人 神戸市社会福祉協議会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.692993,
+    "lng": 135.201996
+   },
+   "official": {
+    "wam_no": "2835100112"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100138_52",
+   "resource_type": "facility",
+   "facility_no": "12835100138",
+   "category": "相談",
+   "name": "ＣＯＣＯソーシャルデザイン 神戸",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区八幡通三丁目２-11　芙蓉ビル東館３階",
+   "phone": "078-600-0522",
+   "service_type": "計画相談支援",
+   "corporation_name": "ＣＯＣＯソーシャルデザイン株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.690865,
+    "lng": 135.197403
+   },
+   "official": {
+    "wam_no": "2835100138"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100179_52",
+   "resource_type": "facility",
+   "facility_no": "12835100179",
+   "category": "相談",
+   "name": "相談支援事業所link",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区坂口通５-２-３ＴＭハイツ101号",
+   "phone": "078-341-0039",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社ロイヤルライフ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.706913,
+    "lng": 135.20784
+   },
+   "official": {
+    "wam_no": "2835100179"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100187_52",
+   "resource_type": "facility",
+   "facility_no": "12835100187",
+   "category": "相談",
+   "name": "ＮＩＮＯ障がい児・者相談支援センター神戸三宮",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区二宮町三丁目５番16号三宮パークハイム102号室",
+   "phone": "07090722228",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人日本発達障がい支援基金",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.699188,
+    "lng": 135.19632
+   },
+   "official": {
+    "wam_no": "2835100187"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100195_52",
+   "resource_type": "facility",
+   "facility_no": "12835100195",
+   "category": "相談",
+   "name": "アイル相談支援事業所",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区栄町通５丁目２番16号イトーピア栄町通402号室",
+   "phone": "078-335-7322",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社アビリティサポート",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.684284,
+    "lng": 135.182175
+   },
+   "official": {
+    "wam_no": "2835100195"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100211_52",
+   "resource_type": "facility",
+   "facility_no": "12835100211",
+   "category": "相談",
+   "name": "サリュ",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区雲井通１丁目１-１ツイン雲井FLEX21　205号",
+   "phone": "07031983905",
+   "url": "https://salut.career-support.works/",
+   "service_type": "計画相談支援",
+   "corporation_name": "有限会社キャリアサポート",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.696911,
+    "lng": 135.201172
+   },
+   "official": {
+    "wam_no": "2835100211"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100211_53",
+   "resource_type": "facility",
+   "facility_no": "12835100211",
+   "category": "相談",
+   "name": "サリュ",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区雲井通１丁目１-１ツイン雲井FLEX21　205号",
+   "phone": "07031983905",
+   "url": "https://salut.career-support.works/",
+   "service_type": "地域移行支援",
+   "corporation_name": "有限会社キャリアサポート",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.696911,
+    "lng": 135.201172
+   },
+   "official": {
+    "wam_no": "2835100211"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100211_54",
+   "resource_type": "facility",
+   "facility_no": "12835100211",
+   "category": "相談",
+   "name": "サリュ",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区雲井通１丁目１-１ツイン雲井FLEX21　205号",
+   "phone": "07031983905",
+   "url": "https://salut.career-support.works/",
+   "service_type": "地域定着支援",
+   "corporation_name": "有限会社キャリアサポート",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.696911,
+    "lng": 135.201172
+   },
+   "official": {
+    "wam_no": "2835100211"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100229_52",
+   "resource_type": "facility",
+   "facility_no": "12835100229",
+   "category": "相談",
+   "name": "Lit相談支援事業所",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区元町通二丁目５番14号　キヨシマビル本館２F-E",
+   "phone": "078-381-9867",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社Lit",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.688087,
+    "lng": 135.18692
+   },
+   "official": {
+    "wam_no": "2835100229"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100237_52",
+   "resource_type": "facility",
+   "facility_no": "12835100237",
+   "category": "相談",
+   "name": "ひょうかれん相談支援事業所",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区坂口通二丁目１番１号",
+   "phone": "078-891-3871",
+   "url": "https://hyoukaren.or.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "公益社団法人兵庫県精神福祉家族会連合会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.707878,
+    "lng": 135.211884
+   },
+   "official": {
+    "wam_no": "2835100237"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100237_53",
+   "resource_type": "facility",
+   "facility_no": "12835100237",
+   "category": "相談",
+   "name": "ひょうかれん相談支援事業所",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区坂口通二丁目１番１号",
+   "phone": "078-891-3871",
+   "url": "https://hyoukaren.or.jp/",
+   "service_type": "地域移行支援",
+   "corporation_name": "公益社団法人兵庫県精神福祉家族会連合会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.707878,
+    "lng": 135.211884
+   },
+   "official": {
+    "wam_no": "2835100237"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100237_54",
+   "resource_type": "facility",
+   "facility_no": "12835100237",
+   "category": "相談",
+   "name": "ひょうかれん相談支援事業所",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区坂口通二丁目１番１号",
+   "phone": "078-891-3871",
+   "url": "https://hyoukaren.or.jp/",
+   "service_type": "地域定着支援",
+   "corporation_name": "公益社団法人兵庫県精神福祉家族会連合会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.707878,
+    "lng": 135.211884
+   },
+   "official": {
+    "wam_no": "2835100237"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100252_52",
+   "resource_type": "facility",
+   "facility_no": "12835100252",
+   "category": "相談",
+   "name": "子育て相談室 巣ばこ",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区北長狭通６丁目１-11大和研装ビル６F",
+   "phone": "078-335-5086",
+   "url": "https://plumeria-m.amebaownd.com",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社プルメリア",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.686886,
+    "lng": 135.181839
+   },
+   "official": {
+    "wam_no": "2835100252"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835100260_52",
+   "resource_type": "facility",
+   "facility_no": "12835100260",
+   "category": "相談",
+   "name": "相談支援事業所そらまめ",
+   "ward": "中央区",
+   "address": "兵庫県神戸市中央区中島通一丁目４番２号",
+   "phone": "09011502142",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社Ｂｅａｎｓ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.713676,
+    "lng": 135.209778
+   },
+   "official": {
+    "wam_no": "2835100260"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200011_52",
+   "resource_type": "facility",
+   "facility_no": "12835200011",
+   "category": "相談",
+   "name": "たまつあけぼの障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区曙町1070",
+   "phone": "078-927-4171",
+   "url": "https://www.hwc.or.jp/rihacenter/sougousoudan/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人兵庫県社会福祉事業団",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.670815,
+    "lng": 134.976166
+   },
+   "official": {
+    "wam_no": "2835200011"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200011_53",
+   "resource_type": "facility",
+   "facility_no": "12835200011",
+   "category": "相談",
+   "name": "たまつあけぼの障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区曙町1070",
+   "phone": "078-927-4171",
+   "url": "https://www.hwc.or.jp/rihacenter/sougousoudan/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人兵庫県社会福祉事業団",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.670815,
+    "lng": 134.976166
+   },
+   "official": {
+    "wam_no": "2835200011"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200037_52",
+   "resource_type": "facility",
+   "facility_no": "12835200037",
+   "category": "相談",
+   "name": "にしこうべ障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区井吹台東町１－１－１　西神南センタービル７階",
+   "phone": "078-996-9820",
+   "url": "https://kagayaki-kobe.jp/nishi-support/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人かがやき神戸",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.700405,
+    "lng": 135.03125
+   },
+   "official": {
+    "wam_no": "2835200037"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200037_53",
+   "resource_type": "facility",
+   "facility_no": "12835200037",
+   "category": "相談",
+   "name": "にしこうべ障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区井吹台東町１－１－１　西神南センタービル７階",
+   "phone": "078-996-9820",
+   "url": "https://kagayaki-kobe.jp/nishi-support/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人かがやき神戸",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.700405,
+    "lng": 135.03125
+   },
+   "official": {
+    "wam_no": "2835200037"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200037_54",
+   "resource_type": "facility",
+   "facility_no": "12835200037",
+   "category": "相談",
+   "name": "にしこうべ障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区井吹台東町１－１－１　西神南センタービル７階",
+   "phone": "078-996-9820",
+   "url": "https://kagayaki-kobe.jp/nishi-support/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人かがやき神戸",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.700405,
+    "lng": 135.03125
+   },
+   "official": {
+    "wam_no": "2835200037"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200052_52",
+   "resource_type": "facility",
+   "facility_no": "12835200052",
+   "category": "相談",
+   "name": "地域支援事業所 ぱれっと",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区枝吉４丁目127　森ビル103",
+   "phone": "078-920-1113",
+   "url": "https://npotks.net/soudan",
+   "service_type": "計画相談支援",
+   "corporation_name": "NPO法人 ぱれっと",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.66853,
+    "lng": 134.977539
+   },
+   "official": {
+    "wam_no": "2835200052"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200052_53",
+   "resource_type": "facility",
+   "facility_no": "12835200052",
+   "category": "相談",
+   "name": "地域支援事業所 ぱれっと",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区枝吉４丁目127　森ビル103",
+   "phone": "078-920-1113",
+   "url": "https://npotks.net/soudan",
+   "service_type": "地域移行支援",
+   "corporation_name": "NPO法人 ぱれっと",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.66853,
+    "lng": 134.977539
+   },
+   "official": {
+    "wam_no": "2835200052"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200052_54",
+   "resource_type": "facility",
+   "facility_no": "12835200052",
+   "category": "相談",
+   "name": "地域支援事業所 ぱれっと",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区枝吉４丁目127　森ビル103",
+   "phone": "078-920-1113",
+   "url": "https://npotks.net/soudan",
+   "service_type": "地域定着支援",
+   "corporation_name": "NPO法人 ぱれっと",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.66853,
+    "lng": 134.977539
+   },
+   "official": {
+    "wam_no": "2835200052"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200060_52",
+   "resource_type": "facility",
+   "facility_no": "12835200060",
+   "category": "相談",
+   "name": "樅の木相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区神出町南619番地",
+   "phone": "078-964-3924",
+   "url": "https://www.mominoki-kobe.net/facility/support-center/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人樅の木福祉会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.740204,
+    "lng": 134.994614
+   },
+   "official": {
+    "wam_no": "2835200060"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200078_52",
+   "resource_type": "facility",
+   "facility_no": "12835200078",
+   "category": "相談",
+   "name": "栞",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区岩岡町西脇833番地",
+   "phone": "07033321131",
+   "url": "http://www.tohokai.jp/support/shiori.asp",
+   "service_type": "計画相談支援",
+   "corporation_name": "医療法人社団東峰会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.702259,
+    "lng": 134.933243
+   },
+   "official": {
+    "wam_no": "2835200078"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200078_53",
+   "resource_type": "facility",
+   "facility_no": "12835200078",
+   "category": "相談",
+   "name": "栞",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区岩岡町西脇833番地",
+   "phone": "07033321131",
+   "url": "http://www.tohokai.jp/support/shiori.asp",
+   "service_type": "地域移行支援",
+   "corporation_name": "医療法人社団東峰会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.702259,
+    "lng": 134.933243
+   },
+   "official": {
+    "wam_no": "2835200078"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200078_54",
+   "resource_type": "facility",
+   "facility_no": "12835200078",
+   "category": "相談",
+   "name": "栞",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区岩岡町西脇833番地",
+   "phone": "07033321131",
+   "url": "http://www.tohokai.jp/support/shiori.asp",
+   "service_type": "地域定着支援",
+   "corporation_name": "医療法人社団東峰会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.702259,
+    "lng": 134.933243
+   },
+   "official": {
+    "wam_no": "2835200078"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200094_52",
+   "resource_type": "facility",
+   "facility_no": "12835200094",
+   "category": "相談",
+   "name": "相談支援事業所 交換日記",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区大津和2丁目7-10　ベルウェスト104号",
+   "phone": "078-975-5495",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社ソーシャルケアサービス",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.67038,
+    "lng": 135.029465
+   },
+   "official": {
+    "wam_no": "2835200094"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200102_52",
+   "resource_type": "facility",
+   "facility_no": "12835200102",
+   "category": "相談",
+   "name": "特定相談支援事業所リーフ西神",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区竹の台5丁目19-21",
+   "phone": "078-962-4403",
+   "url": "https://asuaru-kobe.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社アスアル",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.716476,
+    "lng": 135.009384
+   },
+   "official": {
+    "wam_no": "2835200102"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200110_52",
+   "resource_type": "facility",
+   "facility_no": "12835200110",
+   "category": "相談",
+   "name": "ライフデザイン",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区宮下２丁目３番７号 ３階",
+   "phone": "078-202-8347",
+   "url": "https://shindo-life-design.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "株式会社進藤ライフデザイン",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.688976,
+    "lng": 134.97757
+   },
+   "official": {
+    "wam_no": "2835200110"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200128_52",
+   "resource_type": "facility",
+   "facility_no": "12835200128",
+   "category": "相談",
+   "name": "ひらのせいしん障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区春日台5丁目174-10",
+   "phone": "078-962-5512",
+   "url": "https://www.with-kobe.or.jp/zaitaku/consultation/障害相談/",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.702614,
+    "lng": 134.988342
+   },
+   "official": {
+    "wam_no": "2835200128"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200128_53",
+   "resource_type": "facility",
+   "facility_no": "12835200128",
+   "category": "相談",
+   "name": "ひらのせいしん障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区春日台5丁目174-10",
+   "phone": "078-962-5512",
+   "url": "https://www.with-kobe.or.jp/zaitaku/consultation/障害相談/",
+   "service_type": "地域移行支援",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.702614,
+    "lng": 134.988342
+   },
+   "official": {
+    "wam_no": "2835200128"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200128_54",
+   "resource_type": "facility",
+   "facility_no": "12835200128",
+   "category": "相談",
+   "name": "ひらのせいしん障害者相談支援センター",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区春日台5丁目174-10",
+   "phone": "078-962-5512",
+   "url": "https://www.with-kobe.or.jp/zaitaku/consultation/障害相談/",
+   "service_type": "地域定着支援",
+   "corporation_name": "社会福祉法人神戸市社会福祉協議会",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.702614,
+    "lng": 134.988342
+   },
+   "official": {
+    "wam_no": "2835200128"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200136_52",
+   "resource_type": "facility",
+   "facility_no": "12835200136",
+   "category": "相談",
+   "name": "相談支援事業所リガールあゆみ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区神出町宝勢字辻堂西858-1",
+   "phone": "078-965-2110",
+   "url": "https://kobeayumi.or.jp/facilities/legalayumi",
+   "service_type": "計画相談支援",
+   "corporation_name": "社会福祉法人神戸あゆみの会",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.735378,
+    "lng": 134.973938
+   },
+   "official": {
+    "wam_no": "2835200136"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200144_52",
+   "resource_type": "facility",
+   "facility_no": "12835200144",
+   "category": "相談",
+   "name": "相談支援事業所078",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区南別府１丁目19-４-201",
+   "phone": "08042440780",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人Ｊｏｂｓ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.671169,
+    "lng": 135.020081
+   },
+   "official": {
+    "wam_no": "2835200144"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200169_52",
+   "resource_type": "facility",
+   "facility_no": "12835200169",
+   "category": "相談",
+   "name": "フェザント",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区狩場台二丁目６番地の８",
+   "phone": "078-223-5351",
+   "url": "http://www.eonet.ne.jp/~2018hyogokaribao/",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人キッピーズクラブ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.720058,
+    "lng": 135.034805
+   },
+   "official": {
+    "wam_no": "2835200169"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200177_52",
+   "resource_type": "facility",
+   "facility_no": "12835200177",
+   "category": "相談",
+   "name": "相談支援事業所 つなぐね",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区王塚台六丁目76番地２号",
+   "phone": "078-201-3240",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人リ・シュウニャ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.673702,
+    "lng": 134.978973
+   },
+   "official": {
+    "wam_no": "2835200177"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200185_52",
+   "resource_type": "facility",
+   "facility_no": "12835200185",
+   "category": "相談",
+   "name": "相談支援かけはし",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区押部谷町福住628-134　１階",
+   "phone": "08042907586",
+   "url": "https://www.will-kakehashi.link/",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社うぃる",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.758121,
+    "lng": 135.039536
+   },
+   "official": {
+    "wam_no": "2835200185"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200193_52",
+   "resource_type": "facility",
+   "facility_no": "12835200193",
+   "category": "相談",
+   "name": "相談支援事業所 ともに",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区神出町紫合74-５",
+   "phone": "078-964-2121",
+   "url": "https://hobochino.localinfo.jp/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人 ほぼちの",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.743256,
+    "lng": 134.966614
+   },
+   "official": {
+    "wam_no": "2835200193"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200193_53",
+   "resource_type": "facility",
+   "facility_no": "12835200193",
+   "category": "相談",
+   "name": "相談支援事業所 ともに",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区神出町紫合74-５",
+   "phone": "078-964-2121",
+   "url": "https://hobochino.localinfo.jp/",
+   "service_type": "地域移行支援",
+   "corporation_name": "一般社団法人 ほぼちの",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.743256,
+    "lng": 134.966614
+   },
+   "official": {
+    "wam_no": "2835200193"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200193_54",
+   "resource_type": "facility",
+   "facility_no": "12835200193",
+   "category": "相談",
+   "name": "相談支援事業所 ともに",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区神出町紫合74-５",
+   "phone": "078-964-2121",
+   "url": "https://hobochino.localinfo.jp/",
+   "service_type": "地域定着支援",
+   "corporation_name": "一般社団法人 ほぼちの",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.743256,
+    "lng": 134.966614
+   },
+   "official": {
+    "wam_no": "2835200193"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200201_52",
+   "resource_type": "facility",
+   "facility_no": "12835200201",
+   "category": "相談",
+   "name": "ｓｏｌｅｉｌ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区水谷三丁目13番13号ダイワ運輸本社ビル１階Ａ号室",
+   "phone": "078-224-5122",
+   "url": "https://soleil-kobe.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "Iｎｆｉｎｉ株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.681988,
+    "lng": 134.994461
+   },
+   "official": {
+    "wam_no": "2835200201"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200201_53",
+   "resource_type": "facility",
+   "facility_no": "12835200201",
+   "category": "相談",
+   "name": "ｓｏｌｅｉｌ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区水谷三丁目13番13号ダイワ運輸本社ビル１階Ａ号室",
+   "phone": "078-224-5122",
+   "url": "https://soleil-kobe.com/",
+   "service_type": "地域移行支援",
+   "corporation_name": "Iｎｆｉｎｉ株式会社",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.681988,
+    "lng": 134.994461
+   },
+   "official": {
+    "wam_no": "2835200201"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200201_54",
+   "resource_type": "facility",
+   "facility_no": "12835200201",
+   "category": "相談",
+   "name": "ｓｏｌｅｉｌ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区水谷三丁目13番13号ダイワ運輸本社ビル１階Ａ号室",
+   "phone": "078-224-5122",
+   "url": "https://soleil-kobe.com/",
+   "service_type": "地域定着支援",
+   "corporation_name": "Iｎｆｉｎｉ株式会社",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.681988,
+    "lng": 134.994461
+   },
+   "official": {
+    "wam_no": "2835200201"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200219_52",
+   "resource_type": "facility",
+   "facility_no": "12835200219",
+   "category": "相談",
+   "name": "相談支援事業所１",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区王塚台二丁目50番２号マンションロア305号",
+   "phone": "09015827916",
+   "url": "https://oneoffukunokami.hp.peraichi.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人福の神",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.671146,
+    "lng": 134.971115
+   },
+   "official": {
+    "wam_no": "2835200219"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200219_53",
+   "resource_type": "facility",
+   "facility_no": "12835200219",
+   "category": "相談",
+   "name": "相談支援事業所１",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区王塚台二丁目50番２号マンションロア305号",
+   "phone": "09015827916",
+   "url": "https://oneoffukunokami.hp.peraichi.com/",
+   "service_type": "地域移行支援",
+   "corporation_name": "一般社団法人福の神",
+   "tags": [
+    "地域移行支援"
+   ],
+   "geo": {
+    "lat": 34.671146,
+    "lng": 134.971115
+   },
+   "official": {
+    "wam_no": "2835200219"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200219_54",
+   "resource_type": "facility",
+   "facility_no": "12835200219",
+   "category": "相談",
+   "name": "相談支援事業所１",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区王塚台二丁目50番２号マンションロア305号",
+   "phone": "09015827916",
+   "url": "https://oneoffukunokami.hp.peraichi.com/",
+   "service_type": "地域定着支援",
+   "corporation_name": "一般社団法人福の神",
+   "tags": [
+    "地域定着支援"
+   ],
+   "geo": {
+    "lat": 34.671146,
+    "lng": 134.971115
+   },
+   "official": {
+    "wam_no": "2835200219"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200235_52",
+   "resource_type": "facility",
+   "facility_no": "12835200235",
+   "category": "相談",
+   "name": "相談支援事業所 みなも",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区南別府１丁目１-１-201",
+   "phone": "078-920-9950",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社光彩",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.670467,
+    "lng": 135.02298
+   },
+   "official": {
+    "wam_no": "2835200235"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200250_52",
+   "resource_type": "facility",
+   "facility_no": "12835200250",
+   "category": "相談",
+   "name": "相談支援事業所こころ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区白水二丁目13-９ジェルベーラ101号",
+   "phone": "078-976-2401",
+   "url": "https://www.kokoro-miki.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "ミントウェル株式会社",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.671635,
+    "lng": 135.002228
+   },
+   "official": {
+    "wam_no": "2835200250"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200268_52",
+   "resource_type": "facility",
+   "facility_no": "12835200268",
+   "category": "相談",
+   "name": "指定特定相談支援事業所あゆみ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区王塚台７丁目30-２　新吉田第三住宅101号",
+   "phone": "078-928-6610",
+   "service_type": "計画相談支援",
+   "corporation_name": "特定非営利活動法人つばさ",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.673241,
+    "lng": 134.980087
+   },
+   "official": {
+    "wam_no": "2835200268"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200284_52",
+   "resource_type": "facility",
+   "facility_no": "12835200284",
+   "category": "相談",
+   "name": "相談支援事業所Ａоｉ",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区大津和２丁目８-１　ポストセイシン203",
+   "phone": "09074939347",
+   "url": "https://www.fukushini-ai.com/",
+   "service_type": "計画相談支援",
+   "corporation_name": "合同会社Ａоｉ福祉にＡＩを",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.669781,
+    "lng": 135.027573
+   },
+   "official": {
+    "wam_no": "2835200284"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
+    "status": "active"
+   }
+  },
+  {
+   "resource_id": "12835200292_52",
+   "resource_type": "facility",
+   "facility_no": "12835200292",
+   "category": "相談",
+   "name": "計画相談支援 ほっとプラン",
+   "ward": "西区",
+   "address": "兵庫県神戸市西区学園西町４丁目１　１-03号",
+   "phone": "078-798-6246",
+   "service_type": "計画相談支援",
+   "corporation_name": "一般社団法人ライフカラーサポート",
+   "tags": [
+    "計画相談支援"
+   ],
+   "geo": {
+    "lat": 34.683868,
+    "lng": 135.049759
+   },
+   "official": {
+    "wam_no": "2835200292"
+   },
+   "source_flags": {
+    "source": "designated_list_hyogo_2026-11",
     "status": "active"
    }
   },
