@@ -680,11 +680,11 @@ function render() {
         </div>
         ${renderRelatedLines(f)}
         ${
-          ["障害児相談支援", "計画相談支援"].includes(f.service_type)
+          ["障害児相談支援", "計画相談支援"].includes(f.service_type) || (SHURO_TYPES.includes(f.service_type) && f.acceptance)
             ? `<div class="card-service-line acceptance-line">
-                <span class="service-label">受け入れ状況</span>
-                <span class="acceptance-pill ${f.acceptance && f.acceptance.status === "可能" ? "acc-ok" : f.acceptance && f.acceptance.status === "要相談" ? "acc-consult" : f.acceptance && f.acceptance.status === "困難" ? "acc-hard" : "acc-unknown"}">${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}</span>
-                <span class="acceptance-asof">（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点）</span>
+                <span class="service-label">${acceptanceLabel(f)}</span>
+                <span class="acceptance-pill ${acceptancePillClass(f)}">${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}</span>
+                <span class="acceptance-asof">（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}）</span>
               </div>`
             : ""
         }
@@ -848,11 +848,11 @@ function openDetailModal(f) {
         !["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援", "計画相談支援"].includes(f.service_type)
           ? ""
           : ["障害児相談支援", "計画相談支援"].includes(f.service_type)
-          ? `<dt>受け入れ状況</dt><dd>${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点・神戸市公表一覧）${f.acceptance && f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>
+          ? `<dt>${acceptanceLabel(f)}</dt><dd>${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml((f.acceptance && f.acceptance.source) || "神戸市公表一覧")}）${f.acceptance && f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>
       <dt>対象エリア</dt><dd>${escapeHtml(((f.soudan_detail || {}).service_areas || []).join("、") || "—")}</dd>
       <dt>相談支援専門員</dt><dd>${escapeHtml((f.soudan_detail || {}).staff_count != null ? String((f.soudan_detail || {}).staff_count) + "人" : "—")}</dd>
       ${(f.soudan_detail || {}).business_hours_text ? `<dt>営業時間</dt><dd>${escapeHtml((f.soudan_detail || {}).business_hours_text)}</dd>` : ""}`
-          : `<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
+          : `${SHURO_TYPES.includes(f.service_type) && f.acceptance ? `<dt>募集状況</dt><dd>${escapeHtml(f.acceptance.status || "未記入")}（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml(f.acceptance.source || "事業所入力フォーム")}）${f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>` : ""}<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
       <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>`
       }
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
@@ -1034,6 +1034,25 @@ function bindEvents() {
   });
 }
 
+const SHURO_TYPES = ["就労継続支援Ａ型", "就労継続支援Ｂ型", "就労移行支援", "就労定着支援", "生活介護"];
+function acceptanceLabel(f) {
+  return SHURO_TYPES.includes(f.service_type) ? "募集状況" : "受け入れ状況";
+}
+function acceptancePillClass(f) {
+  const s = f.acceptance && f.acceptance.status;
+  if (s === "可能" || s === "募集中") return "acc-ok";
+  if (s === "要相談" || s === "残りわずか") return "acc-consult";
+  if (s === "困難" || s === "満席・受付停止中") return "acc-hard";
+  return "acc-unknown";
+}
+function acceptanceStale(f) {
+  const a = f.acceptance && f.acceptance.as_of;
+  if (!a) return false;
+  const m = /^(\d{4})-(\d{2})/.exec(a);
+  if (!m) return false;
+  const now = new Date();
+  return (now.getFullYear() - +m[1]) * 12 + (now.getMonth() + 1 - +m[2]) >= 2;
+}
 function escapeHtml(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")
