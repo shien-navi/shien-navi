@@ -624,6 +624,111 @@ function buildLineShareUrl(f) {
   return `https://line.me/R/msg/text/?${encodeURIComponent(text)}`;
 }
 
+// お気に入り（★）の書き出し。個人の候補リストを自分のマイマップで見るための逆向き経路。
+// 書き出しは本人の操作でのみ行い、端末外へ自動送信しない（ローカルファースト維持）。
+function favoriteFacilities() {
+  return state.facilities.filter((f) => state.favorites.has(f.resource_id));
+}
+
+function buildFavoritesKml(facilities) {
+  const byCategory = new Map();
+  facilities.forEach((f) => {
+    if (!f.geo || typeof f.geo.lat !== "number" || typeof f.geo.lng !== "number") return;
+    const cat = f.category || "その他";
+    if (!byCategory.has(cat)) byCategory.set(cat, []);
+    byCategory.get(cat).push(f);
+  });
+  const folders = [...byCategory.entries()]
+    .map(([cat, items]) => {
+      const placemarks = items
+        .map((f) => {
+          const urls = f.url ? (Array.isArray(f.url) ? f.url : [f.url]) : [];
+          const desc = [
+            (f._normalizedServices || []).join(" ／ "),
+            f.address || "",
+            f.phone ? `電話: ${f.phone}` : "",
+            ...urls
+          ]
+            .filter(Boolean)
+            .join("\n");
+          return `    <Placemark>\n      <name>${escapeHtml(f.name)}</name>\n      <description>${escapeHtml(desc)}</description>\n      <Point><coordinates>${f.geo.lng},${f.geo.lat},0</coordinates></Point>\n    </Placemark>`;
+        })
+        .join("\n");
+      return `  <Folder>\n    <name>${escapeHtml(cat)}</name>\n${placemarks}\n  </Folder>`;
+    })
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>支援ナビ お気に入り</name>\n${folders}\n</Document>\n</kml>\n`;
+}
+
+function buildFavoritesCsv(facilities) {
+  const cell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const rows = facilities.map((f) => {
+    const urls = f.url ? (Array.isArray(f.url) ? f.url : [f.url]) : [];
+    return [
+      f.name,
+      f.address || "",
+      f.geo && typeof f.geo.lat === "number" ? f.geo.lat : "",
+      f.geo && typeof f.geo.lng === "number" ? f.geo.lng : "",
+      f.phone || "",
+      (f._normalizedServices || []).join(" ／ "),
+      f.ward || "",
+      urls.join(" ")
+    ]
+      .map(cell)
+      .join(",");
+  });
+  return "名前,住所,緯度,経度,電話,サービス種類,区,ホームページ\n" + rows.join("\n") + "\n";
+}
+
+function downloadTextFile(filename, text, mimeType) {
+  const blob = new Blob([text], { type: mimeType });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function buildFavoritesExportPanel() {
+  const favs = favoriteFacilities();
+  const withGeo = favs.filter(
+    (f) => f.geo && typeof f.geo.lat === "number" && typeof f.geo.lng === "number"
+  ).length;
+  const panel = document.createElement("div");
+  panel.className = "panel-card";
+  panel.innerHTML = `
+    <strong>★お気に入りを自分の地図へ</strong>
+    <p class="card-message" style="-webkit-line-clamp:none;min-height:0;">
+      お気に入り全${favs.length}件（座標あり${withGeo}件）を書き出して、自分のグーグルマイマップに取り込めます。
+      自宅や学校との位置関係や、見学まわりの順路を1枚で確認できます。絞り込み中でも★全件を書き出します。
+      ${favs.length > withGeo ? `座標のない${favs.length - withGeo}件（電話・オンライン窓口など）はKMLに入らないため、CSVで全件を書き出してください。` : ""}
+    </p>
+    <div style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;">
+      <button type="button" class="action-btn" data-export="kml" ${withGeo === 0 ? "disabled" : ""}>KMLを書き出す（マイマップ用）</button>
+      <button type="button" class="action-btn" data-export="csv" ${favs.length === 0 ? "disabled" : ""}>CSVを書き出す（全件）</button>
+    </div>`;
+  panel.querySelector('[data-export="kml"]').addEventListener("click", () => {
+    const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+    downloadTextFile(
+      `shien-navi-favorites-${stamp}.kml`,
+      buildFavoritesKml(favoriteFacilities()),
+      "application/vnd.google-earth.kml+xml;charset=utf-8"
+    );
+  });
+  panel.querySelector('[data-export="csv"]').addEventListener("click", () => {
+    const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+    downloadTextFile(
+      `shien-navi-favorites-${stamp}.csv`,
+      "\ufeff" + buildFavoritesCsv(favoriteFacilities()),
+      "text/csv;charset=utf-8"
+    );
+  });
+  return panel;
+}
+
 function render() {
   document.getElementById("favCount").textContent = state.favorites.size;
   document.getElementById("customCount").textContent = state.customPlaces.length;
@@ -649,10 +754,16 @@ function render() {
 
   if (list.length === 0) {
     cardsView.innerHTML = `<div class="panel-card">条件に一致する事業所が見つかりませんでした。条件をリセットしてお試しください。</div>`;
+    if (state.activeTab === "favorites" && state.favorites.size > 0) {
+      cardsView.appendChild(buildFavoritesExportPanel());
+    }
     return;
   }
 
   cardsView.innerHTML = "";
+  if (state.activeTab === "favorites") {
+    cardsView.appendChild(buildFavoritesExportPanel());
+  }
   list.forEach((f) => {
     const isFav = state.favorites.has(f.resource_id);
     const serviceNames = f._normalizedServices || [];
