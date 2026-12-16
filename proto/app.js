@@ -852,7 +852,7 @@ function openDetailModal(f) {
       <dt>対象エリア</dt><dd>${escapeHtml(((f.soudan_detail || {}).service_areas || []).join("、") || "—")}</dd>
       <dt>相談支援専門員</dt><dd>${escapeHtml((f.soudan_detail || {}).staff_count != null ? String((f.soudan_detail || {}).staff_count) + "人" : "—")}</dd>
       ${(f.soudan_detail || {}).business_hours_text ? `<dt>営業時間</dt><dd>${escapeHtml((f.soudan_detail || {}).business_hours_text)}</dd>` : ""}`
-          : `${SHURO_TYPES.includes(f.service_type) && f.acceptance ? `<dt>募集状況</dt><dd>${escapeHtml(f.acceptance.status || "未記入")}（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml(f.acceptance.source || "事業所入力フォーム")}）${f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>` : ""}<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
+          : `${SHURO_TYPES.includes(f.service_type) && f.acceptance ? `<dt>募集状況</dt><dd>${escapeHtml(f.acceptance.status || "未記入")}（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml(f.acceptance.source || "事業所入力フォーム")}）${f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}${f.acceptance.visit ? `<br>見学・体験：${escapeHtml(f.acceptance.visit)}` : ""}</dd>` : ""}<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
       <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>`
       }
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
@@ -1034,7 +1034,7 @@ function bindEvents() {
   });
 }
 
-const SHURO_TYPES = ["就労継続支援Ａ型", "就労継続支援Ｂ型", "就労移行支援", "就労定着支援", "生活介護"];
+const SHURO_TYPES = ["就労継続支援Ａ型", "就労継続支援Ｂ型", "就労移行支援", "就労選択支援", "就労定着支援", "生活介護"];
 function acceptanceLabel(f) {
   return SHURO_TYPES.includes(f.service_type) ? "募集状況" : "受け入れ状況";
 }
