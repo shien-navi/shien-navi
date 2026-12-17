@@ -72,7 +72,8 @@ const state = {
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
   customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
   myPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.myPlaces) || "[]"),
-  largeFont: false
+  largeFont: false,
+  started: false
 };
 
 function normalizeServiceNames(f) {
@@ -341,13 +342,6 @@ function applyConfigToHeader() {
   if (state.meta.generated_at) {
     document.getElementById("syncMetaText").textContent = `更新: ${state.meta.generated_at.slice(0, 10)}`;
   }
-  if (state.dispositions && state.dispositions.meta && state.dispositions.meta.checked_at) {
-    const el = document.getElementById("syncMetaText");
-    el.textContent += ` / 処分情報確認: ${state.dispositions.meta.checked_at}`;
-    if (state.dispositionExcluded && state.dispositionExcluded.length) {
-      el.textContent += `（${state.dispositionExcluded.length}件を除外）`;
-    }
-  }
 }
 
 const CATEGORY_ORDER = ["障害児対象", "障害福祉サービス", "介護保険サービス", "相談", "教育", "公的機関・窓口", "その他", "災害・緊急"];
@@ -574,7 +568,7 @@ function getFilteredFacilities() {
     if (state.activeTab === "favorites" && !state.favorites.has(f.resource_id)) {
       return false;
     }
-    if (state.selectedWards.size > 0 && !state.selectedWards.has(f.ward)) {
+    if (state.selectedWards.size > 0 && f.ward && !state.selectedWards.has(f.ward)) {
       return false;
     }
     if (state.selectedServices.size > 0) {
@@ -964,6 +958,8 @@ function render() {
 
   if (state.activeTab === "mymap") {
     cardsView.classList.add("hidden");
+    const sp = document.getElementById("startPanel");
+    if (sp) sp.classList.add("hidden");
     myMapView.classList.remove("hidden");
     document.getElementById("resultCountText").textContent = `独自取り込み地点: ${state.customPlaces.length}件`;
     document.getElementById("bottomCountBadge").textContent = `${state.customPlaces.length}件`;
@@ -973,6 +969,22 @@ function render() {
 
   myMapView.classList.add("hidden");
   cardsView.classList.remove("hidden");
+
+  // 初期表示：条件が選ばれるまでは全件カードを出さず、開始パネル（エリア選択）を出す。
+  // 位置情報ベース初期表示＋区空欄（全域対象）の常時表示は2026-12-13の表示設計の決定。
+  const startPanel = document.getElementById("startPanel");
+  if (state.activeTab === "list") {
+    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0;
+    if (hasFilter) state.started = true;
+    if (!state.started) {
+      if (startPanel) startPanel.classList.remove("hidden");
+      cardsView.innerHTML = "";
+      document.getElementById("resultCountText").textContent = "エリアや条件を選ぶと表示されます";
+      document.getElementById("bottomCountBadge").textContent = "未選択";
+      return;
+    }
+  }
+  if (startPanel) startPanel.classList.add("hidden");
 
   const list = getFilteredFacilities();
   document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
@@ -1395,6 +1407,45 @@ function bindEvents() {
         <div style="display:flex;gap:8px;flex-wrap:wrap;">${links}</div>${otherNote}`;
     });
   }
+
+  // 検索の開始パネル：区を選ぶ／現在地から区を判定する（位置情報は端末内のみで使い、送信・保存しない）／全域から始める
+  const WARD_POINTS = {
+    "東灘区": [34.7205, 135.2620], "灘区": [34.7100, 135.2370], "中央区": [34.6900, 135.1950],
+    "兵庫区": [34.6680, 135.1680], "北区": [34.7800, 135.1550], "長田区": [34.6650, 135.1450],
+    "須磨区": [34.6600, 135.1250], "垂水区": [34.6300, 135.0570], "西区": [34.7200, 135.0200]
+  };
+  const startWithWard = (ward) => {
+    state.selectedWards.clear();
+    if (ward) state.selectedWards.add(ward);
+    state.started = true;
+    buildFilterChips();
+    render();
+  };
+  document.querySelectorAll("[data-start-ward]").forEach((btn) => {
+    btn.addEventListener("click", () => startWithWard(btn.dataset.startWard));
+  });
+  const startAllBtn = document.getElementById("startAllBtn");
+  if (startAllBtn) startAllBtn.addEventListener("click", () => startWithWard(null));
+  const startGeoBtn = document.getElementById("startGeoBtn");
+  if (startGeoBtn) startGeoBtn.addEventListener("click", () => {
+    const note = document.getElementById("startNote");
+    if (!navigator.geolocation) {
+      if (note) note.textContent = "この端末では位置情報を取得できません。区を選んでください。";
+      return;
+    }
+    if (note) note.textContent = "位置情報を取得しています…";
+    navigator.geolocation.getCurrentPosition((pos) => {
+      const { latitude, longitude } = pos.coords;
+      let best = null, bestD = Infinity;
+      Object.entries(WARD_POINTS).forEach(([w, pt]) => {
+        const d = (pt[0] - latitude) ** 2 + (pt[1] - longitude) ** 2;
+        if (d < bestD) { bestD = d; best = w; }
+      });
+      startWithWard(best);
+    }, () => {
+      if (note) note.textContent = "位置情報を取得できませんでした。区を選んでください。";
+    }, { timeout: 10000 });
+  });
 
   // 大きな地図モーダル（自宅・学校の登録）
   const mapModalClose = document.getElementById("mapModalClose");

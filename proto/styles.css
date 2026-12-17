@@ -825,3 +825,15 @@ html {
 .place-home span { background: #b91c1c; }
 .place-school span { background: #1d4ed8; }
 .place-other span { background: #6b7280; }
+
+/* トップ：ニーズ別の案内グリッド */
+.needs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 10px 0; }
+.needs-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.needs-item strong { color: var(--primary); font-size: 15px; }
+.needs-item span { color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+
+/* 検索の開始パネル */
+.start-panel h2 { margin-top: 0; font-size: 19px; }
+.start-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.start-wards { margin: 6px 0 10px; }
+.start-panel .meta-muted { color: var(--muted); font-size: 13px; }
