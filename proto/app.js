@@ -113,32 +113,36 @@ const TROUBLE_HINTS = [
   ] },
   // 地域での一人暮らし・見守り（事例2）
   { words: ["一人暮らし", "独居", "ひとり暮らし"], targets: [
-    { stage: "S1", categories: ["公的機関・窓口"] },
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"], categories: ["公的機関・窓口"] },
     { stage: "S3", services: ["地域定着支援", "自立生活援助"] }
   ] },
   { words: ["キーパーソン", "身寄り", "頼れる家族がいない"], targets: [
-    { stage: "S1", categories: ["公的機関・窓口"] },
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"], categories: ["公的機関・窓口"] },
     { stage: "S2", services: ["計画相談支援"] },
     { stage: "S3", services: ["地域定着支援"] }
   ] },
   // 仕事（事例1・5。就労の段階順は豊中モデルのステップアップ図に基づく）
   { words: ["働きたい", "仕事", "就労"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"] },
     { stage: "S3", services: ["就労移行支援", "就労選択支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労定着支援"] }
   ] },
   // 子ども・発達（事例1・4）
   { words: ["発達", "子育て"], targets: [
+    { stage: "S1", names: ["保健担当", "こども家庭センター"] },
     { stage: "S2", services: ["障害児相談支援"] },
     { stage: "S3", services: ["児童発達支援", "放課後等デイサービス", "保育所等訪問支援"] }
   ] },
   { words: ["放課後"], targets: [
+    { stage: "S1", names: ["保健担当", "こども家庭センター"] },
     { stage: "S3", services: ["放課後等デイサービス"] }
   ] },
   { words: ["不登校", "学校"], targets: [
-    { stage: "S1", categories: ["教育"] },
+    { stage: "S1", names: ["こども家庭センター"], categories: ["教育"] },
     { stage: "S2", services: ["障害児相談支援"] },
     { stage: "S3", services: ["放課後等デイサービス"] }
   ] },
   { words: ["医療的ケア"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "こども家庭センター"] },
     { stage: "S3", services: ["訪問看護", "障害児入所支援", "医療型障害児入所支援"] }
   ] },
   // お金・生活（事例1・5）
@@ -150,16 +154,18 @@ const TROUBLE_HINTS = [
   ] },
   // 住まい・入所（事例3・5）
   { words: ["住まい", "引っ越し", "引越し", "住む場所"], targets: [
-    { stage: "S1", categories: ["公的機関・窓口"] },
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"], categories: ["公的機関・窓口"] },
     { stage: "S3", services: ["障害者グループホーム", "施設入所支援", "短期入所", "自立生活援助"] }
   ] },
   { words: ["グループホーム"], targets: [
     { stage: "S3", services: ["障害者グループホーム"] }
   ] },
   { words: ["入所", "空きがない"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"] },
     { stage: "S3", services: ["施設入所支援", "短期入所"] }
   ] },
   { words: ["通所先がなくなった", "退所", "利用停止"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "こども家庭センター"] },
     { stage: "S3", services: ["生活介護", "短期入所", "放課後等デイサービス"] }
   ] },
   // 権利擁護（事例2）
@@ -168,19 +174,23 @@ const TROUBLE_HINTS = [
   ] },
   // 預ける・レスパイト（事例1・4）
   { words: ["預けたい", "レスパイト", "ショートステイ"], targets: [
+    { stage: "S1", names: ["こども家庭センター", "障害福祉担当"] },
     { stage: "S3", services: ["短期入所", "放課後等デイサービス"] }
   ] },
   // 外出・通院の介助（事例5）
   { words: ["外出", "買い物", "通院"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"] },
     { stage: "S3", services: ["同行援護", "居宅介護"] }
   ] },
   // 入退院・地域移行（事例2・5）
   { words: ["退院", "入院"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "更生相談所"] },
     { stage: "S2", services: ["地域移行支援"] },
     { stage: "S3", services: ["訪問看護"] }
   ] },
   // 行動障がい（事例3・4）
   { words: ["行動障がい", "問題行動"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "こども家庭センター"] },
     { stage: "S3", services: ["行動援護", "短期入所", "生活介護"] }
   ] },
   // 暴力・虐待（事例1・2・3・4。危機の言葉は緊急の窓口を最上位にする）
@@ -211,9 +221,10 @@ function hintTargetsFor(token) {
   TROUBLE_HINTS.forEach((h) => {
     if (!h.words.some((w) => token.includes(w.toLowerCase()))) return;
     (h.targets || []).forEach((t) => {
-      if (!byStage.has(t.stage)) byStage.set(t.stage, { services: [], categories: [] });
+      if (!byStage.has(t.stage)) byStage.set(t.stage, { services: [], names: [], categories: [] });
       const bucket = byStage.get(t.stage);
       (t.services || []).forEach((s) => { if (!bucket.services.includes(s)) bucket.services.push(s); });
+      (t.names || []).forEach((n) => { if (!bucket.names.includes(n)) bucket.names.push(n); });
       (t.categories || []).forEach((c) => { if (!bucket.categories.includes(c)) bucket.categories.push(c); });
     });
   });
@@ -242,21 +253,27 @@ function facilityServiceNames(f) {
 
 function facilityHintMatch(f, hintedWords) {
   let best = null;
-  const names = facilityServiceNames(f);
+  const svcNames = facilityServiceNames(f);
   hintedWords.forEach((w) => {
     const byStage = hintTargetsFor(w);
     if (!byStage) return;
     byStage.forEach((bucket, stage) => {
       const stageIdx = HINT_STAGES.findIndex((s) => s.key === stage);
-      names.forEach((svc) => {
-        const rank = bucket.services.indexOf(svc);
+      // 段階内は「種別 → 窓口名 → カテゴリ」の順に書かれた並びで順位を付ける
+      const keys = [
+        ...bucket.services.map((s) => "svc:" + s),
+        ...bucket.names.map((n) => "name:" + n),
+        ...bucket.categories.map((c) => "cat:" + c)
+      ];
+      const hit = (key, rankBase) => {
+        const rank = keys.indexOf(key);
         if (rank >= 0 && (!best || stageIdx < best.stageIdx || (stageIdx === best.stageIdx && rank < best.rank))) {
           best = { stage, stageIdx, rank };
         }
-      });
-      if (bucket.categories.includes(f.category) && (!best || stageIdx < best.stageIdx)) {
-        best = { stage, stageIdx, rank: 999 };
-      }
+      };
+      svcNames.forEach((svc) => hit("svc:" + svc));
+      bucket.names.forEach((n) => { if ((f.name || "").includes(n)) hit("name:" + n); });
+      if (f.category) hit("cat:" + f.category);
     });
   });
   return best;
@@ -286,7 +303,7 @@ function renderHintBar() {
     const names = [];
     HINT_STAGES.forEach((s) => {
       const bucket = t.get(s.key);
-      if (bucket) names.push(...bucket.services, ...bucket.categories);
+      if (bucket) names.push(...bucket.services, ...bucket.names, ...bucket.categories);
     });
     text.textContent = `「${w}」→ ${names.join("・")}`;
     const btn = document.createElement("button");
