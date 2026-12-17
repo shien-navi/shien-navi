@@ -869,3 +869,16 @@ html {
 .start-wards { margin: 6px 0 10px; }
 .start-panel .meta-muted { color: var(--muted); font-size: 13px; }
 .start-map { height: 220px; border: 1px solid var(--border); border-radius: var(--radius); margin-top: 10px; }
+
+/* 困りごと推定の段階グループ（2026-12-18） */
+.hint-group { margin-bottom: 18px; }
+.hint-group-head {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  background: var(--panel, #eef4ee); border: 1px solid #cfd8cf; border-radius: 10px;
+  padding: 10px 12px; margin-bottom: 10px; font: inherit; text-align: left;
+}
+button.hint-group-head { cursor: pointer; }
+.hint-group-title { font-weight: 700; }
+.hint-group-count { color: #555; font-size: 0.9em; }
+.hint-group-toggle { margin-left: auto; color: #14532d; font-size: 0.9em; }
+.hint-group-more { margin-top: 4px; }

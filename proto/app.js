@@ -81,37 +81,188 @@ const state = {
 // キーワード検索でこの言葉が含まれていたら、文字がそのまま一致しなくても、
 // 対応する種類・カテゴリの事業所を「あたり」として表示する（2026-12-18）。
 // 推定は結果の上に明示し、×で外せる。外した推定は state.dismissedHints に残る。
-const TROUBLE_HINTS = [
-  { words: ["認知症"], services: ["あんしんすこやかセンター", "居宅介護支援", "訪問看護"] },
-  { words: ["一人暮らし", "独居", "ひとり暮らし"], services: ["地域定着支援", "自立生活援助"], categories: ["公的機関・窓口"] },
-  { words: ["働きたい", "仕事", "就労"], services: ["就労移行支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労選択支援", "就労定着支援"] },
-  { words: ["発達", "子育て", "子ども", "こども"], services: ["児童発達支援", "放課後等デイサービス", "障害児相談支援", "保育所等訪問支援"] },
-  { words: ["放課後"], services: ["放課後等デイサービス"] },
-  { words: ["お金", "生活費", "困窮"], services: [], categories: ["公的機関・窓口"] },
-  { words: ["住まい", "引っ越し", "引越し", "住む場所"], services: ["共同生活援助", "施設入所支援", "短期入所", "自立生活援助"] },
-  { words: ["グループホーム"], services: ["共同生活援助"] },
-  { words: ["相続", "後見", "遺言"], services: [], categories: ["公的機関・窓口"] },
-  { words: ["介護"], services: ["居宅介護支援", "訪問看護", "あんしんすこやかセンター"] },
-  { words: ["不登校", "学校"], services: [], categories: ["教育"] },
-  { words: ["預けたい", "レスパイト", "ショートステイ"], services: ["短期入所", "放課後等デイサービス"] },
-  { words: ["外出", "買い物", "通院"], services: ["同行援護", "居宅介護"] },
-  { words: ["退院", "入院"], services: ["地域移行支援", "訪問看護"] },
-  { words: ["計画", "ケアマネ"], services: ["計画相談支援", "障害児相談支援", "居宅介護支援"] }
+//
+// 対応の根拠：神奈川県「支援困難事例に関する対応事例集」の事例1〜5から
+// 「困りごとの言葉→実際に必要になった資源」を抽出して作り直した
+// （事例集からの抽出表と対応表改訂案-2026-12-18.md）。事例6〜14は
+// 手元のPDFに本文が無く未検証のため、題名由来の候補は入れていない。
+//
+// 候補は段階（ステージ）順に提示する（優先順位の設計案-2026-12-18.md）：
+//   S0 緊急の窓口 → S1 まず相談する先 → S2 相談・計画を作る先 →
+//   S3 サービス・事業所 → S4 暮らしを支える場
+// 認知症の順位（あんしんすこやかセンター→居宅介護支援→訪問看護）は
+// 資料と制度の手続き構造に基づく。グループ内の並びは現行維持で、
+// 適合スコアの重み設定は相談支援部会に委ねる（基本計画）。
+const HINT_STAGES = [
+  { key: "S0", label: "緊急の窓口" },
+  { key: "S1", label: "まず相談する先" },
+  { key: "S2", label: "相談・計画を作る先" },
+  { key: "S3", label: "サービス・事業所" },
+  { key: "S4", label: "暮らしを支える場" }
 ];
 
+const TROUBLE_HINTS = [
+  // 高齢・介護（事例集は障害分野のみのため事例裏付けなし。段階順で提示する）
+  { words: ["認知症"], targets: [
+    { stage: "S1", services: ["あんしんすこやかセンター"] },
+    { stage: "S2", services: ["居宅介護支援"] },
+    { stage: "S3", services: ["訪問看護", "介護予防訪問看護"] }
+  ] },
+  { words: ["ケアマネ"], targets: [
+    { stage: "S2", services: ["居宅介護支援"] }
+  ] },
+  // 地域での一人暮らし・見守り（事例2）
+  { words: ["一人暮らし", "独居", "ひとり暮らし"], targets: [
+    { stage: "S1", categories: ["公的機関・窓口"] },
+    { stage: "S3", services: ["地域定着支援", "自立生活援助"] }
+  ] },
+  { words: ["キーパーソン", "身寄り", "頼れる家族がいない"], targets: [
+    { stage: "S1", categories: ["公的機関・窓口"] },
+    { stage: "S2", services: ["計画相談支援"] },
+    { stage: "S3", services: ["地域定着支援"] }
+  ] },
+  // 仕事（事例1・5。就労の段階順は豊中モデルのステップアップ図に基づく）
+  { words: ["働きたい", "仕事", "就労"], targets: [
+    { stage: "S3", services: ["就労移行支援", "就労選択支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労定着支援"] }
+  ] },
+  // 子ども・発達（事例1・4）
+  { words: ["発達", "子育て"], targets: [
+    { stage: "S2", services: ["障害児相談支援"] },
+    { stage: "S3", services: ["児童発達支援", "放課後等デイサービス", "保育所等訪問支援"] }
+  ] },
+  { words: ["放課後"], targets: [
+    { stage: "S3", services: ["放課後等デイサービス"] }
+  ] },
+  { words: ["不登校", "学校"], targets: [
+    { stage: "S1", categories: ["教育"] },
+    { stage: "S2", services: ["障害児相談支援"] },
+    { stage: "S3", services: ["放課後等デイサービス"] }
+  ] },
+  { words: ["医療的ケア"], targets: [
+    { stage: "S3", services: ["訪問看護", "障害児入所支援", "医療型障害児入所支援"] }
+  ] },
+  // お金・生活（事例1・5）
+  { words: ["お金", "生活費", "困窮"], targets: [
+    { stage: "S1", categories: ["公的機関・窓口"] }
+  ] },
+  { words: ["離婚"], targets: [
+    { stage: "S1", categories: ["公的機関・窓口"] }
+  ] },
+  // 住まい・入所（事例3・5）
+  { words: ["住まい", "引っ越し", "引越し", "住む場所"], targets: [
+    { stage: "S1", categories: ["公的機関・窓口"] },
+    { stage: "S3", services: ["障害者グループホーム", "施設入所支援", "短期入所", "自立生活援助"] }
+  ] },
+  { words: ["グループホーム"], targets: [
+    { stage: "S3", services: ["障害者グループホーム"] }
+  ] },
+  { words: ["入所", "空きがない"], targets: [
+    { stage: "S3", services: ["施設入所支援", "短期入所"] }
+  ] },
+  { words: ["通所先がなくなった", "退所", "利用停止"], targets: [
+    { stage: "S3", services: ["生活介護", "短期入所", "放課後等デイサービス"] }
+  ] },
+  // 権利擁護（事例2）
+  { words: ["後見"], targets: [
+    { stage: "S1", categories: ["公的機関・窓口"] }
+  ] },
+  // 預ける・レスパイト（事例1・4）
+  { words: ["預けたい", "レスパイト", "ショートステイ"], targets: [
+    { stage: "S3", services: ["短期入所", "放課後等デイサービス"] }
+  ] },
+  // 外出・通院の介助（事例5）
+  { words: ["外出", "買い物", "通院"], targets: [
+    { stage: "S3", services: ["同行援護", "居宅介護"] }
+  ] },
+  // 入退院・地域移行（事例2・5）
+  { words: ["退院", "入院"], targets: [
+    { stage: "S2", services: ["地域移行支援"] },
+    { stage: "S3", services: ["訪問看護"] }
+  ] },
+  // 行動障がい（事例3・4）
+  { words: ["行動障がい", "問題行動"], targets: [
+    { stage: "S3", services: ["行動援護", "短期入所", "生活介護"] }
+  ] },
+  // 暴力・虐待（事例1・2・3・4。危機の言葉は緊急の窓口を最上位にする）
+  { words: ["暴力", "他害"], targets: [
+    { stage: "S0", categories: ["公的機関・窓口"] },
+    { stage: "S3", services: ["短期入所", "施設入所支援"] }
+  ] },
+  { words: ["虐待"], targets: [
+    { stage: "S0", categories: ["公的機関・窓口"] }
+  ] },
+  // 自傷・緊急（事例2・5）
+  { words: ["自傷", "リストカット", "死にたい", "過剰摂取"], targets: [
+    { stage: "S0", categories: ["公的機関・窓口", "災害・緊急"] },
+    { stage: "S3", services: ["訪問看護"] }
+  ] },
+  { words: ["警察", "通報", "救急"], targets: [
+    { stage: "S0", categories: ["災害・緊急", "公的機関・窓口"] }
+  ] },
+  { words: ["夜間", "緊急時"], targets: [
+    { stage: "S0", categories: ["災害・緊急"] },
+    { stage: "S3", services: ["訪問看護", "地域定着支援"] }
+  ] }
+];
+
+// 検索語1つに対する推定先を、段階ごとにまとめて返す。推定が無ければ null。
 function hintTargetsFor(token) {
-  const services = new Set();
-  const categories = new Set();
+  const byStage = new Map();
   TROUBLE_HINTS.forEach((h) => {
-    if (h.words.some((w) => token.includes(w.toLowerCase()))) {
-      (h.services || []).forEach((s) => services.add(s));
-      (h.categories || []).forEach((c) => categories.add(c));
-    }
+    if (!h.words.some((w) => token.includes(w.toLowerCase()))) return;
+    (h.targets || []).forEach((t) => {
+      if (!byStage.has(t.stage)) byStage.set(t.stage, { services: [], categories: [] });
+      const bucket = byStage.get(t.stage);
+      (t.services || []).forEach((s) => { if (!bucket.services.includes(s)) bucket.services.push(s); });
+      (t.categories || []).forEach((c) => { if (!bucket.categories.includes(c)) bucket.categories.push(c); });
+    });
   });
-  if (services.size === 0 && categories.size === 0) return null;
-  return { services: [...services], categories: [...categories] };
+  if (byStage.size === 0) return null;
+  return byStage;
 }
 
+// 推定が効いている検索語（外されていないもの）
+function activeHintWords() {
+  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  return kws.filter((w) => !state.dismissedHints.has(w) && hintTargetsFor(w));
+}
+
+// 事業所が推定先に当たる場合、その最も早い段階と、段階内の並び順
+// （段階の対象リストで当たった種別の位置）を返す。当たらなければ null。
+// 照合に使う種別名の集合。services 列が実態とずれるレコード
+// （例：あんしんすこやかセンターは services が「相談（公的機関）」）でも
+// service_type 側の名前で当たるように、両方を対象にする。
+function facilityServiceNames(f) {
+  const names = new Set(f._normalizedServices || []);
+  if (f.service_type) {
+    normalizeServiceNames({ services: null, service_type: f.service_type }).forEach((s) => names.add(s));
+  }
+  return [...names];
+}
+
+function facilityHintMatch(f, hintedWords) {
+  let best = null;
+  const names = facilityServiceNames(f);
+  hintedWords.forEach((w) => {
+    const byStage = hintTargetsFor(w);
+    if (!byStage) return;
+    byStage.forEach((bucket, stage) => {
+      const stageIdx = HINT_STAGES.findIndex((s) => s.key === stage);
+      names.forEach((svc) => {
+        const rank = bucket.services.indexOf(svc);
+        if (rank >= 0 && (!best || stageIdx < best.stageIdx || (stageIdx === best.stageIdx && rank < best.rank))) {
+          best = { stage, stageIdx, rank };
+        }
+      });
+      if (bucket.categories.includes(f.category) && (!best || stageIdx < best.stageIdx)) {
+        best = { stage, stageIdx, rank: 999 };
+      }
+    });
+  });
+  return best;
+}
+
+// 推定の案内バー。段階順に提示していることを伝え、推定は言葉ごとに×で外せる。
 function renderHintBar() {
   const bar = document.getElementById("hintBar");
   if (!bar) return;
@@ -126,13 +277,18 @@ function renderHintBar() {
   }
   bar.innerHTML = "";
   const label = document.createElement("span");
-  label.textContent = "入力した言葉から、関連する支援もあわせて表示しています：";
+  label.textContent = "入力した言葉から、まず相談する先の順に関連する支援も表示しています：";
   bar.appendChild(label);
   active.forEach(({ w, t }) => {
     const chip = document.createElement("span");
     chip.className = "hint-chip";
     const text = document.createElement("span");
-    text.textContent = `「${w}」→ ${[...t.services, ...t.categories].join("・")}`;
+    const names = [];
+    HINT_STAGES.forEach((s) => {
+      const bucket = t.get(s.key);
+      if (bucket) names.push(...bucket.services, ...bucket.categories);
+    });
+    text.textContent = `「${w}」→ ${names.join("・")}`;
     const btn = document.createElement("button");
     btn.type = "button";
     btn.textContent = "×";
@@ -654,10 +810,7 @@ function hayOf(f) {
 function hintScoreOf(f, hintedWords) {
   let score = 0;
   hintedWords.forEach((w) => {
-    const t = hintTargetsFor(w);
-    if (!t) return;
-    const svcHit = (f._normalizedServices || []).some((s) => t.services.includes(s));
-    if (svcHit || t.categories.includes(f.category)) score += 1;
+    if (facilityHintMatch(f, [w])) score += 1;
   });
   return score;
 }
@@ -1021,62 +1174,86 @@ function renderBigMap() {
   }, 50);
 }
 
-function render() {
-  document.getElementById("favCount").textContent = state.favorites.size;
-  document.getElementById("customCount").textContent = state.customPlaces.length;
-
-  const cardsView = document.getElementById("cardsView");
-  const myMapView = document.getElementById("myMapView");
-
-  if (state.activeTab === "mymap") {
-    cardsView.classList.add("hidden");
-    const sp = document.getElementById("startPanel");
-    if (sp) sp.classList.add("hidden");
-    myMapView.classList.remove("hidden");
-    document.getElementById("resultCountText").textContent = `独自取り込み地点: ${state.customPlaces.length}件`;
-    document.getElementById("bottomCountBadge").textContent = `${state.customPlaces.length}件`;
-    renderCustomKmlList();
-    return;
-  }
-
-  myMapView.classList.add("hidden");
-  cardsView.classList.remove("hidden");
-
-  // 初期表示：条件が選ばれるまでは全件カードを出さず、開始パネル（エリア選択）を出す。
-  // 位置情報ベース初期表示＋区空欄（全域対象）の常時表示は2026-12-13の表示設計の決定。
-  const startPanel = document.getElementById("startPanel");
-  if (state.activeTab === "list") {
-    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0;
-    if (hasFilter) state.started = true;
-    if (!state.started) {
-      if (startPanel) startPanel.classList.remove("hidden");
-      cardsView.innerHTML = "";
-      document.getElementById("resultCountText").textContent = "エリアや条件を選ぶと表示されます";
-      document.getElementById("bottomCountBadge").textContent = "未選択";
-      renderHintBar();
+// 困りごと推定が効いているときの、段階グループへの振り分け。
+// 言葉がそのまま合ったもの（名称・住所・種別）を最上位に置き、次に段階順、
+// 紹介文など文章だけで合ったものを最後に置く（優先順位の設計案）。
+function groupByHintStage(list, hinted) {
+  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const strongHay = (f) => [f.name, f.kana, f.ward, f.address, ...facilityServiceNames(f)]
+    .filter(Boolean).join(" ").toLowerCase();
+  const buckets = new Map();
+  const push = (key, item) => {
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push(item);
+  };
+  list.forEach((f, idx) => {
+    if (kws.some((w) => strongHay(f).includes(w))) {
+      push("direct", { f, idx, rank: 0 });
       return;
     }
-  }
-  if (startPanel) startPanel.classList.add("hidden");
+    const m = facilityHintMatch(f, hinted);
+    if (m) push(m.stage, { f, idx, rank: m.rank });
+    else push("text", { f, idx, rank: 0 });
+  });
+  const labelOf = (key) => {
+    if (key === "direct") return "言葉がそのまま合ったもの";
+    if (key === "text") return "紹介文などで言葉が合ったもの";
+    const s = HINT_STAGES.find((x) => x.key === key);
+    return s ? s.label : key;
+  };
+  const order = ["direct", ...HINT_STAGES.map((s) => s.key), "text"];
+  return order
+    .filter((k) => buckets.has(k))
+    .map((k) => ({
+      key: k,
+      label: labelOf(k),
+      items: buckets.get(k).sort((a, b) => a.rank - b.rank || a.idx - b.idx).map((x) => x.f)
+    }));
+}
 
-  const list = sortByHintScore(getFilteredFacilities());
-  renderHintBar();
-  document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
-  document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
-
-  if (list.length === 0) {
-    cardsView.innerHTML = `<div class="panel-card">条件に一致する事業所が見つかりませんでした。条件をリセットしてお試しください。</div>`;
-    if (state.activeTab === "favorites" && state.favorites.size > 0) {
-      cardsView.appendChild(buildFavoritesExportPanel());
+// 段階グループの描画（設計案B）：見出しと件数は常時表示し、
+// 最初のグループは先行表示、後ろのグループは見出しから開く。
+function renderHintGroups(cardsView, groups) {
+  const CAP = 10;
+  groups.forEach((g, gi) => {
+    const section = document.createElement("section");
+    section.className = "hint-group";
+    const head = document.createElement(gi === 0 ? "div" : "button");
+    head.className = "hint-group-head";
+    if (gi > 0) head.type = "button";
+    head.innerHTML = `<span class="hint-group-title">${escapeHtml(g.label)}</span><span class="hint-group-count">${g.items.length}件</span>${gi > 0 ? '<span class="hint-group-toggle">開く</span>' : ""}`;
+    section.appendChild(head);
+    const body = document.createElement("div");
+    body.className = "hint-group-cards";
+    if (gi > 0) body.classList.add("hidden");
+    g.items.forEach((f, i) => {
+      const card = buildFacilityCard(f);
+      if (i >= CAP) card.classList.add("hidden", "group-extra");
+      body.appendChild(card);
+    });
+    section.appendChild(body);
+    if (g.items.length > CAP) {
+      const more = document.createElement("button");
+      more.type = "button";
+      more.className = "btn-secondary hint-group-more";
+      more.textContent = `このグループをすべて見る（残り${g.items.length - CAP}件）`;
+      more.addEventListener("click", () => {
+        body.querySelectorAll(".group-extra").forEach((c) => c.classList.remove("hidden"));
+        more.remove();
+      });
+      section.appendChild(more);
     }
-    return;
-  }
+    if (gi > 0) {
+      head.addEventListener("click", () => {
+        const nowHidden = body.classList.toggle("hidden");
+        head.querySelector(".hint-group-toggle").textContent = nowHidden ? "開く" : "閉じる";
+      });
+    }
+    cardsView.appendChild(section);
+  });
+}
 
-  cardsView.innerHTML = "";
-  if (state.activeTab === "favorites") {
-    cardsView.appendChild(buildFavoritesExportPanel());
-  }
-  list.forEach((f) => {
+  function buildFacilityCard(f) {
     const isFav = state.favorites.has(f.resource_id);
     const serviceNames = f._normalizedServices || [];
     const serviceDisplayText = serviceNames.length > 0 ? serviceNames.join(" ／ ") : "サービス種別未設定";
@@ -1151,8 +1328,71 @@ function render() {
       render();
     });
 
-    cardsView.appendChild(card);
-  });
+    return card;  }
+
+function render() {
+  document.getElementById("favCount").textContent = state.favorites.size;
+  document.getElementById("customCount").textContent = state.customPlaces.length;
+
+  const cardsView = document.getElementById("cardsView");
+  const myMapView = document.getElementById("myMapView");
+
+  if (state.activeTab === "mymap") {
+    cardsView.classList.add("hidden");
+    const sp = document.getElementById("startPanel");
+    if (sp) sp.classList.add("hidden");
+    myMapView.classList.remove("hidden");
+    document.getElementById("resultCountText").textContent = `独自取り込み地点: ${state.customPlaces.length}件`;
+    document.getElementById("bottomCountBadge").textContent = `${state.customPlaces.length}件`;
+    renderCustomKmlList();
+    return;
+  }
+
+  myMapView.classList.add("hidden");
+  cardsView.classList.remove("hidden");
+
+  // 初期表示：条件が選ばれるまでは全件カードを出さず、開始パネル（エリア選択）を出す。
+  // 位置情報ベース初期表示＋区空欄（全域対象）の常時表示は2026-12-13の表示設計の決定。
+  const startPanel = document.getElementById("startPanel");
+  if (state.activeTab === "list") {
+    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0;
+    if (hasFilter) state.started = true;
+    if (!state.started) {
+      if (startPanel) startPanel.classList.remove("hidden");
+      cardsView.innerHTML = "";
+      document.getElementById("resultCountText").textContent = "エリアや条件を選ぶと表示されます";
+      document.getElementById("bottomCountBadge").textContent = "未選択";
+      renderHintBar();
+      return;
+    }
+  }
+  if (startPanel) startPanel.classList.add("hidden");
+
+  const list = sortByHintScore(getFilteredFacilities());
+  renderHintBar();
+  document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
+  document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
+
+  if (list.length === 0) {
+    cardsView.innerHTML = `<div class="panel-card">条件に一致する事業所が見つかりませんでした。条件をリセットしてお試しください。</div>`;
+    if (state.activeTab === "favorites" && state.favorites.size > 0) {
+      cardsView.appendChild(buildFavoritesExportPanel());
+    }
+    return;
+  }
+
+  cardsView.innerHTML = "";
+  if (state.activeTab === "favorites") {
+    cardsView.appendChild(buildFavoritesExportPanel());
+  }
+  const hinted = state.activeTab === "list" ? activeHintWords() : [];
+  if (hinted.length > 0) {
+    renderHintGroups(cardsView, groupByHintStage(list, hinted));
+  } else {
+    list.forEach((f) => {
+      cardsView.appendChild(buildFacilityCard(f));
+    });
+  }
 }
 
 
