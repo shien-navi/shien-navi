@@ -1306,10 +1306,15 @@ function renderHintGroups(cardsView, groups) {
         ${renderRelatedLines(f)}
         ${
           ["障害児相談支援", "計画相談支援"].includes(f.service_type) || (SHURO_TYPES.includes(f.service_type) && f.acceptance)
-            ? `<div class="card-service-line acceptance-line">
+            ? (f.acceptance && f.acceptance.status)
+              ? `<div class="card-service-line acceptance-line">
                 <span class="service-label">${acceptanceLabel(f)}</span>
-                <span class="acceptance-pill ${acceptancePillClass(f)}">${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}</span>
-                <span class="acceptance-asof">（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}）</span>
+                <span class="acceptance-pill ${acceptancePillClass(f)}">${escapeHtml(f.acceptance.status)}</span>
+                <span class="acceptance-asof">（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}）</span>
+              </div>`
+              : `<div class="card-service-line acceptance-line">
+                <span class="service-label">${acceptanceLabel(f)}</span>
+                <span class="acceptance-pill ${acceptancePillClass(f)}">―</span>
               </div>`
             : ""
         }
@@ -1536,11 +1541,13 @@ function openDetailModal(f) {
         !["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援", "計画相談支援"].includes(f.service_type)
           ? ""
           : ["障害児相談支援", "計画相談支援"].includes(f.service_type)
-          ? `<dt>${acceptanceLabel(f)}</dt><dd>${escapeHtml((f.acceptance && f.acceptance.status) || "未記入")}（${escapeHtml((f.acceptance && f.acceptance.as_of) || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml((f.acceptance && f.acceptance.source) || "神戸市公表一覧")}）${f.acceptance && f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>
+          ? (f.acceptance && f.acceptance.status)
+            ? `<dt>${acceptanceLabel(f)}</dt><dd>${escapeHtml(f.acceptance.status)}（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml(f.acceptance.source || "神戸市公表一覧")}）${f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}</dd>`
+            : `<dt>${acceptanceLabel(f)}</dt><dd>―</dd>
       <dt>対象エリア</dt><dd>${escapeHtml(((f.soudan_detail || {}).service_areas || []).join("、") || "—")}</dd>
       <dt>相談支援専門員</dt><dd>${escapeHtml((f.soudan_detail || {}).staff_count != null ? String((f.soudan_detail || {}).staff_count) + "人" : "—")}</dd>
       ${(f.soudan_detail || {}).business_hours_text ? `<dt>営業時間</dt><dd>${escapeHtml((f.soudan_detail || {}).business_hours_text)}</dd>` : ""}`
-          : `${SHURO_TYPES.includes(f.service_type) && f.acceptance ? `<dt>募集状況</dt><dd>${escapeHtml(f.acceptance.status || "未記入")}（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml(f.acceptance.source || "事業所入力フォーム")}）${f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}${f.acceptance.visit ? `<br>見学・体験：${escapeHtml(f.acceptance.visit)}` : ""}</dd>` : ""}<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
+          : `${SHURO_TYPES.includes(f.service_type) && f.acceptance ? (f.acceptance.status ? `<dt>募集状況</dt><dd>${escapeHtml(f.acceptance.status)}（${escapeHtml(f.acceptance.as_of || "2026-12")}時点${acceptanceStale(f) ? "・要確認" : ""}・${escapeHtml(f.acceptance.source || "事業所入力フォーム")}）${f.acceptance.reason ? `<br>${escapeHtml(f.acceptance.reason)}` : ""}${f.acceptance.visit ? `<br>見学・体験：${escapeHtml(f.acceptance.visit)}` : ""}</dd>` : `<dt>募集状況</dt><dd>―</dd>`) : ""}<dt>送迎</dt><dd>${escapeHtml(qi.transport || "—")}${qi.transport_detail ? `（${escapeHtml(qi.transport_detail)}）` : ""}</dd>
       <dt>車いす対応</dt><dd>${escapeHtml(qi.wheelchair || "—")}</dd>`
       }
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
