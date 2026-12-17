@@ -1107,6 +1107,7 @@ function goToRelated(targetId) {
     state.selectedWards.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
+    state.started = true; // 関連先カードを見せるため一覧表示にする
     document.getElementById("keywordInput").value = "";
     state.activeTab = "list";
     document.querySelectorAll(".tab-btn").forEach((b) =>
@@ -1297,6 +1298,7 @@ function bindEvents() {
     state.selectedWards.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
+    state.started = false; // リセット後は全件表示せず、開始パネルに戻す
     document.getElementById("keywordInput").value = "";
     buildFilterChips();
     render();
