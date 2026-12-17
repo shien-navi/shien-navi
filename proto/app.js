@@ -1154,7 +1154,7 @@ function openDetailModal(f) {
   const official = f.official || {};
   const serviceNames = f._normalizedServices || [];
   const specialistTags = getSpecialistTags(f);
-  document.getElementById("modalFacilityNo").textContent = f.facility_no ? `事業所番号: ${f.facility_no}` : `ID: ${f.resource_id}`;
+  document.getElementById("modalFacilityNo").textContent = f.facility_no ? `事業所番号: ${String(f.facility_no).slice(-10)}` : `ID: ${f.resource_id}`;
   document.getElementById("modalTitle").textContent = f.name;
 
   const telHref = f.phone ? `tel:${f.phone.replace(/[^0-9+]/g, "")}` : "";
