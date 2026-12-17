@@ -851,3 +851,15 @@ button.hint-group-head { cursor: pointer; }
 .hint-group-count { color: #555; font-size: 0.9em; }
 .hint-group-toggle { margin-left: auto; color: #14532d; font-size: 0.9em; }
 .hint-group-more { margin-top: 4px; }
+
+/* サービス種類の？ボタンと説明（2026-12-18） */
+.svc-help-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.15em; height: 1.15em; border-radius: 999px;
+  border: 1px solid #14532d; background: #eef7f0; color: #14532d;
+  font-size: 0.8em; line-height: 1; cursor: pointer; vertical-align: baseline;
+}
+.svc-help-text {
+  margin-top: 6px; padding: 8px 10px; border-radius: 8px;
+  background: #eef7f0; color: #14532d; font-size: 0.92em;
+}
