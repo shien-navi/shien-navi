@@ -2036,10 +2036,18 @@ init().catch((err) => {
   console.error(err);
 });
   // ページトップへ戻るボタン
+  // 2026-12-18：常時表示だと内容やボタンに被さるため、スクロール中だけ表示し、
+  // スクロールが止まって少し経つと消す（ユーザー指示）。
   const toTopBtn = document.getElementById("toTopBtn");
   if (toTopBtn) {
+    let hideTimer = null;
     const onScroll = () => {
-      toTopBtn.classList.toggle("show", window.scrollY > 300);
+      const show = window.scrollY > 300;
+      toTopBtn.classList.toggle("show", show);
+      if (hideTimer) clearTimeout(hideTimer);
+      if (show) {
+        hideTimer = setTimeout(() => toTopBtn.classList.remove("show"), 1200);
+      }
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
