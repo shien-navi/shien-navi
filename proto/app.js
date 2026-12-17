@@ -882,6 +882,10 @@ function closeMapModal() {
   const modal = document.getElementById("mapModal");
   if (modal) modal.classList.add("hidden");
   placeTapMode = false;
+  // パネル側の小さい地図が開いたままなら、登録地点の追加・削除を反映する
+  const fm = document.getElementById("favMap");
+  const wrap = fm ? fm.closest("[data-map-wrap]") : null;
+  if (wrap && !wrap.classList.contains("hidden")) renderFavMap();
 }
 function renderBigMap() {
   const container = document.getElementById("bigFavMap");
@@ -1394,6 +1398,8 @@ function bindEvents() {
         saveMyPlaces();
         renderMyPlacesList();
         renderBigMap();
+        const msg = document.getElementById("placeMsg");
+        if (msg) msg.textContent = "削除しました。";
       }
     });
   }
