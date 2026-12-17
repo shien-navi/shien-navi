@@ -103,7 +103,7 @@ const HINT_STAGES = [
 
 const TROUBLE_HINTS = [
   // 高齢・介護（事例集は障害分野のみのため事例裏付けなし。段階順で提示する）
-  { words: ["認知症"], targets: [
+  { words: ["認知症", "物忘れ"], targets: [
     { stage: "S1", services: ["あんしんすこやかセンター"] },
     { stage: "S2", services: ["居宅介護支援"] },
     { stage: "S3", services: ["訪問看護", "介護予防訪問看護"] }
@@ -112,7 +112,7 @@ const TROUBLE_HINTS = [
     { stage: "S2", services: ["居宅介護支援"] }
   ] },
   // 地域での一人暮らし・見守り（事例2）
-  { words: ["一人暮らし", "独居", "ひとり暮らし"], targets: [
+  { words: ["一人暮らし", "独居", "ひとり暮らし", "一人で暮ら"], targets: [
     { stage: "S1", names: ["障害福祉担当", "更生相談所"], categories: ["公的機関・窓口"] },
     { stage: "S3", services: ["地域定着支援", "自立生活援助"] }
   ] },
@@ -146,14 +146,14 @@ const TROUBLE_HINTS = [
     { stage: "S3", services: ["訪問看護", "障害児入所支援", "医療型障害児入所支援"] }
   ] },
   // お金・生活（事例1・5）
-  { words: ["お金", "生活費", "困窮"], targets: [
+  { words: ["お金", "生活費", "困窮", "生活できない"], targets: [
     { stage: "S1", categories: ["公的機関・窓口"] }
   ] },
   { words: ["離婚"], targets: [
     { stage: "S1", categories: ["公的機関・窓口"] }
   ] },
   // 住まい・入所（事例3・5）
-  { words: ["住まい", "引っ越し", "引越し", "住む場所", "空き家", "住宅", "家賃"], targets: [
+  { words: ["住まい", "引っ越し", "引越し", "住む場所", "住むところ", "空き家", "住宅", "家賃"], targets: [
     { stage: "S1", names: ["障害福祉担当", "更生相談所", "すまいるネット"], categories: ["公的機関・窓口"] },
     { stage: "S3", services: ["障害者グループホーム", "施設入所支援", "短期入所", "自立生活援助"] }
   ] },
@@ -173,7 +173,7 @@ const TROUBLE_HINTS = [
     { stage: "S1", categories: ["公的機関・窓口"] }
   ] },
   // 預ける・レスパイト（事例1・4）
-  { words: ["預けたい", "レスパイト", "ショートステイ"], targets: [
+  { words: ["預けたい", "預かってほしい", "預かって", "預ける", "一時預かり", "見てくれる人がいない", "レスパイト", "ショートステイ"], targets: [
     { stage: "S1", names: ["こども家庭センター", "障害福祉担当"] },
     { stage: "S3", services: ["短期入所", "放課後等デイサービス"] }
   ] },
@@ -194,7 +194,7 @@ const TROUBLE_HINTS = [
     { stage: "S3", services: ["行動援護", "短期入所", "生活介護"] }
   ] },
   // 暴力・虐待（事例1・2・3・4。危機の言葉は緊急の窓口を最上位にする）
-  { words: ["暴力", "他害"], targets: [
+  { words: ["暴力", "他害", "殴られる", "叩かれる", "dv"], targets: [
     { stage: "S0", categories: ["公的機関・窓口"] },
     { stage: "S3", services: ["短期入所", "施設入所支援"] }
   ] },
@@ -202,7 +202,7 @@ const TROUBLE_HINTS = [
     { stage: "S0", categories: ["公的機関・窓口"] }
   ] },
   // 自傷・緊急（事例2・5）
-  { words: ["自傷", "リストカット", "死にたい", "過剰摂取"], targets: [
+  { words: ["自傷", "リストカット", "死にたい", "消えたい", "過剰摂取"], targets: [
     { stage: "S0", categories: ["公的機関・窓口", "災害・緊急"] },
     { stage: "S3", services: ["訪問看護"] }
   ] },
@@ -232,9 +232,44 @@ function hintTargetsFor(token) {
   return byStage;
 }
 
+// 検索入力を検索語に分ける。文章で入力されても困りごとの言葉を拾えるよう、
+// 文章の中に困りごとの言葉が含まれていれば、その言葉だけを取り出す。
+// 例：「子どもを 預けたい」「子どもを預けたい」→「預けたい」
+// 残りの断片（助詞で終わるもの等）は、事業所名などに一致する条件にはしない。
+// ただし区名・市名が含まれていれば、場所の絞り込みとして残す。
+// 困りごとの言葉が無い通常の複数語検索は、従来どおり全語一致（AND）。
+const SEARCH_PLACE_NAMES = ["東灘区", "灘区", "中央区", "兵庫区", "北区", "長田区", "須磨区", "垂水区", "西区", "明石市", "尼崎市", "伊丹市", "三田市", "淡路市"];
+function searchTokens() {
+  const raw = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const hintWords = [...new Set(TROUBLE_HINTS.flatMap((h) => h.words.map((w) => w.toLowerCase())))]
+    .sort((a, b) => b.length - a.length);
+  const tokens = [];
+  const fragments = [];
+  raw.forEach((token) => {
+    const found = hintWords.filter((w) => token.includes(w));
+    if (found.length === 0) {
+      fragments.push(token);
+      return;
+    }
+    // 長い言葉を優先し、短い言葉が長い言葉の一部なら重ねない
+    const picked = found.filter((w) => !found.some((other) => other !== w && other.includes(w)));
+    picked.forEach((w) => { if (!tokens.includes(w)) tokens.push(w); });
+    SEARCH_PLACE_NAMES.forEach((place) => {
+      if (token.includes(place) && !tokens.includes(place)) tokens.push(place);
+    });
+  });
+  const hintFired = tokens.some((w) => hintTargetsFor(w));
+  fragments.forEach((token) => {
+    // 文章の断片（助詞・語尾で終わるもの）は、推定が効いているときだけ落とす
+    if (hintFired && /(を|が|は|へ|に|の|も|て|です|ます|たい|ほしい|ください|いない|できない|怖い|困っている)$/.test(token)) return;
+    if (!tokens.includes(token)) tokens.push(token);
+  });
+  return tokens;
+}
+
 // 推定が効いている検索語（外されていないもの）
 function activeHintWords() {
-  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const kws = searchTokens();
   return kws.filter((w) => !state.dismissedHints.has(w) && hintTargetsFor(w));
 }
 
@@ -782,7 +817,7 @@ function renderChipGroup(containerId, items, targetSet) {
 }
 
 function getFilteredFacilities() {
-  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const kws = searchTokens();
   return state.facilities.filter((f) => {
     if (state.activeTab === "favorites" && !state.favorites.has(f.resource_id)) {
       return false;
@@ -838,7 +873,7 @@ function hintScoreOf(f, hintedWords) {
 }
 
 function sortByHintScore(list) {
-  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const kws = searchTokens();
   const hinted = kws.filter((w) => !state.dismissedHints.has(w) && hintTargetsFor(w));
   if (hinted.length === 0) return list;
   return list
@@ -1200,7 +1235,7 @@ function renderBigMap() {
 // 窓口・相談（S0・S1）を最優先にし、次に言葉がそのまま合ったもの、
 // 残りの段階順、紹介文など文章だけで合ったものを最後に置く。
 function groupByHintStage(list, hinted) {
-  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const kws = searchTokens();
   const strongHay = (f) => [f.name, f.kana, f.ward, f.address, ...facilityServiceNames(f)]
     .filter(Boolean).join(" ").toLowerCase();
   const buckets = new Map();
