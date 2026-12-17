@@ -1366,9 +1366,19 @@ function bindEvents() {
         return;
       }
       const office = hits[0];
+      const KIDS_TSUUSHO = ["児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援"];
+      const guidanceFor = (types) => {
+        const kids = types.filter((t) => KIDS_TSUUSHO.includes(t));
+        const rest = types.filter((t) => !KIDS_TSUUSHO.includes(t));
+        const notes = [];
+        if (kids.length) notes.push(`障害児通所支援（${kids.map(escapeHtml).join("、")}）の登録・更新は、ページ上部の「事業所情報 登録・更新フォーム」からお願いします。`);
+        if (rest.length) notes.push(`${rest.map(escapeHtml).join("、")}の登録・更新フォームは準備中です。`);
+        return notes.join("");
+      };
       const shuroHits = hits.filter((f) => SHURO_TYPES.includes(f.service_type));
       if (shuroHits.length === 0) {
-        result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。このフォームは就労系サービス専用です。就労系以外の登録・更新は、ページ上部の「事業所情報 登録・更新フォーム」からお願いします。</p>`;
+        const otherTypesAll = [...new Set(hits.map((f) => f.service_type))];
+        result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。このフォームは就労系サービス専用です。${guidanceFor(otherTypesAll)}</p>`;
         return;
       }
       const links = shuroHits
@@ -1379,7 +1389,7 @@ function bindEvents() {
         .join(" ");
       const otherTypes = [...new Set(hits.filter((f) => !SHURO_TYPES.includes(f.service_type)).map((f) => f.service_type))];
       const otherNote = otherTypes.length
-        ? `<p>この事業所の就労系以外のサービス（${otherTypes.map(escapeHtml).join("、")}）の登録・更新は、ページ上部の「事業所情報 登録・更新フォーム」からお願いします。</p>`
+        ? `<p>この事業所の就労系以外のサービスについて：${guidanceFor(otherTypes)}</p>`
         : "";
       result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。更新するサービスのフォームを開いてください。基本情報は入力済みです。</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">${links}</div>${otherNote}`;
