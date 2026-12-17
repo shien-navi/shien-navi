@@ -679,7 +679,7 @@ function buildFavoritesExportPanel() {
     </div>
     <div class="fav-map-wrap hidden" data-map-wrap>
       <div id="favMap" role="application" aria-label="お気に入り事業所の地図"></div>
-      <p class="fav-map-note">ピンを押すと事業所名と電話番号が出ます。座標のない事業所（電話・オンライン窓口など）は地図に表示されません。地図：地理院タイル（国土地理院）</p>
+      <p class="fav-map-note">ピンを押すと事業所名と電話番号が出ます。座標のない事業所（電話・オンライン窓口など）は地図に表示されません。地図：© OpenStreetMap contributors</p>
     </div>`;
   panel.querySelector('[data-export="kml"]').addEventListener("click", () => {
     const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, "");
