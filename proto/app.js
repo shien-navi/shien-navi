@@ -1333,10 +1333,10 @@ function bindEvents() {
   });
 
   // フォーム3（就労系自己登録）の事前入力：事業所番号→掲載データ検索→基本情報入りフォームを開く。
-  // entry ID はフォーム側の実IDに差し替えること（取得でき次第）。未設定の間は事前入力なしのURLになる。
+  // entry ID は2026-12-17にApps Script（FormApp）で取得した実ID。
   const FORM3 = {
     base: "https://docs.google.com/forms/d/1HfUMiPRCfn0s6de9MPqtPvTDfcKR96XKdkzrtRn6tNM/viewform",
-    entries: { kind: "", name: "", number: "", type: "" },
+    entries: { kind: "entry.583641444", name: "entry.100870373", number: "entry.481046013", type: "entry.2110487444" },
     kindExisting: "掲載済み（募集状況・紹介文などの追加や変更）",
     kindNew: "新規登録（まだ掲載されていない）",
   };
