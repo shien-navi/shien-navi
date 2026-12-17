@@ -1366,14 +1366,23 @@ function bindEvents() {
         return;
       }
       const office = hits[0];
-      const links = hits
+      const shuroHits = hits.filter((f) => SHURO_TYPES.includes(f.service_type));
+      if (shuroHits.length === 0) {
+        result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。このフォームは就労系サービス専用です。就労系以外の登録・更新は、ページ上部の「事業所情報 登録・更新フォーム」からお願いします。</p>`;
+        return;
+      }
+      const links = shuroHits
         .map(
           (f) =>
             `<a class="action-btn" href="${form3Url([[FORM3.entries.kind, FORM3.kindExisting], [FORM3.entries.name, f.name], [FORM3.entries.number, raw], [FORM3.entries.type, f.service_type]])}" target="_blank" rel="noopener">${escapeHtml(f.service_type)}の更新フォームを開く</a>`
         )
         .join(" ");
+      const otherTypes = [...new Set(hits.filter((f) => !SHURO_TYPES.includes(f.service_type)).map((f) => f.service_type))];
+      const otherNote = otherTypes.length
+        ? `<p>この事業所の就労系以外のサービス（${otherTypes.map(escapeHtml).join("、")}）の登録・更新は、ページ上部の「事業所情報 登録・更新フォーム」からお願いします。</p>`
+        : "";
       result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。更新するサービスのフォームを開いてください。基本情報は入力済みです。</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">${links}</div>`;
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">${links}</div>${otherNote}`;
     });
   }
 
