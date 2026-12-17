@@ -734,8 +734,8 @@ function renderFavMap() {
   }
   if (!favMap) {
     favMap = L.map("favMap");
-    L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
-      attribution: '&copy; <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
       maxZoom: 18,
     }).addTo(favMap);
   }
@@ -864,8 +864,8 @@ function renderBigMap() {
   }
   if (!bigMap) {
     bigMap = L.map("bigFavMap");
-    L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
-      attribution: '&copy; <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
       maxZoom: 18,
     }).addTo(bigMap);
     bigMap.on("click", (e) => {
@@ -1422,8 +1422,8 @@ function bindEvents() {
   if (startMapEl && typeof L !== "undefined") {
     try {
       const sm = L.map("startMap").setView([34.69, 135.19], 11);
-      L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
-        attribution: "地理院タイル", maxZoom: 18
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap contributors", maxZoom: 18
       }).addTo(sm);
       sm.on("click", (e) => {
         let best = null, bestD = Infinity;
