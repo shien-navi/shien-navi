@@ -1500,7 +1500,7 @@ function bindEvents() {
   });
 }
 
-const SHURO_TYPES = ["就労継続支援Ａ型", "就労継続支援Ｂ型", "就労移行支援", "就労選択支援", "就労定着支援", "生活介護"];
+const SHURO_TYPES = ["就労継続支援Ａ型", "就労継続支援Ｂ型", "就労移行支援", "就労選択支援", "就労定着支援"];
 function acceptanceLabel(f) {
   return SHURO_TYPES.includes(f.service_type) ? "募集状況" : "受け入れ状況";
 }
