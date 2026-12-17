@@ -837,3 +837,4 @@ html {
 .start-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
 .start-wards { margin: 6px 0 10px; }
 .start-panel .meta-muted { color: var(--muted); font-size: 13px; }
+.start-map { height: 220px; border: 1px solid var(--border); border-radius: var(--radius); margin-top: 10px; }

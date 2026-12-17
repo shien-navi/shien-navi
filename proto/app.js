@@ -1416,6 +1416,31 @@ function bindEvents() {
     }, { timeout: 10000 });
   });
 
+  // 開始パネルの地図：タップした地点にいちばん近い区で開始する（wagmapの位置選択への改善版として、
+  // 地図かボタンかの併置にし、位置の送信・保存はしない）
+  const startMapEl = document.getElementById("startMap");
+  if (startMapEl && typeof L !== "undefined") {
+    try {
+      const sm = L.map("startMap").setView([34.69, 135.19], 11);
+      L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
+        attribution: "地理院タイル", maxZoom: 18
+      }).addTo(sm);
+      sm.on("click", (e) => {
+        let best = null, bestD = Infinity;
+        Object.entries(WARD_POINTS).forEach(([w, pt]) => {
+          const d = (pt[0] - e.latlng.lat) ** 2 + (pt[1] - e.latlng.lng) ** 2;
+          if (d < bestD) { bestD = d; best = w; }
+        });
+        if (best) startWithWard(best);
+      });
+      setTimeout(() => sm.invalidateSize(), 400);
+    } catch (e) {
+      startMapEl.classList.add("hidden");
+    }
+  } else if (startMapEl) {
+    startMapEl.classList.add("hidden");
+  }
+
   // 大きな地図モーダル（自宅・学校の登録）
   const mapModalClose = document.getElementById("mapModalClose");
   if (mapModalClose) mapModalClose.addEventListener("click", closeMapModal);
