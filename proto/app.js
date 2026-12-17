@@ -1151,8 +1151,8 @@ function renderBigMap() {
 }
 
 // 困りごと推定が効いているときの、段階グループへの振り分け。
-// 言葉がそのまま合ったもの（名称・住所・種別）を最上位に置き、次に段階順、
-// 紹介文など文章だけで合ったものを最後に置く（優先順位の設計案）。
+// 窓口・相談（S0・S1）を最優先にし、次に言葉がそのまま合ったもの、
+// 残りの段階順、紹介文など文章だけで合ったものを最後に置く。
 function groupByHintStage(list, hinted) {
   const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
   const strongHay = (f) => [f.name, f.kana, f.ward, f.address, ...facilityServiceNames(f)]
@@ -1177,7 +1177,10 @@ function groupByHintStage(list, hinted) {
     const s = HINT_STAGES.find((x) => x.key === key);
     return s ? s.label : key;
   };
-  const order = ["direct", ...HINT_STAGES.map((s) => s.key), "text"];
+  // 並びは「緊急の窓口 → まず相談する先 → 言葉がそのまま合ったもの →
+  // 計画 → サービス → 暮らしの場 → 文章で合ったもの」。
+  // 窓口・相談を直接ヒットより前に置く（2026-12-18 ユーザー決定：ケアパスの考え方）
+  const order = ["S0", "S1", "direct", "S2", "S3", "S4", "text"];
   return order
     .filter((k) => buckets.has(k))
     .map((k) => ({
