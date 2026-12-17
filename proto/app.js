@@ -622,31 +622,54 @@ function getFilteredFacilities() {
       if (!matchesAll) return false;
     }
     if (kws.length > 0) {
-      const hay = [
-        f.name,
-        f.kana,
-        f.ward,
-        f.address,
-        f.message,
-        ...(f._normalizedServices || []),
-        ...(f.tags || []),
-        ...getSpecialistTags(f)
-      ]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-      const tokenOk = (w) => {
-        if (hay.includes(w)) return true;
-        if (state.dismissedHints.has(w)) return false;
-        const t = hintTargetsFor(w);
-        if (!t) return false;
-        const svcHit = (f._normalizedServices || []).some((s) => t.services.includes(s));
-        return svcHit || t.categories.includes(f.category);
-      };
-      if (!kws.every(tokenOk)) return false;
+      const hay = hayOf(f);
+      // 通常の語はすべて一致（AND）。困りごとの推定が効く語は、いずれか1つに
+      // 当たれば表示し（OR）、両方に当たるものを先に並べる。推定だけの語を
+      // ANDにすると「認知症 住まい」のように組み合わせた途端に0件になるため。
+      const hinted = kws.filter((w) => !state.dismissedHints.has(w) && hintTargetsFor(w));
+      const plain = kws.filter((w) => !hinted.includes(w));
+      if (!plain.every((w) => hay.includes(w))) return false;
+      if (hinted.length > 0 && hintScoreOf(f, hinted) === 0 && !hinted.some((w) => hay.includes(w))) return false;
     }
     return true;
   });
+}
+
+function hayOf(f) {
+  return [
+    f.name,
+    f.kana,
+    f.ward,
+    f.address,
+    f.message,
+    ...(f._normalizedServices || []),
+    ...(f.tags || []),
+    ...getSpecialistTags(f)
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function hintScoreOf(f, hintedWords) {
+  let score = 0;
+  hintedWords.forEach((w) => {
+    const t = hintTargetsFor(w);
+    if (!t) return;
+    const svcHit = (f._normalizedServices || []).some((s) => t.services.includes(s));
+    if (svcHit || t.categories.includes(f.category)) score += 1;
+  });
+  return score;
+}
+
+function sortByHintScore(list) {
+  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const hinted = kws.filter((w) => !state.dismissedHints.has(w) && hintTargetsFor(w));
+  if (hinted.length === 0) return list;
+  return list
+    .map((f, i) => ({ f, i, s: hintScoreOf(f, hinted) + (hinted.some((w) => hayOf(f).includes(w)) ? 0.5 : 0) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .map((x) => x.f);
 }
 
 function buildMapUrl(f) {
@@ -1036,7 +1059,7 @@ function render() {
   }
   if (startPanel) startPanel.classList.add("hidden");
 
-  const list = getFilteredFacilities();
+  const list = sortByHintScore(getFilteredFacilities());
   renderHintBar();
   document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
   document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
