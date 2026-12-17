@@ -279,47 +279,6 @@ function facilityHintMatch(f, hintedWords) {
   return best;
 }
 
-// 推定の案内バー。段階順に提示していることを伝え、推定は言葉ごとに×で外せる。
-function renderHintBar() {
-  const bar = document.getElementById("hintBar");
-  if (!bar) return;
-  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
-  const active = kws
-    .map((w) => ({ w, t: hintTargetsFor(w) }))
-    .filter((x) => x.t && !state.dismissedHints.has(x.w));
-  if (state.activeTab !== "list" || active.length === 0) {
-    bar.classList.add("hidden");
-    bar.innerHTML = "";
-    return;
-  }
-  bar.innerHTML = "";
-  const label = document.createElement("span");
-  label.textContent = "入力した言葉から、まず相談する先の順に関連する支援も表示しています：";
-  bar.appendChild(label);
-  active.forEach(({ w, t }) => {
-    const chip = document.createElement("span");
-    chip.className = "hint-chip";
-    const text = document.createElement("span");
-    const names = [];
-    HINT_STAGES.forEach((s) => {
-      const bucket = t.get(s.key);
-      if (bucket) names.push(...bucket.services, ...bucket.names, ...bucket.categories);
-    });
-    text.textContent = `「${w}」→ ${names.join("・")}`;
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.textContent = "×";
-    btn.setAttribute("aria-label", "この推定を外す");
-    btn.addEventListener("click", () => {
-      state.dismissedHints.add(w);
-      render();
-    });
-    chip.appendChild(text);
-    chip.appendChild(btn);
-    bar.appendChild(chip);
-  });
-  bar.classList.remove("hidden");
-}
 
 function normalizeServiceNames(f) {
   const raw = Array.isArray(f.services) ? f.services : (f.service_type ? [f.service_type] : []);
@@ -1379,14 +1338,12 @@ function render() {
       cardsView.innerHTML = "";
       document.getElementById("resultCountText").textContent = "エリアや条件を選ぶと表示されます";
       document.getElementById("bottomCountBadge").textContent = "未選択";
-      renderHintBar();
       return;
     }
   }
   if (startPanel) startPanel.classList.add("hidden");
 
   const list = sortByHintScore(getFilteredFacilities());
-  renderHintBar();
   document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
   document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
 

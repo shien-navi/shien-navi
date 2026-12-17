@@ -698,37 +698,6 @@ html {
   margin-top: 8px;
 }
 
-.hint-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin: 6px 0 10px;
-  font-size: calc(0.85rem * var(--font-scale));
-  color: var(--hatch-widget-text, #333);
-}
-
-.hint-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 6px 2px 10px;
-  border: 1px solid #14532d;
-  border-radius: 999px;
-  background: #eef7f0;
-  color: #14532d;
-}
-
-.hint-chip button {
-  border: none;
-  background: transparent;
-  color: #14532d;
-  font-size: 1em;
-  line-height: 1;
-  padding: 2px 4px;
-  cursor: pointer;
-}
-
 .intro-cta {
   margin: 20px 0 4px;
   text-align: center;
