@@ -271,42 +271,11 @@ async function init() {
   render();
 }
 
-// 冒頭の説明画面 (C-1) の動的部分：新着情報と掲載件数を掲載データから補う。
+// 冒頭の説明画面 (C-1) の動的部分：掲載件数を掲載データから補う。
+// 新着情報はトップに静的に置く（ユーザー目線で最大2件）。データ更新・処分確認の
+// 自動差し込みはしない（2026-12-17のトップ整理による）。
 function fillIntro() {
   const count = state.facilities.length;
-  const newsList = document.getElementById("newsList");
-  if (newsList) {
-    const items = [];
-    if (state.meta.generated_at) {
-      items.push(`${state.meta.generated_at.slice(0, 10)}：掲載データを更新しました（事業所×サービスで${count}件）。WAM NET の公表情報から、専門職・送迎・利用時間などを補いました。`);
-    }
-    if (state.dispositions && state.dispositions.meta && state.dispositions.meta.checked_at) {
-      items.push(`${state.dispositions.meta.checked_at}：神戸市の行政処分情報を確認しました。`);
-    }
-    if (items.length) {
-      const lis = [...newsList.querySelectorAll("li")];
-      items.forEach((t) => {
-        const li = document.createElement("li");
-        li.textContent = t;
-        lis.push(li);
-      });
-      const dateOf = (li) => {
-        const m = (li.textContent || "").match(/^\d{4}-\d{2}-\d{2}/);
-        return m ? m[0] : "";
-      };
-      lis
-        .map((li, i) => [li, i])
-        .sort((a, b) => {
-          const d = dateOf(b[0]).localeCompare(dateOf(a[0]));
-          return d !== 0 ? d : a[1] - b[1];
-        })
-        .forEach(([li]) => newsList.appendChild(li));
-      const moreBtn = document.getElementById("newsMoreBtn");
-      if (moreBtn) {
-        moreBtn.classList.toggle("hidden", newsList.children.length <= 3);
-      }
-    }
-  }
   document.querySelectorAll("[data-intro-count]").forEach((el) => {
     el.textContent = String(count);
   });
