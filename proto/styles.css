@@ -818,3 +818,10 @@ html {
 .fav-map-popup button { margin-top: 6px; }
 .fav-pin { background: transparent; border: none; }
 .fav-pin span { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--primary, #14532d); color: #ffd34d; font-size: 15px; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.modal-sheet-wide { max-width: 960px; width: 94vw; }
+#bigFavMap { height: 55vh; width: 100%; border-radius: 8px; z-index: 0; background: #eef1ea; }
+.place-pin { background: transparent; border: none; }
+.place-pin span { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #fff; font-size: 14px; font-weight: 700; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.place-home span { background: #b91c1c; }
+.place-school span { background: #1d4ed8; }
+.place-other span { background: #6b7280; }

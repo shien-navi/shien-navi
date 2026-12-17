@@ -55,6 +55,14 @@
       </ul>
       <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
       <p>事業所の皆さまへ：掲載情報の登録・更新は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォーム</a>からお願いします。</p>
+      <div class="form3-lookup">
+        <p>就労系事業所の方へ：募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <input id="form3NumberInput" type="text" inputmode="numeric" autocomplete="off" placeholder="事業所番号（10桁）" size="18" />
+          <button type="button" id="form3SearchBtn" class="btn-secondary">事業所を探す</button>
+        </div>
+        <div id="form3Result" aria-live="polite" style="margin-top:8px;"></div>
+      </div>
     </section>
 
     <p class="intro-footer"><a href="./terms.html">利用規約</a>　<a href="./admin.html">管理者画面</a></p>
@@ -270,6 +278,34 @@
         <button type="button" id="closeModalBtn" class="icon-btn" aria-label="閉じる">✕</button>
       </div>
       <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="mapModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="mapModalTitle">
+    <div class="modal-sheet modal-sheet-wide">
+      <div class="modal-header">
+        <h2 id="mapModalTitle">お気に入りと登録地点の地図</h2>
+        <button type="button" id="mapModalClose" class="btn-secondary">閉じる</button>
+      </div>
+      <div class="modal-body">
+        <div id="bigFavMap" role="application" aria-label="お気に入りと登録地点の地図"></div>
+        <p class="fav-map-note">★はお気に入りの事業所です。ピンを押すと名前と電話番号が出ます。地図：地理院タイル（国土地理院）</p>
+        <h3>自宅や学校を登録する</h3>
+        <p>登録した場所もピンで表示されます。登録はこの端末の中だけに保存され、外部に送られることはありません（住所から場所を探すときだけ、その住所が国土地理院の検索に送られます）。</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <select id="placeKind">
+            <option value="home">自宅</option>
+            <option value="school">学校</option>
+            <option value="other">その他</option>
+          </select>
+          <input id="placeName" type="text" placeholder="名前（任意）" size="14" />
+          <input id="placeAddress" type="text" placeholder="住所（例：神戸市須磨区…）" size="28" />
+          <button type="button" id="placeAddressBtn" class="btn-secondary">住所で登録</button>
+          <button type="button" id="placeTapBtn" class="btn-secondary">地図を押して登録</button>
+        </div>
+        <p id="placeMsg" aria-live="polite"></p>
+        <div id="myPlacesList"></div>
+      </div>
     </div>
   </div>
 

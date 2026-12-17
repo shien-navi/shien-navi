@@ -1,6 +1,7 @@
 const STORAGE_KEYS = {
   favorites: "shien_navi_favorites_v1",
-  customKml: "shien_navi_custom_kml_v1"
+  customKml: "shien_navi_custom_kml_v1",
+  myPlaces: "shien_navi_myplaces_v1"
 };
 
 const SERVICE_LABEL_MAP = {
@@ -70,6 +71,7 @@ const state = {
   selectedTags: new Set(),
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
   customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
+  myPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.myPlaces) || "[]"),
   largeFont: false
 };
 
@@ -707,7 +709,8 @@ function buildFavoritesExportPanel() {
       ${favs.length > withGeo ? `座標のない${favs.length - withGeo}件（電話・オンライン窓口など）はKMLに入らないため、CSVで全件を書き出してください。` : ""}
     </p>
     <div style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;">
-      <button type="button" class="action-btn" data-export="map" ${withGeo === 0 ? "disabled" : ""}>アプリの地図で見る</button>
+      <button type="button" class="action-btn" data-export="map" ${withGeo === 0 && state.myPlaces.length === 0 ? "disabled" : ""}>アプリの地図で見る</button>
+      <button type="button" class="action-btn" data-export="bigmap">大きな地図（別枠）で見る・自宅や学校を登録</button>
       <button type="button" class="action-btn" data-export="kml" ${withGeo === 0 ? "disabled" : ""}>KMLを書き出す（マイマップ用）</button>
       <button type="button" class="action-btn" data-export="csv" ${favs.length === 0 ? "disabled" : ""}>CSVを書き出す（全件）</button>
     </div>
@@ -736,6 +739,9 @@ function buildFavoritesExportPanel() {
     const willShow = mapWrap.classList.contains("hidden");
     mapWrap.classList.toggle("hidden", !willShow);
     if (willShow) renderFavMap();
+  });
+  panel.querySelector('[data-export="bigmap"]').addEventListener("click", () => {
+    openMapModal();
   });
   panel.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-fav-detail]");
@@ -791,11 +797,157 @@ function renderFavMap() {
       );
     pts.push([f.geo.lat, f.geo.lng]);
   });
+  addPlaceMarkers(favMapLayer, pts);
   setTimeout(() => {
     favMap.invalidateSize();
     if (pts.length === 1) favMap.setView(pts[0], 15);
     else if (pts.length > 1) favMap.fitBounds(pts, { padding: [24, 24] });
     else favMap.setView([34.69, 135.19], 11);
+  }, 50);
+}
+
+// ---- 自宅・学校などの登録地点（この端末の中だけに保存） ----
+const PLACE_KINDS = {
+  home: { label: "自宅", mark: "自" },
+  school: { label: "学校", mark: "学" },
+  other: { label: "その他", mark: "他" },
+};
+function saveMyPlaces() {
+  localStorage.setItem(STORAGE_KEYS.myPlaces, JSON.stringify(state.myPlaces));
+}
+function placeIcon(p) {
+  const kind = PLACE_KINDS[p.kind] ? p.kind : "other";
+  return L.divIcon({
+    className: `place-pin place-${kind}`,
+    html: `<span>${PLACE_KINDS[kind].mark}</span>`,
+    iconSize: [28, 28],
+    iconAnchor: [14, 14],
+    popupAnchor: [0, -14],
+  });
+}
+function addPlaceMarkers(layer, pts) {
+  state.myPlaces.forEach((p) => {
+    if (typeof p.lat !== "number" || typeof p.lng !== "number") return;
+    L.marker([p.lat, p.lng], { icon: placeIcon(p) })
+      .addTo(layer)
+      .bindPopup(
+        `<div class="fav-map-popup"><span class="popup-name">${escapeHtml(p.name || PLACE_KINDS[p.kind]?.label || "登録地点")}</span><br>${escapeHtml(p.address || "")}</div>`
+      );
+    if (pts) pts.push([p.lat, p.lng]);
+  });
+}
+async function geocodeAddress(query) {
+  const res = await fetch(
+    `https://msearch.gsi.go.jp/address-search/AddressSearch?q=${encodeURIComponent(query)}`
+  );
+  if (!res.ok) return null;
+  const data = await res.json();
+  if (!Array.isArray(data) || data.length === 0) return null;
+  const [lng, lat] = data[0].geometry.coordinates;
+  return { lat, lng, title: data[0].properties.title || query };
+}
+function addMyPlace(place) {
+  state.myPlaces.push({ id: String(Date.now()), ...place });
+  saveMyPlaces();
+  renderMyPlacesList();
+}
+function renderMyPlacesList() {
+  const box = document.getElementById("myPlacesList");
+  if (!box) return;
+  if (state.myPlaces.length === 0) {
+    box.innerHTML = "<p class=\"meta-muted\">登録地点はまだありません。</p>";
+    return;
+  }
+  box.innerHTML = state.myPlaces
+    .map(
+      (p) => `<div class="kml-item"><strong>${escapeHtml(PLACE_KINDS[p.kind]?.label || "その他")}：${escapeHtml(p.name || "")}</strong>
+        <p class="card-message" style="-webkit-line-clamp:none;min-height:0;">${escapeHtml(p.address || "")}</p>
+        <div style="margin-top:6px;"><button type="button" class="action-btn" data-place-del="${escapeHtml(p.id)}">削除</button></div></div>`
+    )
+    .join("");
+}
+
+// ---- 大きな地図（別枠モーダル） ----
+let bigMap = null;
+let bigMapLayer = null;
+let placeTapMode = false;
+function openMapModal() {
+  const modal = document.getElementById("mapModal");
+  if (!modal) return;
+  modal.classList.remove("hidden");
+  renderMyPlacesList();
+  renderBigMap();
+}
+function closeMapModal() {
+  const modal = document.getElementById("mapModal");
+  if (modal) modal.classList.add("hidden");
+  placeTapMode = false;
+}
+function renderBigMap() {
+  const container = document.getElementById("bigFavMap");
+  if (!container) return;
+  if (typeof L === "undefined") {
+    container.innerHTML = "<p style=\"padding:12px;\">地図を読み込めませんでした。</p>";
+    return;
+  }
+  if (bigMap && bigMap.getContainer() !== container) {
+    bigMap.remove();
+    bigMap = null;
+    bigMapLayer = null;
+  }
+  if (!bigMap) {
+    bigMap = L.map("bigFavMap");
+    L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+      maxZoom: 18,
+    }).addTo(bigMap);
+    bigMap.on("click", (e) => {
+      if (!placeTapMode) return;
+      placeTapMode = false;
+      document.getElementById("placeTapBtn").textContent = "地図を押して登録";
+      const kind = document.getElementById("placeKind").value;
+      const name =
+        document.getElementById("placeName").value.trim() || PLACE_KINDS[kind].label;
+      addMyPlace({
+        kind,
+        name,
+        address: "地図で指定した場所",
+        lat: e.latlng.lat,
+        lng: e.latlng.lng,
+      });
+      document.getElementById("placeMsg").textContent = "登録しました。";
+      renderBigMap();
+    });
+  }
+  if (bigMapLayer) bigMapLayer.remove();
+  bigMapLayer = L.layerGroup().addTo(bigMap);
+  const favPinIcon = L.divIcon({
+    className: "fav-pin",
+    html: "<span>★</span>",
+    iconSize: [28, 28],
+    iconAnchor: [14, 14],
+    popupAnchor: [0, -14],
+  });
+  const pts = [];
+  favoriteFacilities()
+    .filter((f) => f.geo && typeof f.geo.lat === "number" && typeof f.geo.lng === "number")
+    .forEach((f) => {
+      const phone = f.phone
+        ? `<br>電話：<a href="tel:${String(f.phone).replace(/[^0-9+]/g, "")}">${escapeHtml(f.phone)}</a>`
+        : "";
+      L.marker([f.geo.lat, f.geo.lng], { icon: favPinIcon })
+        .addTo(bigMapLayer)
+        .bindPopup(
+          `<div class="fav-map-popup"><span class="popup-name">${escapeHtml(f.name)}</span><br>${escapeHtml(f.service_type || "")}${phone}<br><button type="button" data-fav-detail="${escapeHtml(f.resource_id)}">詳細を見る</button></div>`
+        );
+      pts.push([f.geo.lat, f.geo.lng]);
+    });
+  addPlaceMarkers(bigMapLayer, pts);
+  setTimeout(() => {
+    bigMap.invalidateSize();
+    if (pts.length === 1) bigMap.setView(pts[0], 15);
+    else if (pts.length > 1) bigMap.fitBounds(pts, { padding: [24, 24] });
+    else bigMap.setView([34.69, 135.19], 11);
   }, 50);
 }
 
@@ -1175,6 +1327,113 @@ function bindEvents() {
   document.getElementById("closeModalBtn").addEventListener("click", () => {
     document.getElementById("detailModal").classList.add("hidden");
   });
+
+  // フォーム3（就労系自己登録）の事前入力：事業所番号→掲載データ検索→基本情報入りフォームを開く。
+  // entry ID はフォーム側の実IDに差し替えること（取得でき次第）。未設定の間は事前入力なしのURLになる。
+  const FORM3 = {
+    base: "https://docs.google.com/forms/d/1HfUMiPRCfn0s6de9MPqtPvTDfcKR96XKdkzrtRn6tNM/viewform",
+    entries: { kind: "", name: "", number: "", type: "" },
+    kindExisting: "掲載済み（募集状況・紹介文などの追加や変更）",
+    kindNew: "新規登録（まだ掲載されていない）",
+  };
+  const form3Url = (pairs) => {
+    const qs = pairs
+      .filter(([k, v]) => k && v)
+      .map(([k, v]) => `${k}=${encodeURIComponent(v)}`)
+      .join("&");
+    return FORM3.base + "?usp=pp_url" + (qs ? "&" + qs : "");
+  };
+  const form3SearchBtn = document.getElementById("form3SearchBtn");
+  if (form3SearchBtn) {
+    form3SearchBtn.addEventListener("click", () => {
+      const result = document.getElementById("form3Result");
+      const raw = document.getElementById("form3NumberInput").value.replace(/[^0-9]/g, "");
+      if (raw.length !== 10) {
+        result.innerHTML = "<p>事業所番号は10桁で入力してください。</p>";
+        return;
+      }
+      const hits = state.facilities.filter(
+        (f) => String(f.facility_no || "").slice(-10) === raw
+      );
+      if (hits.length === 0) {
+        result.innerHTML = `<p>事業所番号 ${raw} の掲載は見つかりませんでした。まだ掲載されていない事業所は、新規登録のフォームからご入力ください。</p>
+          <p><a class="action-btn" href="${form3Url([[FORM3.entries.kind, FORM3.kindNew], [FORM3.entries.number, raw]])}" target="_blank" rel="noopener">新規登録のフォームを開く</a></p>`;
+        return;
+      }
+      const office = hits[0];
+      const links = hits
+        .map(
+          (f) =>
+            `<a class="action-btn" href="${form3Url([[FORM3.entries.kind, FORM3.kindExisting], [FORM3.entries.name, f.name], [FORM3.entries.number, raw], [FORM3.entries.type, f.service_type]])}" target="_blank" rel="noopener">${escapeHtml(f.service_type)}の更新フォームを開く</a>`
+        )
+        .join(" ");
+      result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。更新するサービスのフォームを開いてください。基本情報は入力済みです。</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">${links}</div>`;
+    });
+  }
+
+  // 大きな地図モーダル（自宅・学校の登録）
+  const mapModalClose = document.getElementById("mapModalClose");
+  if (mapModalClose) mapModalClose.addEventListener("click", closeMapModal);
+  const mapModal = document.getElementById("mapModal");
+  if (mapModal) {
+    mapModal.addEventListener("click", (e) => {
+      if (e.target === mapModal) closeMapModal();
+      const detailBtn = e.target.closest("[data-fav-detail]");
+      if (detailBtn) {
+        const f = state.facilities.find((x) => x.resource_id === detailBtn.dataset.favDetail);
+        if (f) {
+          closeMapModal();
+          openDetailModal(f);
+        }
+        return;
+      }
+      const delBtn = e.target.closest("[data-place-del]");
+      if (delBtn) {
+        state.myPlaces = state.myPlaces.filter((p) => p.id !== delBtn.dataset.placeDel);
+        saveMyPlaces();
+        renderMyPlacesList();
+        renderBigMap();
+      }
+    });
+  }
+  const placeAddressBtn = document.getElementById("placeAddressBtn");
+  if (placeAddressBtn) {
+    placeAddressBtn.addEventListener("click", async () => {
+      const msg = document.getElementById("placeMsg");
+      const kind = document.getElementById("placeKind").value;
+      const name =
+        document.getElementById("placeName").value.trim() || PLACE_KINDS[kind].label;
+      const address = document.getElementById("placeAddress").value.trim();
+      if (!address) {
+        msg.textContent = "住所を入力してください。";
+        return;
+      }
+      msg.textContent = "場所を探しています…";
+      try {
+        const hit = await geocodeAddress(address);
+        if (!hit) {
+          msg.textContent = "その住所では場所が見つかりませんでした。番地まで入れて試してください。";
+          return;
+        }
+        addMyPlace({ kind, name, address: hit.title, lat: hit.lat, lng: hit.lng });
+        msg.textContent = `登録しました（${hit.title}）。`;
+        renderBigMap();
+      } catch (err) {
+        msg.textContent = "検索できませんでした。通信状態を確認してください。";
+      }
+    });
+  }
+  const placeTapBtn = document.getElementById("placeTapBtn");
+  if (placeTapBtn) {
+    placeTapBtn.addEventListener("click", () => {
+      placeTapMode = !placeTapMode;
+      placeTapBtn.textContent = placeTapMode ? "地図を押してください（中止）" : "地図を押して登録";
+      document.getElementById("placeMsg").textContent = placeTapMode
+        ? "地図の上で、登録したい場所を押してください。"
+        : "";
+    });
+  }
 
   const openAboutBtn = document.getElementById("openAboutBtn");
   if (openAboutBtn) {
