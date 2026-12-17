@@ -774,18 +774,23 @@ html {
 .acceptance-pill.acc-unknown { background:#eee; color:#666; }
 .acceptance-asof { color:#666; font-size:.85em; }
 
-/* ページトップへ戻るボタン（どこからでも戻れる固定ボタン） */
+/* ページトップへ戻るボタン（どこからでも戻れる固定ボタン）
+   2026-12-18：横長のピル型がカード右下のボタンや本文に被さって操作を妨げるため、
+   小さな円形（矢印のみ）＋半透明に変更し、被さる面積を最小にした */
 .to-top-btn {
   position: fixed;
-  right: 16px;
+  right: 12px;
   bottom: 16px;
   z-index: 900;
-  padding: 10px 14px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
   border: none;
-  border-radius: 999px;
-  background: #2f5d3a;
+  border-radius: 50%;
+  background: rgba(47, 93, 58, .78);
   color: #fff;
-  font-size: 0.9rem;
+  font-size: 1.05rem;
+  line-height: 1;
   box-shadow: 0 2px 8px rgba(0,0,0,.25);
   cursor: pointer;
   opacity: 0;
