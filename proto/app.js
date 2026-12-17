@@ -73,8 +73,80 @@ const state = {
   customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
   myPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.myPlaces) || "[]"),
   largeFont: false,
-  started: false
+  started: false,
+  dismissedHints: new Set()
 };
+
+// 困りごとの言葉から、関連する支援の種類・カテゴリを推定するための対応表。
+// キーワード検索でこの言葉が含まれていたら、文字がそのまま一致しなくても、
+// 対応する種類・カテゴリの事業所を「あたり」として表示する（2026-12-18）。
+// 推定は結果の上に明示し、×で外せる。外した推定は state.dismissedHints に残る。
+const TROUBLE_HINTS = [
+  { words: ["認知症"], services: ["あんしんすこやかセンター", "居宅介護支援", "訪問看護"] },
+  { words: ["一人暮らし", "独居", "ひとり暮らし"], services: ["地域定着支援", "自立生活援助"], categories: ["公的機関・窓口"] },
+  { words: ["働きたい", "仕事", "就労"], services: ["就労移行支援", "就労継続支援Ａ型", "就労継続支援Ｂ型", "就労選択支援", "就労定着支援"] },
+  { words: ["発達", "子育て", "子ども", "こども"], services: ["児童発達支援", "放課後等デイサービス", "障害児相談支援", "保育所等訪問支援"] },
+  { words: ["放課後"], services: ["放課後等デイサービス"] },
+  { words: ["お金", "生活費", "困窮"], services: [], categories: ["公的機関・窓口"] },
+  { words: ["住まい", "引っ越し", "引越し", "住む場所"], services: ["共同生活援助", "施設入所支援", "短期入所", "自立生活援助"] },
+  { words: ["グループホーム"], services: ["共同生活援助"] },
+  { words: ["相続", "後見", "遺言"], services: [], categories: ["公的機関・窓口"] },
+  { words: ["介護"], services: ["居宅介護支援", "訪問看護", "あんしんすこやかセンター"] },
+  { words: ["不登校", "学校"], services: [], categories: ["教育"] },
+  { words: ["預けたい", "レスパイト", "ショートステイ"], services: ["短期入所", "放課後等デイサービス"] },
+  { words: ["外出", "買い物", "通院"], services: ["同行援護", "居宅介護"] },
+  { words: ["退院", "入院"], services: ["地域移行支援", "訪問看護"] },
+  { words: ["計画", "ケアマネ"], services: ["計画相談支援", "障害児相談支援", "居宅介護支援"] }
+];
+
+function hintTargetsFor(token) {
+  const services = new Set();
+  const categories = new Set();
+  TROUBLE_HINTS.forEach((h) => {
+    if (h.words.some((w) => token.includes(w.toLowerCase()))) {
+      (h.services || []).forEach((s) => services.add(s));
+      (h.categories || []).forEach((c) => categories.add(c));
+    }
+  });
+  if (services.size === 0 && categories.size === 0) return null;
+  return { services: [...services], categories: [...categories] };
+}
+
+function renderHintBar() {
+  const bar = document.getElementById("hintBar");
+  if (!bar) return;
+  const kws = state.keyword.trim().toLowerCase().split(/[\s　]+/).filter(Boolean);
+  const active = kws
+    .map((w) => ({ w, t: hintTargetsFor(w) }))
+    .filter((x) => x.t && !state.dismissedHints.has(x.w));
+  if (state.activeTab !== "list" || active.length === 0) {
+    bar.classList.add("hidden");
+    bar.innerHTML = "";
+    return;
+  }
+  bar.innerHTML = "";
+  const label = document.createElement("span");
+  label.textContent = "入力した言葉から、関連する支援もあわせて表示しています：";
+  bar.appendChild(label);
+  active.forEach(({ w, t }) => {
+    const chip = document.createElement("span");
+    chip.className = "hint-chip";
+    const text = document.createElement("span");
+    text.textContent = `「${w}」→ ${[...t.services, ...t.categories].join("・")}`;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "×";
+    btn.setAttribute("aria-label", "この推定を外す");
+    btn.addEventListener("click", () => {
+      state.dismissedHints.add(w);
+      render();
+    });
+    chip.appendChild(text);
+    chip.appendChild(btn);
+    bar.appendChild(chip);
+  });
+  bar.classList.remove("hidden");
+}
 
 function normalizeServiceNames(f) {
   const raw = Array.isArray(f.services) ? f.services : (f.service_type ? [f.service_type] : []);
@@ -563,7 +635,15 @@ function getFilteredFacilities() {
         .filter(Boolean)
         .join(" ")
         .toLowerCase();
-      if (!kws.every((w) => hay.includes(w))) return false;
+      const tokenOk = (w) => {
+        if (hay.includes(w)) return true;
+        if (state.dismissedHints.has(w)) return false;
+        const t = hintTargetsFor(w);
+        if (!t) return false;
+        const svcHit = (f._normalizedServices || []).some((s) => t.services.includes(s));
+        return svcHit || t.categories.includes(f.category);
+      };
+      if (!kws.every(tokenOk)) return false;
     }
     return true;
   });
@@ -950,12 +1030,14 @@ function render() {
       cardsView.innerHTML = "";
       document.getElementById("resultCountText").textContent = "エリアや条件を選ぶと表示されます";
       document.getElementById("bottomCountBadge").textContent = "未選択";
+      renderHintBar();
       return;
     }
   }
   if (startPanel) startPanel.classList.add("hidden");
 
   const list = getFilteredFacilities();
+  renderHintBar();
   document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
   document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
 
@@ -1107,6 +1189,7 @@ function goToRelated(targetId) {
     state.selectedWards.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
+    state.dismissedHints.clear();
     state.started = true; // 関連先カードを見せるため一覧表示にする
     document.getElementById("keywordInput").value = "";
     state.activeTab = "list";
@@ -1281,6 +1364,17 @@ function bindEvents() {
     render();
   });
 
+  // 新着情報：過去のお知らせの開閉（トップは最新2件のみ、過去分はボタンで辿る）
+  const newsArchiveBtn = document.getElementById("newsArchiveBtn");
+  if (newsArchiveBtn) {
+    newsArchiveBtn.addEventListener("click", () => {
+      const wrap = document.getElementById("newsArchiveWrap");
+      if (!wrap) return;
+      const nowHidden = wrap.classList.toggle("hidden");
+      newsArchiveBtn.textContent = nowHidden ? "過去のお知らせを見る" : "過去のお知らせを閉じる";
+    });
+  }
+
   document.getElementById("openFilterBtn").addEventListener("click", () => {
     document.getElementById("filterDrawer").classList.add("open");
   });
@@ -1298,6 +1392,7 @@ function bindEvents() {
     state.selectedWards.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
+    state.dismissedHints.clear();
     state.started = false; // リセット後は全件表示せず、開始パネルに戻す
     document.getElementById("keywordInput").value = "";
     buildFilterChips();
