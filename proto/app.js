@@ -1540,11 +1540,60 @@ function goToRelated(targetId) {
   });
 }
 
+
+// ===== 同じ事業所のサービス・多機能型表示（2026-12-19） =====
+// 事業所の同定は「住所の表記ゆれ（丁目・番・号）を統一した住所＋電話番号」。
+// 指定番号は成人系と障害児系で別なので使わない（タグ共有と同じキー）。
+function officeKeyOf(f) {
+  const addr = String(f.address || "").normalize("NFKC").replace(/[\s　]+/g, "").replace(/丁目/g, "-").replace(/番地/g, "-").replace(/番/g, "-").replace(/号$/, "").replace(/-+/g, "-");
+  const phone = String(f.phone || "").replace(/[^0-9]/g, "");
+  if (!addr || !phone) return null;
+  return addr + "|" + phone;
+}
+let _officeGroups = null;
+function officeGroupOf(f) {
+  if (!_officeGroups) {
+    _officeGroups = new Map();
+    (state.facilities || []).forEach((x) => {
+      const k = officeKeyOf(x);
+      if (!k) return;
+      if (!_officeGroups.has(k)) _officeGroups.set(k, []);
+      _officeGroups.get(k).push(x);
+    });
+  }
+  const k = officeKeyOf(f);
+  return k ? (_officeGroups.get(k) || [f]) : [f];
+}
+// 「多機能型」の表示は、法人HP等で多機能型と確認できた事業所だけに付ける（出典明記）。
+const MULTIFUNCTION_OFFICES = [
+  {
+    facility_nos: ["2810701827", "2850700358"],
+    note: "重症心身障害児者・医療的ケア児者を対象とする多機能型事業所です。児童発達支援・放課後等デイサービス・生活介護・保育所等訪問支援を同じ場所で行っており、18歳以降も同じ事業所で支援が続きます。",
+    source: "出典：株式会社PLASTホームページ",
+  },
+  {
+    facility_nos: ["2810602306", "2850600269"],
+    note: "重症心身障害児者・医療的ケア児者を対象とする多機能型事業所です。児童発達支援・放課後等デイサービス・生活介護を同じ場所で行っており、18歳以降も同じ事業所で支援が続きます。",
+    source: "出典：株式会社PLASTの事業所紹介",
+  },
+];
+
 function openDetailModal(f) {
   const qi = f.quick_info || {};
   const official = f.official || {};
   const serviceNames = f._normalizedServices || [];
   const specialistTags = getSpecialistTags(f);
+  const officeGroup = officeGroupOf(f);
+  const siblingMap = new Map();
+  officeGroup.forEach((x) => {
+    if (x.resource_id === f.resource_id) return;
+    const key = `${x.service_type || ""}|${x.name || ""}`;
+    if (!siblingMap.has(key)) siblingMap.set(key, x);
+  });
+  const distinctServices = new Set(officeGroup.map((x) => x.service_type));
+  const siblings = distinctServices.size >= 2 ? [...siblingMap.values()] : [];
+  const mfOffice = MULTIFUNCTION_OFFICES.find((o) => officeGroup.some((x) => o.facility_nos.includes(String(x.facility_no || "").slice(-10))));
+  const officeNote = mfOffice ? { note: mfOffice.note, source: mfOffice.source } : null;
   document.getElementById("modalFacilityNo").textContent = f.facility_no ? `事業所番号: ${String(f.facility_no).slice(-10)}` : `ID: ${f.resource_id}`;
   document.getElementById("modalTitle").textContent = f.name;
 
@@ -1557,6 +1606,7 @@ function openDetailModal(f) {
     ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
     <p>${escapeHtml(f.message || "")}</p>
     ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
+    ${officeNote ? `<span class="comment-heading">多機能型事業所</span><p>${escapeHtml(officeNote.note)}</p><p class="message-source-note">${escapeHtml(officeNote.source)}</p>` : ""}
     <div class="modal-actions-row">
       ${telHref ? `<a href="${telHref}" class="action-btn action-call"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
       <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ</a>
@@ -1592,6 +1642,11 @@ function openDetailModal(f) {
       ${
         Array.isArray(f.related_services) && f.related_services.length > 0
           ? `<dt>他サービス</dt><dd><div class="related-buttons">${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}">${escapeHtml(rel.service_type)}</button>`).join("")}</div></dd>`
+          : ""
+      }
+      ${
+        siblings.length > 0
+          ? `<dt>同じ事業所のサービス</dt><dd><div class="related-buttons">${siblings.map((s) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(s.resource_id)}">${escapeHtml(s.name !== f.name ? `${s.service_type}（${s.name}）` : s.service_type)}</button>`).join("")}</div></dd>`
           : ""
       }
       ${f.url ? `<dt>ホームページ</dt><dd>${(Array.isArray(f.url) ? f.url : [f.url]).map((u) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)}</a>`).join("<br>")}</dd>` : ""}
