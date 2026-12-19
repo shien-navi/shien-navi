@@ -1422,12 +1422,20 @@ function render() {
   // 位置情報ベース初期表示＋区空欄（全域対象）の常時表示は2026-12-13の表示設計の決定。
 
   // 使う人の区分（全体設計方針§2-1）：端末内にだけ保存し、画面の出し方を変える。
-  function applySegment() {
+  // 文字の大きさは区分を選んだ瞬間だけ合わせる（renderのたびに強制すると、
+  // 本人が「文字：標準」に戻しても次の描画で大きめに戻ってしまうため）。
+  function applySegment(justChosen) {
     const seg = state.segment;
     document.body.classList.toggle("segment-self", seg === "self");
-    if (seg === "self" && !state.largeFont) {
-      state.largeFont = true;
-      document.body.classList.add("font-large");
+    if (justChosen || !document.body.dataset.segmentInit) {
+      document.body.dataset.segmentInit = "1";
+      state.largeFont = seg === "self";
+      document.body.classList.toggle("font-large", state.largeFont);
+      const fontBtn = document.getElementById("fontSizeBtn");
+      if (fontBtn) {
+        fontBtn.textContent = state.largeFont ? "文字：大きめ" : "文字：標準";
+        fontBtn.setAttribute("aria-pressed", String(state.largeFont));
+      }
     }
     document.querySelectorAll(".segment-btn").forEach((b) => {
       const on = b.dataset.segment === seg;
@@ -1440,14 +1448,33 @@ function render() {
       note.textContent = seg ? `いまの選択：${labels[seg] || seg}向けの画面です。変えるときは、上のボタンを押してください。` : "";
     }
   }
+  // render()は何度も呼ばれるため、リスナーは一度だけ付ける。
   document.querySelectorAll(".segment-btn").forEach((b) => {
+    if (b.dataset.bound) return;
+    b.dataset.bound = "1";
     b.addEventListener("click", () => {
       state.segment = b.dataset.segment;
       localStorage.setItem(STORAGE_KEYS.segment, state.segment);
-      applySegment();
+      applySegment(true);
     });
   });
   applySegment();
+  // 本人・家族を先に大きく置き、他の区分は開いて選ぶ形にする（§12：選択肢は少なく）。
+  const othersBtn = document.getElementById("segmentOthersBtn");
+  const othersBox = document.getElementById("segmentOthers");
+  if (othersBtn && othersBox) {
+    if (state.segment && state.segment !== "self") {
+      othersBox.classList.remove("hidden");
+      othersBtn.setAttribute("aria-expanded", "true");
+    }
+    if (!othersBtn.dataset.bound) {
+      othersBtn.dataset.bound = "1";
+      othersBtn.addEventListener("click", () => {
+        const open = othersBox.classList.toggle("hidden") === false;
+        othersBtn.setAttribute("aria-expanded", String(open));
+      });
+    }
+  }
 
   const startPanel = document.getElementById("startPanel");
   if (state.activeTab === "list") {

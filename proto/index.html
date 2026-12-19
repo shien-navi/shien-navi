@@ -153,7 +153,10 @@
           <h2>あなたは、どなたですか？</h2>
           <p class="panel-desc">選ぶと、画面の出し方が変わります。あとから変えることもできます。選択は端末の中だけに保存します。</p>
           <div class="segment-actions">
-            <button type="button" class="btn-secondary segment-btn" data-segment="self">本人・家族</button>
+            <button type="button" class="btn-primary segment-btn segment-self-btn" data-segment="self">本人・家族</button>
+            <button type="button" class="btn-secondary" id="segmentOthersBtn" aria-expanded="false">専門職・事業所などの方はこちら</button>
+          </div>
+          <div class="segment-actions hidden" id="segmentOthers">
             <button type="button" class="btn-secondary segment-btn" data-segment="pro">専門職（相談支援・ケアマネなど）</button>
             <button type="button" class="btn-secondary segment-btn" data-segment="provider">事業所</button>
             <button type="button" class="btn-secondary segment-btn" data-segment="policy">地域づくり・政策</button>
