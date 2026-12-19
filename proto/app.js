@@ -1,7 +1,8 @@
 const STORAGE_KEYS = {
   favorites: "shien_navi_favorites_v1",
   customKml: "shien_navi_custom_kml_v1",
-  myPlaces: "shien_navi_myplaces_v1"
+  myPlaces: "shien_navi_myplaces_v1",
+  segment: "shien_navi_segment_v1"
 };
 
 const SERVICE_LABEL_MAP = {
@@ -73,6 +74,7 @@ const state = {
   customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
   myPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.myPlaces) || "[]"),
   largeFont: false,
+  segment: localStorage.getItem(STORAGE_KEYS.segment) || "",
   started: false,
   dismissedHints: new Set()
 };
@@ -1418,6 +1420,35 @@ function render() {
 
   // 初期表示：条件が選ばれるまでは全件カードを出さず、開始パネル（エリア選択）を出す。
   // 位置情報ベース初期表示＋区空欄（全域対象）の常時表示は2026-12-13の表示設計の決定。
+
+  // 使う人の区分（全体設計方針§2-1）：端末内にだけ保存し、画面の出し方を変える。
+  function applySegment() {
+    const seg = state.segment;
+    document.body.classList.toggle("segment-self", seg === "self");
+    if (seg === "self" && !state.largeFont) {
+      state.largeFont = true;
+      document.body.classList.add("font-large");
+    }
+    document.querySelectorAll(".segment-btn").forEach((b) => {
+      const on = b.dataset.segment === seg;
+      b.classList.toggle("segment-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    const note = document.getElementById("segmentNote");
+    if (note) {
+      const labels = { self: "本人・家族", pro: "専門職", provider: "事業所", policy: "地域づくり・政策", ops: "運営" };
+      note.textContent = seg ? `いまの選択：${labels[seg] || seg}向けの画面です。変えるときは、上のボタンを押してください。` : "";
+    }
+  }
+  document.querySelectorAll(".segment-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      state.segment = b.dataset.segment;
+      localStorage.setItem(STORAGE_KEYS.segment, state.segment);
+      applySegment();
+    });
+  });
+  applySegment();
+
   const startPanel = document.getElementById("startPanel");
   if (state.activeTab === "list") {
     const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0;

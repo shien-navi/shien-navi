@@ -868,3 +868,11 @@ button.hint-group-head { cursor: pointer; }
   margin-top: 6px; padding: 8px 10px; border-radius: 8px;
   background: #eef7f0; color: #14532d; font-size: 0.92em;
 }
+
+/* 使う人の区分：本人・家族向け（やさしい表示） */
+.segment-actions { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
+.segment-btn.segment-active { outline:3px solid currentColor; font-weight:700; }
+body.segment-self .start-panel .panel-desc { font-size:1.05em; line-height:1.9; }
+body.segment-self .filter-chip { font-size:1.1em; padding:12px 16px; }
+body.segment-self .btn-primary, body.segment-self .btn-secondary { font-size:1.1em; padding:14px 18px; }
+body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
