@@ -78,7 +78,14 @@ const state = {
   largeFont: false,
   segment: localStorage.getItem(STORAGE_KEYS.segment) || "",
   started: false,
-  dismissedHints: new Set()
+  dismissedHints: new Set(),
+  // 3系統データ（索引／カテゴリ別詳細／目次）の読み込み状態。
+  // dataMode: "index" = 索引＋詳細オンデマンド / "full" = 従来の完全版フォールバック。
+  dataMode: "full",
+  catalog: null,
+  byId: new Map(),
+  detailLoaded: new Set(),
+  detailLoading: {}
 };
 
 // 困りごとの言葉から、関連する支援の種類・カテゴリを推定するための対応表。
@@ -466,19 +473,203 @@ function matchDisposition_(facility, dispositions) {
   return null;
 }
 
+// ===== 3系統データの読み込み（2026-12-20） =====
+// 設計：全体設計方針§3-8／データ配布と読み込みの設計（全国規模版）。
+// 起動時は目次（catalog.json）の版数だけ確認し、索引（index.json）を
+// IndexedDBに保存して再利用する。詳細はカテゴリ別の detail-*.json を
+// 必要なときに取得して統合する。索引経路が失敗したら従来の完全版
+// （facilities.json）へフォールバックし、公開中の表示は壊さない。
+const DETAIL_FILE_BY_CATEGORY = {
+  "障害福祉サービス": "detail-shogai.json",
+  "障害児対象": "detail-jido.json",
+  "介護保険サービス": "detail-kaigo.json",
+  "相談・支援計画作成": "detail-soudan.json",
+  "公的機関・窓口": "detail-kokyokikan.json",
+  "教育": "detail-kyoiku.json",
+  "災害・緊急": "detail-saigai.json",
+  "居場所・交流": "detail-ibasho.json"
+};
+const DETAIL_FILE_FALLBACK = "detail-other.json";
+const IDB_NAME = "shien_navi_data_v1";
+const IDB_STORE = "kv";
+
+function idbOpen_() {
+  return new Promise((resolve, reject) => {
+    if (!("indexedDB" in window)) { reject(new Error("IndexedDB unavailable")); return; }
+    const req = indexedDB.open(IDB_NAME, 1);
+    req.onupgradeneeded = () => { req.result.createObjectStore(IDB_STORE); };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+async function idbGet_(key) {
+  const db = await idbOpen_();
+  return new Promise((resolve, reject) => {
+    const rq = db.transaction(IDB_STORE, "readonly").objectStore(IDB_STORE).get(key);
+    rq.onsuccess = () => resolve(rq.result);
+    rq.onerror = () => reject(rq.error);
+  });
+}
+async function idbSet_(key, value) {
+  const db = await idbOpen_();
+  return new Promise((resolve, reject) => {
+    const rq = db.transaction(IDB_STORE, "readwrite").objectStore(IDB_STORE).put(value, key);
+    rq.onsuccess = () => resolve();
+    rq.onerror = () => reject(rq.error);
+  });
+}
+async function idbDel_(key) {
+  const db = await idbOpen_();
+  return new Promise((resolve, reject) => {
+    const rq = db.transaction(IDB_STORE, "readwrite").objectStore(IDB_STORE).delete(key);
+    rq.onsuccess = () => resolve();
+    rq.onerror = () => reject(rq.error);
+  });
+}
+// IndexedDBは保存できなくても致命ではない（その場の取得分で表示する）。
+async function idbSetSafe_(key, value) {
+  try { await idbSet_(key, value); } catch (e) { console.warn("IndexedDB保存に失敗:", key, e); }
+}
+async function idbGetSafe_(key) {
+  try { return await idbGet_(key); } catch (e) { return undefined; }
+}
+
+// 索引の1件を、既存の描画・検索コードが扱う事業所オブジェクトの形に寄せる。
+// 索引に無い項目（紹介文・住所の番地以降・関連サービス等）は持たない。
+// address は町名まで（town）で代替し、詳細の統合時に完全な住所へ置き換わる。
+function indexItemToFacility_(it) {
+  const f = {
+    resource_id: it.id,
+    resource_type: "facility",
+    facility_no: it.fno || "",
+    category: it.cat || "",
+    name: it.name || "",
+    ward: it.ward || "",
+    address: it.town || "",
+    phone: it.phone || "",
+    service_type: it.type || "",
+    services: it.type ? [it.type] : [],
+    tags: Array.isArray(it.tags) ? it.tags : [],
+    _fromIndex: true
+  };
+  if (typeof it.lat === "number" && typeof it.lng === "number") {
+    f.geo = { lat: it.lat, lng: it.lng, source: "index" };
+  }
+  if (it.cap !== undefined && it.cap !== null && it.cap !== "") f.capacity = it.cap;
+  // acc は「詳細側に受け入れ状況がある」印。詳細統合までは空オブジェクトで
+  // 保持し、カード側は従来どおり「―」表示になる。
+  if (it.acc) f.acceptance = {};
+  f._normalizedServices = normalizeServiceNames(f);
+  return f;
+}
+
+// 目次→索引の順に読む。成功したら state.dataMode = "index" にして
+// 事業所配列を返す。失敗したら例外を投げ、呼び出し側が完全版へ落とす。
+async function loadFacilitiesFromIndex_() {
+  const catRes = await fetch("./data/catalog.json", { cache: "no-cache" });
+  if (!catRes.ok) throw new Error("catalog.json: HTTP " + catRes.status);
+  const catalog = await catRes.json();
+  const version = catalog.version || JSON.stringify([catalog.total || 0, catalog.counts || {}]);
+  state.catalog = catalog;
+  state.meta = { generated_at: catalog.version || "" };
+
+  let items = null;
+  const savedCatalog = await idbGetSafe_("catalog");
+  if (savedCatalog && savedCatalog.version === version) {
+    const savedIndex = await idbGetSafe_("index");
+    if (Array.isArray(savedIndex) && savedIndex.length) items = savedIndex;
+  }
+  if (!items) {
+    const idxRes = await fetch("./data/index.json", { cache: "no-cache" });
+    if (!idxRes.ok) throw new Error("index.json: HTTP " + idxRes.status);
+    const idxPayload = await idxRes.json();
+    items = idxPayload.items || [];
+    if (!items.length) throw new Error("index.json: items が空です");
+    // 版が変わったら、旧版の詳細キャッシュを捨ててから索引を保存する。
+    const oldDetails = (savedCatalog && savedCatalog.detailFiles) || [];
+    for (const fn of oldDetails) { try { await idbDel_("detail:" + fn); } catch (e) { /* noop */ } }
+    await idbSetSafe_("catalog", { version, counts: catalog.counts || null, detailFiles: [] });
+    await idbSetSafe_("index", items);
+  }
+  state.dataMode = "index";
+  return items.map(indexItemToFacility_);
+}
+
+// 詳細ペイロードを索引由来レコードへ統合する（完全な項目で上書き）。
+function mergeDetailPayload_(payload) {
+  (payload.facilities || []).forEach((full) => {
+    const target = state.byId.get(full.resource_id);
+    if (!target) return;
+    Object.keys(target).forEach((k) => {
+      if (!(k in full) && !k.startsWith("_")) delete target[k];
+    });
+    Object.assign(target, full);
+    target._normalizedServices = normalizeServiceNames(full);
+    delete target._fromIndex;
+  });
+  _officeGroups = null; // 住所が完全になったので事業所グループを作り直す
+}
+
+// その事業所のカテゴリ詳細を、未取得なら取得（IndexedDB→fetch）して
+// 統合し、統合後のレコードを返す。失敗しても索引レコードのまま返す。
+async function ensureDetailFor_(f) {
+  if (!f || !f._fromIndex || state.dataMode !== "index") return f;
+  const file = DETAIL_FILE_BY_CATEGORY[f.category] || DETAIL_FILE_FALLBACK;
+  if (state.detailLoaded.has(file)) return state.byId.get(f.resource_id) || f;
+  if (!state.detailLoading[file]) {
+    state.detailLoading[file] = (async () => {
+      let payload = await idbGetSafe_("detail:" + file);
+      if (!payload) {
+        const res = await fetch("./data/" + file, { cache: "no-cache" });
+        if (!res.ok) throw new Error(file + ": HTTP " + res.status);
+        payload = await res.json();
+        await idbSetSafe_("detail:" + file, payload);
+        const savedCatalog = await idbGetSafe_("catalog");
+        if (savedCatalog) {
+          const files = new Set(savedCatalog.detailFiles || []);
+          files.add(file);
+          await idbSetSafe_("catalog", { ...savedCatalog, detailFiles: [...files] });
+        }
+      }
+      mergeDetailPayload_(payload);
+      state.detailLoaded.add(file);
+    })();
+  }
+  try {
+    await state.detailLoading[file];
+    // 統合で増えた項目（紹介文・条件タグ等）を一覧とチップにも反映する。
+    buildFilterChips();
+    render();
+  } catch (e) {
+    console.warn("詳細データの取得に失敗:", file, e);
+    delete state.detailLoading[file];
+  }
+  return state.byId.get(f.resource_id) || f;
+}
+
 async function init() {
-  const [configRes, dataRes, dispRes] = await Promise.all([
+  const [configRes, dispRes] = await Promise.all([
     fetch("./data/config.json", { cache: "no-cache" }),
-    fetch("./data/facilities.json", { cache: "no-cache" }),
     fetch("./data/dispositions.json", { cache: "no-cache" }).catch(() => null)
   ]);
   state.config = await configRes.json();
-  const payload = await dataRes.json();
-  state.meta = payload.meta || {};
-  let facilities = (payload.facilities || []).map((f) => ({
-    ...f,
-    _normalizedServices: normalizeServiceNames(f)
-  }));
+  let facilities = null;
+  try {
+    facilities = await loadFacilitiesFromIndex_();
+  } catch (e) {
+    console.warn("索引データの読み込みに失敗したため、完全版へフォールバックします:", e);
+  }
+  if (!facilities) {
+    const dataRes = await fetch("./data/facilities.json", { cache: "no-cache" });
+    const payload = await dataRes.json();
+    state.meta = payload.meta || {};
+    if (payload.generated_at) state.meta.generated_at = payload.generated_at;
+    facilities = (payload.facilities || []).map((f) => ({
+      ...f,
+      _normalizedServices: normalizeServiceNames(f)
+    }));
+    state.dataMode = "full";
+  }
 
   state.dispositions = null;
   state.dispositionExcluded = [];
@@ -506,6 +697,7 @@ async function init() {
     }
   }
   state.facilities = facilities;
+  state.byId = new Map(facilities.map((f) => [f.resource_id, f]));
 
   fillIntro();
   applyConfigToHeader();
@@ -527,10 +719,14 @@ function fillIntro() {
       el.textContent = String(value);
     });
   };
-  setCount("data-count-wam", state.facilities.filter((f) => f.category !== "公的機関・窓口" && f.official && f.official.wam_url).length);
-  setCount("data-count-email", state.facilities.filter((f) => f.email).length);
-  setCount("data-count-sns", state.facilities.filter((f) => Array.isArray(f.sns) && f.sns.length).length);
-  setCount("data-count-message", state.facilities.filter((f) => (f.message || "").trim()).length);
+  // 索引モードでは内訳件数を目次（catalog.counts）から出す（索引に無い項目のため）。
+  // ※目次側の wam 件数は公的機関・窓口を含む全カテゴリの集計で、完全版モードの
+  // 数え方（公的機関・窓口を除く）より少し大きくなる。
+  const cc = state.dataMode === "index" && state.catalog ? state.catalog.counts : null;
+  setCount("data-count-wam", cc ? (cc.wam || 0) : state.facilities.filter((f) => f.category !== "公的機関・窓口" && f.official && f.official.wam_url).length);
+  setCount("data-count-email", cc ? (cc.email || 0) : state.facilities.filter((f) => f.email).length);
+  setCount("data-count-sns", cc ? (cc.sns || 0) : state.facilities.filter((f) => Array.isArray(f.sns) && f.sns.length).length);
+  setCount("data-count-message", cc ? (cc.message || 0) : state.facilities.filter((f) => (f.message || "").trim()).length);
   document.querySelectorAll("[data-cat-count]").forEach((el) => {
     const cat = el.getAttribute("data-cat-count");
     el.textContent = String(state.facilities.filter((f) => f.category === cat).length);
@@ -1365,10 +1561,11 @@ function renderHintGroups(cardsView, groups) {
           ${specialistTags.map((t) => `<span class="tag-pill tag-specialist">${escapeHtml(t)}</span>`).join("")}
           ${featureTags.map((t) => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
         </div>
+        ${f.message ? `
         <div class="card-comment">
           <span class="comment-heading">事業所紹介</span>
           <p class="card-message">${escapeHtml(f.message || "")}</p>
-        </div>
+        </div>` : ""}
       </div>
       <div class="card-actions">
         ${
@@ -1386,7 +1583,8 @@ function renderHintGroups(cardsView, groups) {
     });
 
     card.querySelector(".card-title").addEventListener("click", () => openDetailModal(f));
-    card.querySelector(".card-message").addEventListener("click", () => openDetailModal(f));
+    const cardMessageEl = card.querySelector(".card-message");
+    if (cardMessageEl) cardMessageEl.addEventListener("click", () => openDetailModal(f));
     card.querySelector(".detail-trigger").addEventListener("click", () => openDetailModal(f));
     card.querySelector(".action-fav").addEventListener("click", () => {
       if (state.favorites.has(f.resource_id)) {
@@ -1639,7 +1837,9 @@ const MULTIFUNCTION_OFFICES = [
   },
 ];
 
-function openDetailModal(f) {
+async function openDetailModal(f) {
+  // 索引モードでは、そのカテゴリの詳細を取得・統合してから描く。
+  f = (await ensureDetailFor_(f)) || f;
   const qi = f.quick_info || {};
   const official = f.official || {};
   const serviceNames = f._normalizedServices || [];
