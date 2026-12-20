@@ -1883,6 +1883,7 @@ async function openDetailModal(f) {
       ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
       ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
+      ${f.wage && f.wage.amount != null ? `<dt>${f.service_type === "就労継続支援Ａ型" ? "平均賃金" : "平均工賃"}</dt><dd>${escapeHtml(Number(f.wage.amount).toLocaleString("ja-JP"))}円（${escapeHtml(String(f.wage.source || "").replace("（", "・").replace("）", ""))}）${f.wage.note ? `／${escapeHtml(f.wage.note)}の実績` : ""}</dd>` : ""}
       ${
         !["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "障害児相談支援", "計画相談支援"].includes(f.service_type)
           ? ""
