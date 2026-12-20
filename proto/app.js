@@ -556,6 +556,7 @@ function indexItemToFacility_(it) {
     f.geo = { lat: it.lat, lng: it.lng, source: "index" };
   }
   if (it.cap !== undefined && it.cap !== null && it.cap !== "") f.capacity = it.cap;
+  if (it.coverage) f.coverage = it.coverage;
   // acc は「詳細側に受け入れ状況がある」印。詳細統合までは空オブジェクトで
   // 保持し、カード側は従来どおり「―」表示になる。
   if (it.acc) f.acceptance = {};
@@ -1023,7 +1024,7 @@ function getFilteredFacilities() {
     if (state.activeTab === "favorites" && !state.favorites.has(f.resource_id)) {
       return false;
     }
-    if (state.selectedWards.size > 0 && f.ward && !state.selectedWards.has(f.ward)) {
+    if (state.selectedWards.size > 0 && f.ward && !f.coverage && !state.selectedWards.has(f.ward)) {
       return false;
     }
     if (state.selectedServices.size > 0) {
@@ -1531,7 +1532,7 @@ function renderHintGroups(cardsView, groups) {
     card.innerHTML = `
       <div>
         <div class="card-top-badges">
-          ${f.ward ? `<span class="badge">${escapeHtml(f.ward)}</span>` : ""}
+          ${(f.coverage || f.ward) ? `<span class="badge">${escapeHtml(f.coverage || f.ward)}</span>` : ""}
         </div>
         <div class="card-address-line">${f.address ? escapeHtml(f.address) : ""}</div>
         <h3 class="card-title">${escapeHtml(f.name)}</h3>
