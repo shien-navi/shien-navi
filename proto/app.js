@@ -2086,6 +2086,16 @@ function bindEvents() {
       .join("&");
     return FORM3.base + "?usp=pp_url" + (qs ? "&" + qs : "");
   };
+  // 「事業所の皆さまへ」アコーディオン（初期状態は閉じる）
+  const providerInfoToggle = document.getElementById("providerInfoToggle");
+  const providerInfoBody = document.getElementById("providerInfoBody");
+  if (providerInfoToggle && providerInfoBody) {
+    providerInfoToggle.addEventListener("click", () => {
+      const expanded = providerInfoToggle.getAttribute("aria-expanded") === "true";
+      providerInfoToggle.setAttribute("aria-expanded", String(!expanded));
+      providerInfoBody.hidden = expanded;
+    });
+  }
   const form3SearchBtn = document.getElementById("form3SearchBtn");
   if (form3SearchBtn) {
     form3SearchBtn.addEventListener("click", () => {

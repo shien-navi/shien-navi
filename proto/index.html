@@ -67,15 +67,21 @@
         <li>同じ場所のサービスは「併設サービス」、離れた場所の同じ法人のサービスは「同一法人のサービス」から移動する</li>
       </ul>
       <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
-      <h3>事業所の皆さまへ</h3>
-      <p>障害児通所支援事業所の皆さまへ：掲載情報の登録・更新は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォーム</a>からお願いします。</p>
-      <div class="form3-lookup">
-        <p>就労系事業所の方へ：募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-          <input id="form3NumberInput" type="text" inputmode="numeric" autocomplete="off" placeholder="事業所番号（10桁）" size="18" />
-          <button type="button" id="form3SearchBtn" class="btn-secondary">事業所を探す</button>
+      <h3 class="provider-accordion-title">
+        <button type="button" id="providerInfoToggle" class="provider-accordion-btn" aria-expanded="false" aria-controls="providerInfoBody">事業所の皆さまへ<span class="provider-accordion-marker" aria-hidden="true">▸</span></button>
+      </h3>
+      <div id="providerInfoBody" hidden>
+        <h4 class="provider-label">障害児通所支援事業所の皆さまへ</h4>
+        <p>掲載情報の登録・更新は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォーム</a>からお願いします。</p>
+        <div class="form3-lookup">
+          <h4 class="provider-label">就労系事業所の皆さまへ</h4>
+          <p>募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <input id="form3NumberInput" type="text" inputmode="numeric" autocomplete="off" placeholder="事業所番号（10桁）" size="18" />
+            <button type="button" id="form3SearchBtn" class="btn-secondary">事業所を探す</button>
+          </div>
+          <div id="form3Result" aria-live="polite" style="margin-top:8px;"></div>
         </div>
-        <div id="form3Result" aria-live="polite" style="margin-top:8px;"></div>
       </div>
     </section>
 

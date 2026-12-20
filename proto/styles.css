@@ -738,6 +738,43 @@ html {
   font-size: calc(0.88rem * var(--font-scale));
 }
 
+/* 「事業所の皆さまへ」アコーディオン */
+.provider-accordion-btn {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.provider-accordion-marker {
+  display: inline-block;
+  font-size: 0.85em;
+  color: var(--primary);
+  transition: transform 0.2s ease;
+}
+
+.provider-accordion-btn[aria-expanded="true"] .provider-accordion-marker {
+  transform: rotate(90deg);
+}
+
+/* 事業所向け案内の対象種別ラベル（本文と区別する小見出し） */
+.provider-label {
+  display: inline-block;
+  font-size: calc(0.88rem * var(--font-scale));
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 6px;
+  padding: 3px 10px;
+  margin: 12px 0 4px;
+}
+
 /* 「詳しく見る」モーダル冒頭の要点ボックス */
 .intro-points {
   margin-top: 12px;
