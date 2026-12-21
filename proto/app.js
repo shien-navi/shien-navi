@@ -2413,7 +2413,7 @@ const SP_BANK_FIELD = {
   longGoal: "長期目標",
   shortGoal: "短期目標"
 };
-const SP_BASICS_DEFAULT = { name: "", guardian: "", guardianRel: "", author: "", authorRel: "", address: "", phoneFax: "", birth: "", sex: "", handbook: "", disease: "", kubun: "", careKubun: "", medical: "", family: "", lifeNow: "" };
+const SP_BASICS_DEFAULT = { name: "", guardian: "", guardianRel: "", author: "", authorRel: "", address: "", phone: "", fax: "", phoneFax: "", birth: "", sex: "", handbook: "", disease: "", kubun: "", kubunPeriod: "", careKubun: "", medical: "", medDisease: "", medOrg: "", medPhone: "", medDoctor: "", medFreq: "", family: "", lifeNow: "", createdDate: "" };
 const SP_AMOUNT_PATTERNS = ["週1回", "週2回", "週3回", "週4回", "週5回", "月1回", "月2回", "月4回", "月6回", "月8回", "月10回", "月12回", "月20回", "平日のみ", "土曜のみ"];
 const SP_CONTENT_WORDS = ["個別療育", "集団活動", "学習支援", "運動・遊び", "音楽", "言語支援", "送迎あり", "食事提供", "おやつ", "宿題支援", "創作活動", "外出活動", "生活習慣の練習", "気持ちの切り替えの練習"];
 function spTypeOptions() {
@@ -2433,6 +2433,16 @@ function spLoad() {
   }
   if (!spDraft) spDraft = { ageGroup: "", fields: { selfWish: "", familyWish: "", longGoal: "", shortGoal: "" }, basics: {}, services: [], currentServices: [], monitorMonth: "" };
   spDraft.basics = Object.assign({}, SP_BASICS_DEFAULT, spDraft.basics || {});
+  // 旧形式からの移行：電話・FAXの一括欄→分離、医療の状況の一括欄→様式の5項目（行順）
+  if (spDraft.basics.phoneFax && !spDraft.basics.phone) { spDraft.basics.phone = spDraft.basics.phoneFax; }
+  if (spDraft.basics.medical && !spDraft.basics.medDisease && !spDraft.basics.medOrg && !spDraft.basics.medFreq) {
+    const lines = spDraft.basics.medical.split("\n").map((s) => s.trim()).filter(Boolean);
+    const keys = ["medDisease", "medOrg", "medPhone", "medDoctor", "medFreq"];
+    lines.forEach((line, idx) => {
+      if (idx < 4) spDraft.basics[keys[idx]] = line;
+      else spDraft.basics.medFreq = spDraft.basics.medFreq ? spDraft.basics.medFreq + "\n" + line : line;
+    });
+  }
   if (!Array.isArray(spDraft.services)) spDraft.services = [];
   if (!Array.isArray(spDraft.currentServices)) spDraft.currentServices = [];
   spDraft.services.forEach((s) => { if (s.need == null) s.need = ""; if (s.note == null) s.note = ""; });
@@ -2709,20 +2719,29 @@ const SP_BASIC_FIELDS = [
   { key: "author", label: "セルフプラン作成者" },
   { key: "authorRel", label: "作成者の続柄", options: SP_REL_OPTIONS },
   { key: "address", label: "住所" },
-  { key: "phoneFax", label: "電話・FAX" },
+  { key: "phone", label: "電話番号" },
+  { key: "fax", label: "FAX番号" },
   { key: "birth", label: "生年月日" },
   { key: "sex", label: "性別", options: ["男", "女"] },
-  { key: "handbook", label: "手帳の状況" },
+  { key: "handbook", label: "手帳の状況", options: ["身体障害者手帳", "療育手帳", "精神障害者保健福祉手帳", "手帳なし"] },
   { key: "disease", label: "障害又は疾患名" },
   { key: "kubun", label: "障害支援区分・障害程度区分", options: ["区分1", "区分2", "区分3", "区分4", "区分5", "区分6", "非該当"] },
-  { key: "careKubun", label: "介護保険の区分", options: ["要支援1", "要支援2", "要介護1", "要介護2", "要介護3", "要介護4", "要介護5", "非該当"] }
+  { key: "kubunPeriod", label: "認定有効期間" },
+  { key: "careKubun", label: "介護保険の区分", options: ["要支援1", "要支援2", "要介護1", "要介護2", "要介護3", "要介護4", "要介護5", "非該当"] },
+  { key: "createdDate", label: "作成日", type: "date" }
+];
+const SP_MEDICAL_FIELDS = [
+  { key: "medDisease", label: "症病名" },
+  { key: "medOrg", label: "医療機関名" },
+  { key: "medPhone", label: "医療機関電話番号" },
+  { key: "medDoctor", label: "主治医" },
+  { key: "medFreq", label: "通院頻度・服薬状況等" }
 ];
 function spSelectHtml(cls, dataAttrs, options, cur) {
   const all = cur && !options.includes(cur) ? [cur, ...options] : options;
   return `<select class="${cls}" ${dataAttrs}><option value=""></option>${all.map((o) => `<option value="${spEsc(o)}" ${o === cur ? "selected" : ""}>${spEsc(o)}</option>`).join("")}</select>`;
 }
 const SP_BASIC_AREAS = [
-  { key: "medical", label: "医療の状況（疾病名、医療機関名、電話番号、主治医、通院頻度・服薬状況等）" },
   { key: "family", label: "家族の状況" },
   { key: "lifeNow", label: "現在の生活状況等" }
 ];
@@ -2735,7 +2754,9 @@ function spRenderBasics() {
       <p>神戸市の様式の項目どおりに入力します。名前・住所なども、この端末の中だけに保存し、送信はしません。</p>
       ${SP_BASIC_FIELDS.map((f) => f.options
         ? `<label class="sp-label">${f.label}${spSelectHtml("sp-input sp-basic", `data-k="${f.key}"`, f.options, d.basics[f.key])}</label>`
-        : `<label class="sp-label">${f.label}<input type="text" class="sp-input sp-basic" data-k="${f.key}" value="${spEsc(d.basics[f.key])}" /></label>`).join("")}
+        : `<label class="sp-label">${f.label}<input type="${f.type || "text"}" class="sp-input sp-basic" data-k="${f.key}" value="${spEsc(d.basics[f.key])}" /></label>`).join("")}
+      <h4>医療の状況</h4>
+      ${SP_MEDICAL_FIELDS.map((f) => `<label class="sp-label">${f.label}<input type="text" class="sp-input sp-basic" data-k="${f.key}" value="${spEsc(d.basics[f.key])}" /></label>`).join("")}
       <h4>利用中のサービス</h4>
       <div id="spCurrentList"></div>
       <button type="button" class="btn-secondary" id="spCurrentAdd">利用中のサービスを追加</button>
@@ -2813,52 +2834,92 @@ function spRenderDraft() {
     setTimeout(() => document.body.classList.remove("sp-printing"), 500);
   });
 }
+function spPickMark(text, picked) {
+  return text === picked ? `<span class="sp-picked">${spEsc(text)}</span>` : spEsc(text);
+}
+function spFormDate(iso) {
+  if (!iso) return "　　　年　　月　　日";
+  const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return spEsc(iso);
+  const reiwa = Number(m[1]) - 2018;
+  return `令和 ${reiwa} 年 ${Number(m[2])} 月 ${Number(m[3])} 日`;
+}
 function spDraftHtml(d) {
   const b = d.basics || {};
   const br = (s) => spEsc(s || "").replace(/\n/g, "<br>");
+  const hbTypes = ["身体障害者手帳", "療育手帳", "精神障害者保健福祉手帳", "手帳なし"];
+  const hbHit = hbTypes.find((t) => (b.handbook || "").includes(t)) || ((b.handbook || "").includes("未取得") ? "手帳なし" : "");
+  const hbExtra = hbHit && b.handbook !== hbHit ? `（${spEsc(b.handbook)}）` : "";
+  const kubunNum = (b.kubun || "").replace("区分", "");
+  const kubunOpts = ["非該当", "1", "2", "3", "4", "5", "6"].map((n) => spPickMark(n, (b.kubun || "") === "非該当" ? "非該当" : kubunNum)).join("　");
+  let careLine = "（区分）　要支援　1　2　　要介護　1　2　3　4　5";
+  const cm = (b.careKubun || "").match(/^(要支援|要介護)(\d)$/);
+  if (cm) {
+    careLine = `（区分）　${spPickMark("要支援", cm[1])}　${spPickMark("1", cm[1] === "要支援" ? cm[2] : "")}　${spPickMark("2", cm[1] === "要支援" ? cm[2] : "")}　　${spPickMark("要介護", cm[1])}　${["1", "2", "3", "4", "5"].map((n) => spPickMark(n, cm[1] === "要介護" ? cm[2] : "")).join("　")}`;
+  } else if ((b.careKubun || "") === "非該当") {
+    careLine = "（区分）　" + spPickMark("非該当", "非該当");
+  }
   const curFilled = (d.currentServices || []).filter((s) => s.type || s.content || s.amount);
-  const curRows = curFilled.length
-    ? curFilled.map((s) => `<tr><td>${spEsc(s.type)}</td><td>${spEsc(s.content)}</td><td>${spEsc(s.amount)}</td></tr>`).join("")
-    : `<tr><td>　</td><td>　</td><td>　</td></tr><tr><td>　</td><td>　</td><td>　</td></tr>`;
-  const planRows = d.services.map((s, i) => `<tr><th>${i + 1}</th><td>${br(s.need)}</td><td>${spEsc(s.name)}<br>種類：${spEsc(s.type)}<br>内容：${spEsc(s.content)}<br>支給量：${spEsc(s.amount)}</td><td>${br(s.note)}</td></tr>`).join("");
+  const medRows = [["症病名", b.medDisease], ["医療機関名", b.medOrg], ["医療機関電話番号", b.medPhone], ["主治医", b.medDoctor], ["通院頻度・服薬状況等", b.medFreq]];
+  const dataRows = Math.max(curFilled.length, medRows.length - 1, 1);
+  const span = dataRows + 1;
+  let combined = `<tr><th rowspan="${span}" class="sp-vlabel">利用中のサービス</th><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th><th rowspan="${span}" class="sp-vlabel">医療の状況</th><th>${medRows[0][0]}</th><td>${br(medRows[0][1])}</td></tr>`;
+  for (let i = 0; i < dataRows; i++) {
+    const s = curFilled[i] || { type: "", content: "", amount: "" };
+    combined += `<tr><td>${spEsc(s.type)}</td><td>${spEsc(s.content)}</td><td>${spEsc(s.amount)}</td>`;
+    const mi = i + 1;
+    if (mi < medRows.length) combined += `<th>${medRows[mi][0]}</th><td>${br(medRows[mi][1])}</td>`; else combined += "<th></th><td></td>";
+    combined += "</tr>";
+  }
+  const planRows = [];
+  const planCount = Math.max(4, d.services.length);
+  for (let i = 0; i < planCount; i++) {
+    const s = d.services[i];
+    if (s) {
+      const noteParts = [];
+      if (s.name) noteParts.push("事業所：" + s.name);
+      if (s.note) noteParts.push(s.note);
+      planRows.push(`<tr><th>${i + 1}</th><td>${br(s.need)}</td><td>${spEsc(s.type)}</td><td>${br(s.content)}</td><td>${spEsc(s.amount)}</td><td>${br(noteParts.join("\n"))}</td></tr>`);
+    } else {
+      planRows.push(`<tr><th>${i + 1}</th><td></td><td></td><td></td><td></td><td></td></tr>`);
+    }
+  }
   return `
-  <h4 class="sp-form-title">セルフプラン（サービス等利用計画）</h4>
+  <div class="sp-form">
+  <p class="sp-form-code">（計画様式4）</p>
+  <div class="sp-form-head"><h4 class="sp-form-title">セルフプラン</h4><p class="sp-form-date">作成日　${spFormDate(b.createdDate)}</p></div>
   <table class="sp-table">
-    <tr><th>氏名（児童氏名）</th><td>${spEsc(b.name)}</td><th>保護者氏名（児童の場合）</th><td>${spEsc(b.guardian)}</td><th>続柄</th><td>${spEsc(b.guardianRel)}</td></tr>
-    <tr><th>セルフプラン作成者</th><td>${spEsc(b.author)}</td><th>続柄</th><td>${spEsc(b.authorRel)}</td><th>生年月日</th><td>${spEsc(b.birth)}</td></tr>
-    <tr><th>住所</th><td colspan="3">${spEsc(b.address)}</td><th>性別</th><td>${spEsc(b.sex)}</td></tr>
-    <tr><th>電話・FAX</th><td colspan="5">${spEsc(b.phoneFax)}</td></tr>
+    <tr><th>氏名（児童氏名）</th><td class="sp-w20">${spEsc(b.name)}</td><th>保護者氏名（児童の場合）</th><td class="sp-w16">${spEsc(b.guardian)}</td><th class="sp-rel">続柄<br>${spEsc(b.guardianRel)}</th><th>セルフプラン作成者</th><td class="sp-w16">${spEsc(b.author)}</td><th class="sp-rel">続柄<br>${spEsc(b.authorRel)}</th></tr>
+    <tr><th>住所</th><td colspan="5">${spEsc(b.address)}</td><th>電話番号</th><td>${spEsc(b.phone)}</td></tr>
+    <tr><th>生年月日</th><td colspan="2">${spEsc(b.birth)}</td><th>性別</th><td colspan="2">${spPickMark("男", b.sex)}　${spPickMark("女", b.sex)}</td><th>FAX番号</th><td>${spEsc(b.fax)}</td></tr>
   </table>
-  <h4>1．現在の状況</h4>
+  <h4 class="sp-sec">1．現在の状況</h4>
   <table class="sp-table">
-    <tr><th>手帳の状況</th><td colspan="3">${br(b.handbook)}</td></tr>
-    <tr><th>障害又は疾患名</th><td colspan="3">${br(b.disease)}</td></tr>
-    <tr><th>障害支援区分</th><td>${spEsc(b.kubun)}</td><th>介護保険の区分</th><td>${spEsc(b.careKubun)}</td></tr>
-  </table>
-  <table class="sp-table">
-    <tr><th colspan="3">利用中のサービス</th></tr>
-    <tr><th>種類</th><th>内容</th><th>支給量</th></tr>
-    ${curRows}
+    <tr><th class="sp-w14">手帳の状況</th><td>${hbTypes.map((t) => `${hbHit === t ? "■" : "□"} ${t}`).join("　　")}${hbExtra}</td></tr>
+    <tr><th>障害又は疾患名</th><td>${br(b.disease)}</td></tr>
+    <tr><th>障害支援区分</th><td>（区分）　${kubunOpts}　　（認定有効期間）　${spEsc(b.kubunPeriod || "")}</td></tr>
+    <tr><th>介護保険区分</th><td>${careLine}</td></tr>
   </table>
   <table class="sp-table">
-    <tr><th>医療の状況</th><td>${br(b.medical)}</td></tr>
-    <tr><th>家族の状況</th><td>${br(b.family)}</td></tr>
-    <tr><th>現在の生活状況等</th><td>${br(b.lifeNow)}</td></tr>
+    ${combined}
+    <tr><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の生活状況等</th><td>${br(b.lifeNow)}</td></tr>
   </table>
-  <h4>2．今後の計画</h4>
+  <h4 class="sp-sec">2．今後の計画</h4>
   <table class="sp-table">
-    <tr><th>本人の生活に対する意向</th><td>${br(d.fields.selfWish)}</td></tr>
+    <tr><th class="sp-w14">本人の生活に対する意向</th><td>${br(d.fields.selfWish)}</td></tr>
     <tr><th>家族等の生活に対する意向</th><td>${br(d.fields.familyWish)}</td></tr>
-    <tr><th>具体的な目標（長期目標）</th><td>${br(d.fields.longGoal)}</td></tr>
-    <tr><th>具体的な目標（短期目標）</th><td>${br(d.fields.shortGoal)}</td></tr>
+    <tr><th rowspan="3">具体的な目標</th><td>　</td></tr>
+    <tr><th class="sp-w14">長期目標</th><td>${br(d.fields.longGoal)}</td></tr>
+    <tr><th>短期目標</th><td>${br(d.fields.shortGoal)}</td></tr>
   </table>
   <table class="sp-table">
-    <tr><th>優先順位</th><th>本人の希望・ニーズ</th><th>福祉サービス・その他社会資源等</th><th>備考</th></tr>
-    ${planRows || `<tr><td colspan="4">（まだ追加されていません）</td></tr>`}
+    <tr><th rowspan="2" class="sp-w6">優先順位</th><th rowspan="2" class="sp-w30">本人の希望・ニーズ</th><th colspan="3">福祉サービス・その他社会資源等</th><th rowspan="2" class="sp-w14">備考</th></tr>
+    <tr><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th></tr>
+    ${planRows.join("")}
   </table>
-  <table class="sp-table">
-    <tr><th>市受理日</th><td>　</td></tr>
-  </table>
+  <p class="sp-form-note">※障害福祉サービス（短期入所等）をご利用の場合は「※」のように該当サービスについても併せてご記入をお願いします</p>
+  <table class="sp-table sp-uketori"><tr><th>市受理日</th><td>　</td></tr></table>
+  </div>
   ${d.services.some((s) => s.fromList) ? `<h4>提出前の電話確認（様式には書きません）</h4><ul class="sp-list">${d.services.filter((s) => s.fromList).map((s) => `<li>${spEsc(s.name)}${s.phone ? "（" + spEsc(s.phone) + "）" : ""}：空き／送迎の範囲／1日の人数と過ごし方${s.hasHours ? "" : "／開所時間"}</li>`).join("")}</ul>` : ""}`;
 }
 document.addEventListener("DOMContentLoaded", () => {
