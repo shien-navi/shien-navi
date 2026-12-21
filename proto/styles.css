@@ -947,3 +947,7 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
   .sp-print-area .sp-table th, .sp-print-area .sp-table td { border: 1px solid #000; padding: 6px 8px; text-align: left; }
 }
 .sp-form-title { text-align: center; font-size: 1.15rem; }
+@media print {
+  .sp-print-area .sp-table tr { page-break-inside: avoid; }
+  .sp-print-area .sp-table { page-break-inside: auto; }
+}
