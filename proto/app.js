@@ -2701,21 +2701,26 @@ function spRenderServiceList() {
     spDraft.services.splice(Number(b.dataset.i), 1); spSave(); spRenderServiceList();
   }));
 }
+const SP_REL_OPTIONS = ["父", "母", "祖父", "祖母", "兄", "姉", "弟", "妹", "配偶者", "子", "本人", "親族", "その他"];
 const SP_BASIC_FIELDS = [
   { key: "name", label: "氏名（児童氏名）" },
   { key: "guardian", label: "保護者氏名（児童の場合）" },
-  { key: "guardianRel", label: "保護者の続柄" },
+  { key: "guardianRel", label: "保護者の続柄", options: SP_REL_OPTIONS },
   { key: "author", label: "セルフプラン作成者" },
-  { key: "authorRel", label: "作成者の続柄" },
+  { key: "authorRel", label: "作成者の続柄", options: SP_REL_OPTIONS },
   { key: "address", label: "住所" },
   { key: "phoneFax", label: "電話・FAX" },
   { key: "birth", label: "生年月日" },
-  { key: "sex", label: "性別" },
+  { key: "sex", label: "性別", options: ["男", "女"] },
   { key: "handbook", label: "手帳の状況" },
   { key: "disease", label: "障害又は疾患名" },
-  { key: "kubun", label: "障害支援区分・障害程度区分" },
-  { key: "careKubun", label: "介護保険の区分" }
+  { key: "kubun", label: "障害支援区分・障害程度区分", options: ["区分1", "区分2", "区分3", "区分4", "区分5", "区分6", "非該当"] },
+  { key: "careKubun", label: "介護保険の区分", options: ["要支援1", "要支援2", "要介護1", "要介護2", "要介護3", "要介護4", "要介護5", "非該当"] }
 ];
+function spSelectHtml(cls, dataAttrs, options, cur) {
+  const all = cur && !options.includes(cur) ? [cur, ...options] : options;
+  return `<select class="${cls}" ${dataAttrs}><option value=""></option>${all.map((o) => `<option value="${spEsc(o)}" ${o === cur ? "selected" : ""}>${spEsc(o)}</option>`).join("")}</select>`;
+}
 const SP_BASIC_AREAS = [
   { key: "medical", label: "医療の状況（疾病名、医療機関名、電話番号、主治医、通院頻度・服薬状況等）" },
   { key: "family", label: "家族の状況" },
@@ -2728,7 +2733,9 @@ function spRenderBasics() {
     <section class="sp-block">
       <h3>現在の状況（様式の「1．現在の状況」）</h3>
       <p>神戸市の様式の項目どおりに入力します。名前・住所なども、この端末の中だけに保存し、送信はしません。</p>
-      ${SP_BASIC_FIELDS.map((f) => `<label class="sp-label">${f.label}<input type="text" class="sp-input sp-basic" data-k="${f.key}" value="${spEsc(d.basics[f.key])}" /></label>`).join("")}
+      ${SP_BASIC_FIELDS.map((f) => f.options
+        ? `<label class="sp-label">${f.label}${spSelectHtml("sp-input sp-basic", `data-k="${f.key}"`, f.options, d.basics[f.key])}</label>`
+        : `<label class="sp-label">${f.label}<input type="text" class="sp-input sp-basic" data-k="${f.key}" value="${spEsc(d.basics[f.key])}" /></label>`).join("")}
       <h4>利用中のサービス</h4>
       <div id="spCurrentList"></div>
       <button type="button" class="btn-secondary" id="spCurrentAdd">利用中のサービスを追加</button>
@@ -2755,12 +2762,27 @@ function spRenderCurrentList() {
     return `<option value=""></option>` + all.map((o) => `<option value="${spEsc(o)}" ${o === cur ? "selected" : ""}>${spEsc(o)}</option>`).join("");
   };
   box.innerHTML = d.currentServices.map((s, i) => `
-    <div class="sp-svc-row sp-cur-grid">
-      <label class="sp-label">種類<select class="sp-input sp-cur" data-i="${i}" data-k="type">${selOpts(typeOpts, s.type)}</select></label>
-      <label class="sp-label">内容<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
-      <label class="sp-label">支給量<select class="sp-input sp-cur" data-i="${i}" data-k="amount">${selOpts(SP_AMOUNT_PATTERNS, s.amount)}</select></label>
-      <button type="button" class="btn-secondary sp-cur-del" data-i="${i}">外す</button>
+    <div class="sp-svc-row">
+      <div class="sp-cur-grid">
+        <label class="sp-label">種類<select class="sp-input sp-cur" data-i="${i}" data-k="type">${selOpts(typeOpts, s.type)}</select></label>
+        <label class="sp-label">内容<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
+        <label class="sp-label">支給量<select class="sp-input sp-cur" data-i="${i}" data-k="amount">${selOpts(SP_AMOUNT_PATTERNS, s.amount)}</select></label>
+        <button type="button" class="btn-secondary sp-cur-del" data-i="${i}">外す</button>
+      </div>
+      <span class="chip-wrap sp-pick-cur" data-i="${i}">${SP_CONTENT_WORDS.map((t) => `<button type="button" class="filter-chip sp-pick-chip" data-v="${spEsc(t)}">${spEsc(t)}</button>`).join("")}</span>
     </div>`).join("");
+  box.querySelectorAll(".sp-pick-cur").forEach((pick) => {
+    const i = Number(pick.dataset.i);
+    pick.querySelectorAll(".sp-pick-chip").forEach((chip) => chip.addEventListener("click", () => {
+      const v = chip.dataset.v;
+      const cur = spDraft.currentServices[i].content || "";
+      const parts = cur ? cur.split("・") : [];
+      const next = parts.includes(v) ? parts.filter((p) => p !== v).join("・") : [...parts, v].join("・");
+      spDraft.currentServices[i].content = next; spSave();
+      const inp = box.querySelector(`.sp-cur[data-i="${i}"][data-k="content"]`);
+      if (inp) inp.value = next;
+    }));
+  });
   box.querySelectorAll(".sp-cur").forEach((inp) => inp.addEventListener("change", (e) => { spDraft.currentServices[Number(e.target.dataset.i)][e.target.dataset.k] = e.target.value; spSave(); }));
   box.querySelectorAll(".sp-cur-del").forEach((b) => b.addEventListener("click", () => { spDraft.currentServices.splice(Number(b.dataset.i), 1); spSave(); spRenderCurrentList(); }));
 }
