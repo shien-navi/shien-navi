@@ -2920,6 +2920,7 @@ function spDraftHtml(d) {
   <p class="sp-form-note">※障害福祉サービス（短期入所等）をご利用の場合は「※」のように該当サービスについても併せてご記入をお願いします</p>
   <table class="sp-table sp-uketori"><tr><th>市受理日</th><td>　</td></tr></table>
   </div>
+  <p class="sp-form-note">提出には、この計画と一緒に「セルフプラン届出書」（様式第3号）が必要です。「セルフプランを作成します」を選んで、作成者名を書いてください。届出書は区役所の窓口でもらえます。</p>
   ${d.services.some((s) => s.fromList) ? `<h4>提出前の電話確認（様式には書きません）</h4><ul class="sp-list">${d.services.filter((s) => s.fromList).map((s) => `<li>${spEsc(s.name)}${s.phone ? "（" + spEsc(s.phone) + "）" : ""}：空き／送迎の範囲／1日の人数と過ごし方${s.hasHours ? "" : "／開所時間"}</li>`).join("")}</ul>` : ""}`;
 }
 document.addEventListener("DOMContentLoaded", () => {
