@@ -2414,9 +2414,23 @@ const SP_BANK_FIELD = {
   shortGoal: "短期目標"
 };
 const SP_BASICS_DEFAULT = { name: "", guardian: "", guardianRel: "", author: "", authorRel: "", address: "", phoneFax: "", birth: "", sex: "", handbook: "", disease: "", kubun: "", careKubun: "", medical: "", family: "", lifeNow: "" };
+const SP_AMOUNT_PATTERNS = ["週1回", "週2回", "週3回", "週4回", "週5回", "月1回", "月2回", "月4回", "月6回", "月8回", "月10回", "月12回", "月20回", "平日のみ", "土曜のみ"];
+const SP_CONTENT_WORDS = ["個別療育", "集団活動", "学習支援", "運動・遊び", "音楽", "言語支援", "送迎あり", "食事提供", "おやつ", "宿題支援", "創作活動", "外出活動", "生活習慣の練習", "気持ちの切り替えの練習"];
+function spTypeOptions() {
+  return [...new Set((state.facilities || []).map((f) => f.service_type).filter(Boolean))].sort();
+}
+function spNeedOptions() {
+  const d = spLoad();
+  const bank = SP_BANK[d.ageGroup] || {};
+  const out = [];
+  Object.values(bank).forEach((dom) => { (dom["本人の生活に対する意向"] || []).forEach((s) => { if (!out.includes(s)) out.push(s); }); });
+  return out.slice(0, 9);
+}
 let spDraft = null;
 function spLoad() {
-  try { spDraft = JSON.parse(localStorage.getItem(SP_KEY) || "null"); } catch (e) { spDraft = null; }
+  if (!spDraft) {
+    try { spDraft = JSON.parse(localStorage.getItem(SP_KEY) || "null"); } catch (e) { spDraft = null; }
+  }
   if (!spDraft) spDraft = { ageGroup: "", fields: { selfWish: "", familyWish: "", longGoal: "", shortGoal: "" }, basics: {}, services: [], currentServices: [], monitorMonth: "" };
   spDraft.basics = Object.assign({}, SP_BASICS_DEFAULT, spDraft.basics || {});
   if (!Array.isArray(spDraft.services)) spDraft.services = [];
@@ -2597,7 +2611,7 @@ function spRenderServices() {
       </div>
       <div id="spSearchResults"></div>
       <h4>計画に入れる事業所</h4>
-      <p><button type="button" class="btn-secondary" id="spFreeAdd">リストから選ばずに書く（空の行を追加）</button></p>
+      <p><button type="button" class="btn-secondary" id="spFreeAdd">事業所を決めずに、選んで書く（空の行を追加）</button></p>
       <div id="spServiceList"></div>
       <div class="sp-choices">
         <button type="button" class="btn-secondary sp-choice" id="spSvcBack">もどる</button>
@@ -2650,16 +2664,39 @@ function spRenderServiceList() {
       <p class="meta-muted">${s.hasHours ? "開所時間（ナビ収載）：" + spEsc(s.hoursText) : "開所時間はナビに未収載です。支給量は事業所に確認して書いてください。"}</p>
       <p class="meta-muted">電話で確認：空きがあるか／送迎の範囲（自宅・学校が入るか）／1日の人数と過ごし方${s.phone ? "（" + spEsc(s.phone) + "）" : ""}</p>`
       : `<label class="sp-label">事業所名（未定なら空欄でよい）<input type="text" class="sp-input" data-i="${i}" data-k="name" value="${spEsc(s.name)}" /></label>
-      <label class="sp-label">種類<input type="text" class="sp-input" data-i="${i}" data-k="type" value="${spEsc(s.type)}" placeholder="例：放課後等デイサービス" /></label>`}
-      <label class="sp-label">本人の希望・ニーズ<input type="text" class="sp-input" data-i="${i}" data-k="need" value="${spEsc(s.need)}" placeholder="例：放課後を安心して過ごしたい" /></label>
-      <label class="sp-label">内容<input type="text" class="sp-input" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
-      <label class="sp-label">支給量（頻度・時間）<input type="text" class="sp-input" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" placeholder="例：○日／月" /></label>
+      <label class="sp-label">種類（押すと入ります）
+        <span class="chip-wrap sp-pick" data-i="${i}" data-k="type" data-mode="single">${spTypeOptions().map((t) => `<button type="button" class="filter-chip sp-pick-chip" data-v="${spEsc(t)}">${spEsc(t)}</button>`).join("")}</span>
+        <input type="text" class="sp-input" data-i="${i}" data-k="type" value="${spEsc(s.type)}" /></label>`}
+      <label class="sp-label">本人の希望・ニーズ（押すと入ります）
+        <span class="chip-wrap sp-pick" data-i="${i}" data-k="need" data-mode="single">${spNeedOptions().map((t) => `<button type="button" class="filter-chip sp-pick-chip" data-v="${spEsc(t)}">${spEsc(t)}</button>`).join("")}</span>
+        <input type="text" class="sp-input" data-i="${i}" data-k="need" value="${spEsc(s.need)}" /></label>
+      <label class="sp-label">内容（押すと入ります。複数選べます）
+        <span class="chip-wrap sp-pick" data-i="${i}" data-k="content" data-mode="multi">${SP_CONTENT_WORDS.map((t) => `<button type="button" class="filter-chip sp-pick-chip" data-v="${spEsc(t)}">${spEsc(t)}</button>`).join("")}</span>
+        <input type="text" class="sp-input" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
+      <label class="sp-label">支給量（頻度・時間）（押すと入ります）
+        <span class="chip-wrap sp-pick" data-i="${i}" data-k="amount" data-mode="single">${SP_AMOUNT_PATTERNS.map((t) => `<button type="button" class="filter-chip sp-pick-chip" data-v="${spEsc(t)}">${spEsc(t)}</button>`).join("")}</span>
+        <input type="text" class="sp-input" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" /></label>
       <label class="sp-label">備考<input type="text" class="sp-input" data-i="${i}" data-k="note" value="${spEsc(s.note)}" /></label>
       <button type="button" class="btn-secondary sp-svc-del" data-i="${i}">外す</button>
     </div>`).join("");
   box.querySelectorAll(".sp-input").forEach((inp) => inp.addEventListener("change", (e) => {
     spDraft.services[Number(e.target.dataset.i)][e.target.dataset.k] = e.target.value; spSave();
   }));
+  box.querySelectorAll(".sp-pick").forEach((pick) => {
+    const i = Number(pick.dataset.i), k = pick.dataset.k, mode = pick.dataset.mode;
+    pick.querySelectorAll(".sp-pick-chip").forEach((chip) => chip.addEventListener("click", () => {
+      const v = chip.dataset.v;
+      const cur = spDraft.services[i][k] || "";
+      let next;
+      if (mode === "multi") {
+        const parts = cur ? cur.split("・") : [];
+        next = parts.includes(v) ? parts.filter((p) => p !== v).join("・") : [...parts, v].join("・");
+      } else { next = (cur === v) ? "" : v; }
+      spDraft.services[i][k] = next; spSave();
+      const inp = box.querySelector(`.sp-input[data-i="${i}"][data-k="${k}"]`);
+      if (inp) inp.value = next;
+    }));
+  });
   box.querySelectorAll(".sp-svc-del").forEach((b) => b.addEventListener("click", () => {
     spDraft.services.splice(Number(b.dataset.i), 1); spSave(); spRenderServiceList();
   }));
@@ -2712,11 +2749,16 @@ function spRenderCurrentList() {
   if (!box) return;
   const d = spLoad();
   while (d.currentServices.length < 2) d.currentServices.push({ type: "", content: "", amount: "" });
+  const typeOpts = spTypeOptions();
+  const selOpts = (opts, cur) => {
+    const all = cur && !opts.includes(cur) ? [cur, ...opts] : opts;
+    return `<option value=""></option>` + all.map((o) => `<option value="${spEsc(o)}" ${o === cur ? "selected" : ""}>${spEsc(o)}</option>`).join("");
+  };
   box.innerHTML = d.currentServices.map((s, i) => `
     <div class="sp-svc-row sp-cur-grid">
-      <label class="sp-label">種類<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="type" value="${spEsc(s.type)}" /></label>
+      <label class="sp-label">種類<select class="sp-input sp-cur" data-i="${i}" data-k="type">${selOpts(typeOpts, s.type)}</select></label>
       <label class="sp-label">内容<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
-      <label class="sp-label">支給量<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" /></label>
+      <label class="sp-label">支給量<select class="sp-input sp-cur" data-i="${i}" data-k="amount">${selOpts(SP_AMOUNT_PATTERNS, s.amount)}</select></label>
       <button type="button" class="btn-secondary sp-cur-del" data-i="${i}">外す</button>
     </div>`).join("");
   box.querySelectorAll(".sp-cur").forEach((inp) => inp.addEventListener("change", (e) => { spDraft.currentServices[Number(e.target.dataset.i)][e.target.dataset.k] = e.target.value; spSave(); }));
