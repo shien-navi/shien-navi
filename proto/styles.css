@@ -976,5 +976,5 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 .sp-form .sp-table { table-layout: fixed; width: 100%; }
 .sp-form .sp-table td { overflow-wrap: anywhere; }
 .sp-form .sp-join { margin-top: -1px; }
-.sp-form table.sp-uketori { width: 27%; margin-left: auto; }
+.sp-form table.sp-uketori { width: 21%; margin-left: auto; }
 .sp-form table.sp-uketori th { width: 40%; }
