@@ -170,6 +170,14 @@
           </div>
           <p id="segmentNote" class="meta-muted"></p>
         </div>
+        <div class="selfplan-entry">
+          <h2>計画づくり・セルフプラン</h2>
+          <p class="panel-desc">サービスを使うための計画（サービス等利用計画）は、相談支援の専門員に作ってもらう方法（計画相談）と、自分や家族で作る方法（セルフプラン）があります。まず、計画相談のことを知ってから選べます。</p>
+          <div class="start-actions">
+            <button type="button" id="openSelfPlanBtn" class="btn-primary">計画づくりをはじめる</button>
+          </div>
+          <p id="selfPlanNote" class="meta-muted"></p>
+        </div>
         <h2>まず、探したいエリアを選んでください</h2>
         <p class="panel-desc">選んだ区の事業所と、全域対象の窓口・機関が表示されます。左の条件（スマホでは下のボタン）で、さらに絞り込むこともできます。</p>
         <div class="start-actions">
@@ -331,6 +339,21 @@
         </section>
       </div>    </div>
   </div>
+
+  <!-- セルフプラン（計画づくり）モーダル -->
+  <div id="selfPlanModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="selfPlanTitle">
+    <div class="modal-sheet selfplan-sheet">
+      <div class="modal-head">
+        <div>
+          <p class="modal-label">計画づくり</p>
+          <h2 id="selfPlanTitle">計画相談とセルフプラン</h2>
+        </div>
+        <button type="button" id="closeSelfPlanBtn" class="icon-btn" aria-label="閉じる">✕</button>
+      </div>
+      <div id="selfPlanBody" class="selfplan-body"></div>
+    </div>
+  </div>
+  <div id="spPrintArea" class="sp-print-area"></div>
 
   <!-- 詳細モーダル -->
   <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
