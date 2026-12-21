@@ -992,3 +992,17 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 .sp-form .sp-combined tr { height: 3.2em; }
 .sp-form .sp-combined tr.sp-family-row { height: 4.4em; }
 .sp-form .sp-plan tr.sp-plan-row { height: 4.6em; }
+
+/* 様式：タイトル中央・1枚目に家族の状況まで・全体2枚（等間隔は維持） */
+.sp-form { font-size: 0.88rem; }
+.sp-form-head { position: relative; display: block; }
+.sp-form-head .sp-form-title { text-align: center; margin: 2px 0 6px; }
+.sp-form-date { position: absolute; right: 0; top: 0; margin: 0; }
+.sp-form .sp-sec { margin: 9px 0 4px; }
+.sp-form .sp-table td { padding: 3px 6px; }
+.sp-form .sp-combined tr { height: 2.9em; }
+.sp-form .sp-combined tr.sp-family-row { height: 4em; }
+.sp-form .sp-sec2 tr { height: 2.5em; }
+.sp-form .sp-plan tr.sp-plan-row { height: 4.2em; }
+.sp-form-note { margin: 4px 0; }
+@media print { @page { margin: 12mm; } }
