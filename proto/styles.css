@@ -985,3 +985,10 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 .sp-form .sp-combined tr { height: 2.6em; }
 .sp-form .sp-sec2 tr { height: 2.7em; }
 .sp-form .sp-plan tr.sp-plan-row { height: 4em; }
+
+/* 様式：頭の欄の間を詰める・行の高さの追加調整 */
+.sp-form .sp-head, .sp-form .sp-join { margin-top: 0; margin-bottom: 0; }
+.sp-form .sp-join { margin-top: -1px; }
+.sp-form .sp-combined tr { height: 3.2em; }
+.sp-form .sp-combined tr.sp-family-row { height: 4.4em; }
+.sp-form .sp-plan tr.sp-plan-row { height: 4.6em; }
