@@ -951,3 +951,5 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
   .sp-print-area .sp-table tr { page-break-inside: avoid; }
   .sp-print-area .sp-table { page-break-inside: auto; }
 }
+.sp-cur-grid { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 8px; align-items: end; }
+@media (max-width: 640px) { .sp-cur-grid { grid-template-columns: 1fr; } }
