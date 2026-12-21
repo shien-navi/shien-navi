@@ -915,3 +915,34 @@ body.segment-self .btn-primary, body.segment-self .btn-secondary { font-size:1.1
 body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 
 .segment-self-btn { font-size:1.2em; padding:16px 22px; flex:1 1 100%; }
+
+/* セルフプラン（計画づくり） */
+.selfplan-entry { border-top: 1px solid var(--hatch-widget-border, #ddd); padding-top: 12px; margin-top: 12px; }
+.selfplan-sheet { max-width: 720px; }
+.selfplan-body { padding: 4px 2px 12px; }
+.sp-block { margin-bottom: 16px; }
+.sp-list { padding-left: 1.2em; }
+.sp-list li { margin-bottom: 6px; }
+.sp-choices { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.sp-choice { text-align: left; padding: 12px; font-size: 1rem; }
+.sp-label { display: block; margin: 10px 0; font-weight: 600; }
+.sp-text { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; font: inherit; }
+.sp-input, .sp-search, .sp-select { width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; font: inherit; }
+.sp-select { width: auto; }
+.sp-examples { border: 1px solid #ccc; border-radius: 8px; padding: 10px; margin: 10px 0; }
+.sp-ex-label { font-weight: 700; margin: 8px 0 4px; }
+.sp-ex-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px dashed #ddd; }
+.sp-ex-row:last-child { border-bottom: none; }
+.sp-search-row { display: flex; gap: 8px; align-items: end; }
+.sp-search-row .sp-search { flex: 1; }
+.sp-svc-row { border: 1px solid #ccc; border-radius: 8px; padding: 10px; margin: 8px 0; }
+.sp-table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; }
+.sp-table th, .sp-table td { border: 1px solid #999; padding: 6px 8px; text-align: left; vertical-align: top; }
+.sp-table th { background: #f2f2f2; white-space: nowrap; }
+.sp-print-area { display: none; }
+@media print {
+  body.sp-printing > *:not(.sp-print-area) { display: none !important; }
+  body.sp-printing .sp-print-area { display: block; }
+  .sp-print-area .sp-table { border-collapse: collapse; width: 100%; }
+  .sp-print-area .sp-table th, .sp-print-area .sp-table td { border: 1px solid #000; padding: 6px 8px; text-align: left; }
+}
