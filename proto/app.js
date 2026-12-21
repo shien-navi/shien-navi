@@ -2895,33 +2895,33 @@ function spDraftHtml(d) {
   <p class="sp-form-code">（計画様式4）</p>
   <div class="sp-form-head"><h4 class="sp-form-title">セルフプラン</h4><p class="sp-form-date">作成日　${spFormDate(b.createdDate)}</p></div>
   <table class="sp-table">
-    <colgroup><col style="width:9%"><col style="width:20%"><col style="width:11%"><col style="width:16%"><col style="width:5%"><col style="width:11%"><col style="width:20%"><col style="width:8%"></colgroup>
+    <colgroup><col style="width:9.5%"><col style="width:23.7%"><col style="width:9.5%"><col style="width:16.9%"><col style="width:7.2%"><col style="width:9.4%"><col style="width:16.6%"><col style="width:7.2%"></colgroup>
     <tr><th>氏名（児童氏名）</th><td>${spEsc(b.name)}</td><th>保護者氏名（児童の場合）</th><td>${spEsc(b.guardian)}</td><th class="sp-rel">続柄<br>${spEsc(b.guardianRel)}</th><th>セルフプラン作成者</th><td>${spEsc(b.author)}</td><th class="sp-rel">続柄<br>${spEsc(b.authorRel)}</th></tr>
   </table>
   <table class="sp-table sp-join">
-    <colgroup><col style="width:9%"><col style="width:63%"><col style="width:9%"><col style="width:19%"></colgroup>
+    <colgroup><col style="width:9.5%"><col style="width:57.3%"><col style="width:9.4%"><col style="width:23.8%"></colgroup>
     <tr><th>住所</th><td>${spEsc(b.address)}</td><th>電話番号</th><td>${spEsc(b.phone)}</td></tr>
   </table>
   <table class="sp-table sp-join">
-    <colgroup><col style="width:9%"><col style="width:31%"><col style="width:7%"><col style="width:25%"><col style="width:9%"><col style="width:19%"></colgroup>
+    <colgroup><col style="width:9.5%"><col style="width:23.7%"><col style="width:9.5%"><col style="width:24.1%"><col style="width:9.4%"><col style="width:23.8%"></colgroup>
     <tr><th>生年月日</th><td>${spEsc(b.birth)}</td><th>性別</th><td>${spPickMark("男", b.sex)}　${spPickMark("女", b.sex)}</td><th>FAX番号</th><td>${spEsc(b.fax)}</td></tr>
   </table>
   <h4 class="sp-sec">1．現在の状況</h4>
   <table class="sp-table">
-    <colgroup><col style="width:13%"><col style="width:87%"></colgroup>
+    <colgroup><col style="width:12.5%"><col style="width:87.5%"></colgroup>
     <tr><th>手帳の状況</th><td>${hbTypes.map((t) => `${hbHit === t ? "■" : "□"} ${t}`).join("　　")}${hbExtra}</td></tr>
     <tr><th>障害又は疾患名</th><td>${br(b.disease)}</td></tr>
     <tr><th>障害支援区分</th><td>（区分）　${kubunOpts}　　（認定有効期間）　${spEsc(b.kubunPeriod || "")}</td></tr>
     <tr><th>介護保険区分</th><td>${careLine}</td></tr>
   </table>
   <table class="sp-table">
-    <colgroup><col style="width:11%"><col style="width:14%"><col style="width:21%"><col style="width:13%"><col style="width:9%"><col style="width:13%"><col style="width:19%"></colgroup>
+    <colgroup><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.1%"><col style="width:8.6%"><col style="width:29.3%"></colgroup>
     ${combined}
     <tr><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の生活状況等</th><td>${br(b.lifeNow)}</td></tr>
   </table>
   <h4 class="sp-sec">2．今後の計画</h4>
   <table class="sp-table">
-    <colgroup><col style="width:14%"><col style="width:14%"><col style="width:72%"></colgroup>
+    <colgroup><col style="width:4%"><col style="width:7.3%"><col style="width:88.7%"></colgroup>
     <tr><th colspan="2">本人の生活に対する意向</th><td>${br(d.fields.selfWish)}</td></tr>
     <tr><th colspan="2">家族等の生活に対する意向</th><td>${br(d.fields.familyWish)}</td></tr>
     <tr><th rowspan="3">具体的な目標</th><td colspan="2">　</td></tr>
@@ -2929,7 +2929,7 @@ function spDraftHtml(d) {
     <tr><th>短期目標</th><td>${br(d.fields.shortGoal)}</td></tr>
   </table>
   <table class="sp-table">
-    <colgroup><col style="width:5%"><col style="width:31%"><col style="width:17%"><col style="width:19%"><col style="width:14%"><col style="width:14%"></colgroup>
+    <colgroup><col style="width:4%"><col style="width:34.8%"><col style="width:16.5%"><col style="width:16.4%"><col style="width:13.3%"><col style="width:15%"></colgroup>
     <tr><th rowspan="2">優先順位</th><th rowspan="2">本人の希望・ニーズ</th><th colspan="3">福祉サービス・その他社会資源等</th><th rowspan="2">備考</th></tr>
     <tr><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th></tr>
     ${planRows.join("")}
