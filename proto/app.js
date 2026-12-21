@@ -2576,12 +2576,18 @@ function spRenderExamples(domain) {
 function spRenderServices() {
   const body = document.getElementById("selfPlanBody");
   const d = spLoad();
+  const wards = [...new Set((state.facilities || []).map((f) => f.ward).filter(Boolean))].sort();
+  const types = [...new Set((state.facilities || []).map((f) => f.service_type).filter(Boolean))].sort();
   body.innerHTML = `
     <section class="sp-block">
       <h3>使いたいサービス</h3>
-      <p>計画に入れたい事業所を、このナビの収載から探して追加できます。支給量（頻度・時間）は、決まっている範囲で書いてください。</p>
+      <p>計画に入れたい事業所を、このナビの収載から探して追加できます。名前が分からなくても、区とサービスの種類で絞れます。支給量（頻度・時間）は、決まっている範囲で書いてください。</p>
       <div class="sp-search-row">
-        <input id="spSearchInput" type="search" class="sp-search" placeholder="事業所名で探す" />
+        <select id="spWardSelect" class="sp-select" aria-label="区"><option value="">区（すべて）</option>${wards.map((w) => `<option value="${spEsc(w)}">${spEsc(w)}</option>`).join("")}</select>
+        <select id="spTypeSelect" class="sp-select" aria-label="サービスの種類"><option value="">種類（すべて）</option>${types.map((t) => `<option value="${spEsc(t)}">${spEsc(t)}</option>`).join("")}</select>
+      </div>
+      <div class="sp-search-row">
+        <input id="spSearchInput" type="search" class="sp-search" placeholder="事業所名（分かる場合）" />
         <button type="button" class="btn-secondary" id="spSearchBtn">探す</button>
       </div>
       <div id="spSearchResults"></div>
@@ -2599,18 +2605,27 @@ function spRenderServices() {
 }
 function spDoSearch() {
   const q = (document.getElementById("spSearchInput").value || "").trim();
+  const ward = document.getElementById("spWardSelect").value;
+  const type = document.getElementById("spTypeSelect").value;
   const box = document.getElementById("spSearchResults");
-  if (!q) { box.innerHTML = ""; return; }
-  const hits = (state.facilities || []).filter((f) => (f.name || "").includes(q)).slice(0, 10);
-  if (!hits.length) { box.innerHTML = `<p class="meta-muted">見つかりませんでした。名前の一部でも探せます。</p>`; return; }
-  box.innerHTML = hits.map((f) => `<div class="sp-ex-row"><span>${spEsc(f.name)}（${spEsc(f.service_type || "")}・${spEsc(f.ward || "")}）</span><button type="button" class="btn-secondary sp-hit-add" data-id="${spEsc(f.resource_id)}">追加</button></div>`).join("");
-  box.querySelectorAll(".sp-hit-add").forEach((b) => b.addEventListener("click", () => {
-    const f = (state.facilities || []).find((x) => x.resource_id === b.dataset.id);
+  if (!q && !ward && !type) { box.innerHTML = `<p class="meta-muted">区か種類を選ぶか、名前を入れてください。</p>`; return; }
+  const all = (state.facilities || []).filter((f) =>
+    (!q || (f.name || "").includes(q)) && (!ward || f.ward === ward) && (!type || f.service_type === type));
+  const hits = all.slice(0, 50);
+  if (!hits.length) { box.innerHTML = `<p class="meta-muted">見つかりませんでした。条件をゆるめてみてください。</p>`; return; }
+  box.innerHTML = `<p class="meta-muted">${all.length}件${all.length > hits.length ? "のうち先頭" + hits.length + "件" : ""}。開所時間と内容は、追加するときに詳細を取り込んで表示します。</p>` +
+    hits.map((f) => `<div class="sp-ex-row"><span>${spEsc(f.name)}（${spEsc(f.service_type || "")}・${spEsc(f.ward || "")}${f.capacity ? "・定員" + spEsc(f.capacity) : ""}）</span><button type="button" class="btn-secondary sp-hit-add" data-id="${spEsc(f.resource_id)}">追加</button></div>`).join("");
+  box.querySelectorAll(".sp-hit-add").forEach((b) => b.addEventListener("click", async () => {
+    let f = (state.facilities || []).find((x) => x.resource_id === b.dataset.id);
     if (!f) return;
+    // 索引レコードには開所時間が無い。詳細を取り込んでから拾う
+    // （取り込まないと「未収載」と誤表示する。2026-12-21シミュレーションで判明）。
+    if (typeof ensureDetailFor_ === "function") f = await ensureDetailFor_(f);
     const featureTags = (f.tags || []).filter((t) => t !== f.service_type);
-    const hours = f.hours || null;
-    const hoursText = hours ? (hours.weekday || hours.text || "") : "";
-    spDraft.services.push({ name: f.name, type: f.service_type || "", content: featureTags.join("・"), amount: "", hoursText: hoursText, hasHours: !!hoursText });
+    const h = f.hours || {};
+    const hoursText = [["平日", h.weekday], ["土曜", h.saturday], ["日曜", h.sunday], ["祝日", h.holiday]]
+      .filter(([, v]) => v).map(([k, v]) => k + " " + v).join("／") || h.text || "";
+    spDraft.services.push({ name: f.name, type: f.service_type || "", content: featureTags.join("・"), amount: "", hoursText: hoursText, hasHours: !!hoursText, phone: f.phone || "", capacity: f.capacity || "" });
     spSave(); spRenderServiceList();
   }));
 }
@@ -2621,8 +2636,9 @@ function spRenderServiceList() {
   if (!d.services.length) { box.innerHTML = `<p class="meta-muted">まだ追加されていません。</p>`; return; }
   box.innerHTML = d.services.map((s, i) => `
     <div class="sp-svc-row">
-      <p><strong>${spEsc(s.name)}</strong>（${spEsc(s.type)}）</p>
+      <p><strong>${spEsc(s.name)}</strong>（${spEsc(s.type)}）${s.capacity ? "・定員" + spEsc(s.capacity) : ""}</p>
       <p class="meta-muted">${s.hasHours ? "開所時間（ナビ収載）：" + spEsc(s.hoursText) : "開所時間はナビに未収載です。支給量は事業所に確認して書いてください。"}</p>
+      <p class="meta-muted">電話で確認：空きがあるか／送迎の範囲（自宅・学校が入るか）／1日の人数と過ごし方${s.phone ? "（" + spEsc(s.phone) + "）" : ""}</p>
       <label class="sp-label">内容<input type="text" class="sp-input" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
       <label class="sp-label">支給量（頻度・時間）<input type="text" class="sp-input" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" placeholder="例：○日／月" /></label>
       <button type="button" class="btn-secondary sp-svc-del" data-i="${i}">外す</button>
@@ -2675,7 +2691,8 @@ function spDraftHtml(d) {
     <tr><th>優先順位</th><th>本人の希望・ニーズ（事業所）</th><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th></tr>
     ${rows || `<tr><td colspan="5">（まだ追加されていません）</td></tr>`}
   </table>
-  <p class="meta-muted">「1．現在の状況」（手帳の状況、障害又は疾患名、区分、利用中のサービス、医療の状況、家族の状況）は、神戸市の様式に直接書いてください。</p>`;
+  <p class="meta-muted">「1．現在の状況」（手帳の状況、障害又は疾患名、区分、利用中のサービス、医療の状況、家族の状況）は、神戸市の様式に直接書いてください。</p>
+  ${d.services.length ? `<h4>提出前の電話確認（様式には書きません）</h4><ul class="sp-list">${d.services.map((s) => `<li>${spEsc(s.name)}${s.phone ? "（" + spEsc(s.phone) + "）" : ""}：空き／送迎の範囲／1日の人数と過ごし方${s.hasHours ? "" : "／開所時間"}</li>`).join("")}</ul>` : ""}`;
 }
 document.addEventListener("DOMContentLoaded", () => {
   const openBtn = document.getElementById("openSelfPlanBtn");
