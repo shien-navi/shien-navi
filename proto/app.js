@@ -2866,10 +2866,10 @@ function spDraftHtml(d) {
     careLine = "（区分）　" + spPickMark("非該当", "非該当");
   }
   const curFilled = (d.currentServices || []).filter((s) => s.type || s.content || s.amount);
-  const medRows = [["症病名", b.medDisease], ["医療機関名", b.medOrg], ["医療機関電話番号", b.medPhone], ["主治医", b.medDoctor], ["通院頻度・服薬状況等", b.medFreq]];
+  const medRows = [["症病名", b.medDisease], ["医療機関名", b.medOrg], ["医療機関<br>電話番号", b.medPhone], ["主治医", b.medDoctor], ["通院頻度・<br>服薬状況等", b.medFreq]];
   const dataRows = Math.max(curFilled.length, medRows.length - 1, 1);
   const span = dataRows + 1;
-  let combined = `<tr><th rowspan="${span}" class="sp-vlabel">利用中のサービス</th><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th><th rowspan="${span}" class="sp-vlabel">医療の状況</th><th>${medRows[0][0]}</th><td>${br(medRows[0][1])}</td></tr>`;
+  let combined = `<tr><th rowspan="${span}" class="sp-vlabel">利用中のサービス</th><th>種類</th><th>内容</th><th>支給量<br>（頻度・時間）</th><th rowspan="${span}" class="sp-vlabel">医療の状況</th><th>${medRows[0][0]}</th><td>${br(medRows[0][1])}</td></tr>`;
   for (let i = 0; i < dataRows; i++) {
     const s = curFilled[i] || { type: "", content: "", amount: "" };
     combined += `<tr><td>${spEsc(s.type)}</td><td>${spEsc(s.content)}</td><td>${spEsc(s.amount)}</td>`;
@@ -2896,7 +2896,7 @@ function spDraftHtml(d) {
   <div class="sp-form-head"><h4 class="sp-form-title">セルフプラン</h4><p class="sp-form-date">作成日　${spFormDate(b.createdDate)}</p></div>
   <table class="sp-table">
     <colgroup><col style="width:9.5%"><col style="width:23.7%"><col style="width:9.5%"><col style="width:16.9%"><col style="width:7.2%"><col style="width:9.4%"><col style="width:16.6%"><col style="width:7.2%"></colgroup>
-    <tr><th>氏名（児童氏名）</th><td>${spEsc(b.name)}</td><th>保護者氏名（児童の場合）</th><td>${spEsc(b.guardian)}</td><th class="sp-rel">続柄<br>${spEsc(b.guardianRel)}</th><th>セルフプラン作成者</th><td>${spEsc(b.author)}</td><th class="sp-rel">続柄<br>${spEsc(b.authorRel)}</th></tr>
+    <tr><th>氏名<br>（児童氏名）</th><td>${spEsc(b.name)}</td><th>保護者氏名<br>（児童の場合）</th><td>${spEsc(b.guardian)}</td><th class="sp-rel">続柄<br>${spEsc(b.guardianRel)}</th><th>セルフプラン<br>作成者</th><td>${spEsc(b.author)}</td><th class="sp-rel">続柄<br>${spEsc(b.authorRel)}</th></tr>
   </table>
   <table class="sp-table sp-join">
     <colgroup><col style="width:9.5%"><col style="width:57.3%"><col style="width:9.4%"><col style="width:23.8%"></colgroup>
@@ -2917,21 +2917,21 @@ function spDraftHtml(d) {
   <table class="sp-table">
     <colgroup><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.1%"><col style="width:8.6%"><col style="width:29.3%"></colgroup>
     ${combined}
-    <tr><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の生活状況等</th><td>${br(b.lifeNow)}</td></tr>
+    <tr><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の<br>生活状況等</th><td>${br(b.lifeNow)}</td></tr>
   </table>
   <h4 class="sp-sec">2．今後の計画</h4>
   <table class="sp-table">
     <colgroup><col style="width:4%"><col style="width:7.3%"><col style="width:88.7%"></colgroup>
-    <tr><th colspan="2">本人の生活に対する意向</th><td>${br(d.fields.selfWish)}</td></tr>
-    <tr><th colspan="2">家族等の生活に対する意向</th><td>${br(d.fields.familyWish)}</td></tr>
+    <tr><th colspan="2">本人の生活に<br>対する意向</th><td>${br(d.fields.selfWish)}</td></tr>
+    <tr><th colspan="2">家族等の生活に<br>対する意向</th><td>${br(d.fields.familyWish)}</td></tr>
     <tr><th rowspan="3">具体的な目標</th><td colspan="2">　</td></tr>
     <tr><th>長期目標</th><td>${br(d.fields.longGoal)}</td></tr>
     <tr><th>短期目標</th><td>${br(d.fields.shortGoal)}</td></tr>
   </table>
   <table class="sp-table">
     <colgroup><col style="width:4%"><col style="width:34.8%"><col style="width:16.5%"><col style="width:16.4%"><col style="width:13.3%"><col style="width:15%"></colgroup>
-    <tr><th rowspan="2">優先順位</th><th rowspan="2">本人の希望・ニーズ</th><th colspan="3">福祉サービス・その他社会資源等</th><th rowspan="2">備考</th></tr>
-    <tr><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th></tr>
+    <tr><th rowspan="2">優先<br>順位</th><th rowspan="2">本人の希望・ニーズ</th><th colspan="3">福祉サービス・その他社会資源等</th><th rowspan="2">備考</th></tr>
+    <tr><th>種類</th><th>内容</th><th>支給量<br>（頻度・時間）</th></tr>
     ${planRows.join("")}
   </table>
   <p class="sp-form-note">※障害福祉サービス（短期入所等）をご利用の場合は「※」のように該当サービスについても併せてご記入をお願いします</p>
