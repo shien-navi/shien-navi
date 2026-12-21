@@ -2885,9 +2885,9 @@ function spDraftHtml(d) {
       const noteParts = [];
       if (s.name) noteParts.push("事業所：" + s.name);
       if (s.note) noteParts.push(s.note);
-      planRows.push(`<tr><th>${i + 1}</th><td>${br(s.need)}</td><td>${spEsc(s.type)}</td><td>${br(s.content)}</td><td>${spEsc(s.amount)}</td><td>${br(noteParts.join("\n"))}</td></tr>`);
+      planRows.push(`<tr class="sp-plan-row"><th>${i + 1}</th><td>${br(s.need)}</td><td>${spEsc(s.type)}</td><td>${br(s.content)}</td><td>${spEsc(s.amount)}</td><td>${br(noteParts.join("\n"))}</td></tr>`);
     } else {
-      planRows.push(`<tr><th>${i + 1}</th><td></td><td></td><td></td><td></td><td></td></tr>`);
+      planRows.push(`<tr class="sp-plan-row"><th>${i + 1}</th><td></td><td></td><td></td><td></td><td></td></tr>`);
     }
   }
   return `
@@ -2895,7 +2895,7 @@ function spDraftHtml(d) {
   <p class="sp-form-code">（計画様式4）</p>
   <div class="sp-form-head"><h4 class="sp-form-title">セルフプラン</h4><p class="sp-form-date">作成日　${spFormDate(b.createdDate)}</p></div>
   <table class="sp-table">
-    <colgroup><col style="width:9.5%"><col style="width:23.7%"><col style="width:9.5%"><col style="width:16.9%"><col style="width:7.2%"><col style="width:9.4%"><col style="width:16.6%"><col style="width:7.2%"></colgroup>
+    <colgroup><col style="width:9.5%"><col style="width:21.2%"><col style="width:12.5%"><col style="width:15.9%"><col style="width:7.2%"><col style="width:9.4%"><col style="width:17.1%"><col style="width:7.2%"></colgroup>
     <tr><th>氏名<br>（児童氏名）</th><td>${spEsc(b.name)}</td><th>保護者氏名<br>（児童の場合）</th><td>${spEsc(b.guardian)}</td><th class="sp-rel">続柄<br>${spEsc(b.guardianRel)}</th><th>セルフプラン<br>作成者</th><td>${spEsc(b.author)}</td><th class="sp-rel">続柄<br>${spEsc(b.authorRel)}</th></tr>
   </table>
   <table class="sp-table sp-join">
@@ -2914,21 +2914,21 @@ function spDraftHtml(d) {
     <tr><th>障害支援区分</th><td>（区分）　${kubunOpts}　　（認定有効期間）　${spEsc(b.kubunPeriod || "")}</td></tr>
     <tr><th>介護保険区分</th><td>${careLine}</td></tr>
   </table>
-  <table class="sp-table">
-    <colgroup><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.1%"><col style="width:8.6%"><col style="width:29.3%"></colgroup>
+  <table class="sp-table sp-combined">
+    <colgroup><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.1%"><col style="width:10.6%"><col style="width:27.3%"></colgroup>
     ${combined}
     <tr><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の<br>生活状況等</th><td>${br(b.lifeNow)}</td></tr>
   </table>
   <h4 class="sp-sec">2．今後の計画</h4>
-  <table class="sp-table">
+  <table class="sp-table sp-sec2">
     <colgroup><col style="width:4%"><col style="width:7.3%"><col style="width:88.7%"></colgroup>
     <tr><th colspan="2">本人の生活に<br>対する意向</th><td>${br(d.fields.selfWish)}</td></tr>
     <tr><th colspan="2">家族等の生活に<br>対する意向</th><td>${br(d.fields.familyWish)}</td></tr>
-    <tr><th rowspan="3">具体的な目標</th><td colspan="2">　</td></tr>
-    <tr><th>長期目標</th><td>${br(d.fields.longGoal)}</td></tr>
-    <tr><th>短期目標</th><td>${br(d.fields.shortGoal)}</td></tr>
+    <tr><th colspan="2">具体的な目標</th><td>　</td></tr>
+    <tr><td class="sp-goal-blank"></td><th>長期目標</th><td>${br(d.fields.longGoal)}</td></tr>
+    <tr><td class="sp-goal-blank"></td><th>短期目標</th><td>${br(d.fields.shortGoal)}</td></tr>
   </table>
-  <table class="sp-table">
+  <table class="sp-table sp-plan">
     <colgroup><col style="width:4%"><col style="width:34.8%"><col style="width:16.5%"><col style="width:16.4%"><col style="width:13.3%"><col style="width:15%"></colgroup>
     <tr><th rowspan="2">優先<br>順位</th><th rowspan="2">本人の希望・ニーズ</th><th colspan="3">福祉サービス・その他社会資源等</th><th rowspan="2">備考</th></tr>
     <tr><th>種類</th><th>内容</th><th>支給量<br>（頻度・時間）</th></tr>
