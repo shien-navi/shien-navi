@@ -2894,7 +2894,7 @@ function spDraftHtml(d) {
   <div class="sp-form">
   <p class="sp-form-code">（計画様式4）</p>
   <div class="sp-form-head"><h4 class="sp-form-title">セルフプラン</h4><p class="sp-form-date">作成日　${spFormDate(b.createdDate)}</p></div>
-  <table class="sp-table">
+  <table class="sp-table sp-head">
     <colgroup><col style="width:9.5%"><col style="width:21.2%"><col style="width:12.5%"><col style="width:15.9%"><col style="width:7.2%"><col style="width:9.4%"><col style="width:17.1%"><col style="width:7.2%"></colgroup>
     <tr><th>氏名<br>（児童氏名）</th><td>${spEsc(b.name)}</td><th>保護者氏名<br>（児童の場合）</th><td>${spEsc(b.guardian)}</td><th class="sp-rel">続柄<br>${spEsc(b.guardianRel)}</th><th>セルフプラン<br>作成者</th><td>${spEsc(b.author)}</td><th class="sp-rel">続柄<br>${spEsc(b.authorRel)}</th></tr>
   </table>
@@ -2917,7 +2917,7 @@ function spDraftHtml(d) {
   <table class="sp-table sp-combined">
     <colgroup><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.5%"><col style="width:12.1%"><col style="width:10.6%"><col style="width:27.3%"></colgroup>
     ${combined}
-    <tr><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の<br>生活状況等</th><td>${br(b.lifeNow)}</td></tr>
+    <tr class="sp-family-row"><th>家族の状況</th><td colspan="3">${br(b.family)}</td><th colspan="2">現在の<br>生活状況等</th><td>${br(b.lifeNow)}</td></tr>
   </table>
   <h4 class="sp-sec">2．今後の計画</h4>
   <table class="sp-table sp-sec2">
