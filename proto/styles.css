@@ -971,3 +971,10 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 @media print {
   .sp-print-area .sp-form .sp-table th { background: transparent !important; }
 }
+
+/* 様式の横幅の微調整 */
+.sp-form .sp-table { table-layout: fixed; width: 100%; }
+.sp-form .sp-table td { overflow-wrap: anywhere; }
+.sp-form .sp-join { margin-top: -1px; }
+.sp-form table.sp-uketori { width: 27%; margin-left: auto; }
+.sp-form table.sp-uketori th { width: 40%; }
