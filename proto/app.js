@@ -2393,3 +2393,296 @@ init().catch((err) => {
       }
     });
   }
+
+// ===== セルフプラン（計画づくり）モジュール（2026-12-21） =====
+// 設計の順序（外部調査 2026-12-21）：作成支援の前に「計画相談の説明 → 希望か仕方なしかの
+// 切り分け → 計画相談へのつなぎ直し」を第一機能にする。国の成果目標は
+// 「令和11年度末までに望まないセルフプランをゼロ」。
+// 下書きと見直し時期は端末内（localStorage）だけに保存し、外部へ送らない。
+const SP_BANK = {"preschool": {"コミュニケーション": {"本人の生活に対する意向": ["おうちの人や先生に自分の気持ちを伝えながら生活したい。", "お友達とお話をしながら楽しく遊んで生活したい。"], "家族等の生活に対する意向": ["自分の気持ちや考えを言葉で伝えられるようになってほしい。", "周囲の人とのやり取りを楽しめるようになってほしい。"], "長期目標": ["自分の気持ちを言葉で伝えられるようになる。"], "短期目標": ["簡単な言葉で自分の要求を伝えられるようになる。"]}, "集団生活": {"本人の生活に対する意向": ["お友達と一緒に遊んだり活動したりしながら生活したい。", "保育所や幼稚園で楽しく過ごしたい。"], "家族等の生活に対する意向": ["集団活動に安心して参加できるようになってほしい。", "お友達と関わりながら過ごせるようになってほしい。"], "長期目標": ["集団活動に参加できるようになる。"], "短期目標": ["順番を待てるようになる。"]}, "身辺自立・生活習慣": {"本人の生活に対する意向": ["自分でできることを増やしながら生活したい。", "身の回りのことを自分でできるようになりたい。"], "家族等の生活に対する意向": ["身の回りのことを自分で行えるようになってほしい。", "基本的な生活習慣を身につけられるようになってほしい。"], "長期目標": ["身の回りのことを自分でできるようになる。"], "短期目標": ["着替えを自分でできるようになる。"]}, "行動面・情緒面": {"本人の生活に対する意向": ["落ち着いて生活したい。", "楽しい気持ちで生活したい。"], "家族等の生活に対する意向": ["気持ちを落ち着けて過ごせるようになってほしい。", "気持ちの切り替えができるようになってほしい。"], "長期目標": ["気持ちをコントロールできるようになる。"], "短期目標": ["気持ちを切り替えられるようになる。"]}, "遊び・社会性": {"本人の生活に対する意向": ["お友達と仲良く遊びながら生活したい。", "いろいろな遊びを楽しみながら生活したい。"], "家族等の生活に対する意向": ["お友達と一緒に遊べるようになってほしい。", "人との関わりを楽しめるようになってほしい。"], "長期目標": ["お友達と一緒に遊べるようになる。"], "短期目標": ["お友達にあいさつできるようになる。"]}, "就学準備": {"本人の生活に対する意向": ["学校で楽しく生活したい。", "先生やお友達と一緒に過ごしたい。"], "家族等の生活に対する意向": ["安心して就学できるようになってほしい。", "学校生活に必要な力を身につけられるようになってほしい。"], "長期目標": ["学校生活に適応できるようになる。"], "短期目標": ["話を聞いて行動できるようになる。"]}}, "school": {"コミュニケーション": {"本人の生活に対する意向": ["お友達や先生と楽しく話しながら生活したい。", "自分の気持ちをうまく伝えながら生活したい。", "学校で困ったことを自分で伝えられるようになりたい。"], "家族等の生活に対する意向": ["自分の気持ちや考えを相手に伝えられるようになってほしい。", "相手の話を理解してやり取りができるようになってほしい。", "学校生活で必要なコミュニケーションがとれるようになってほしい。"], "長期目標": ["自分の気持ちや考えを適切に伝えられるようになる。"], "短期目標": ["困ったことを自分で伝えられるようになる。"]}, "集団生活・対人関係": {"本人の生活に対する意向": ["お友達と仲良く生活したい。", "学校行事や活動に参加しながら生活したい。", "みんなと一緒に楽しく過ごしたい。"], "家族等の生活に対する意向": ["お友達と良好な関係を築けるようになってほしい。", "集団のルールを守って活動できるようになってほしい。", "学校生活を安心して送れるようになってほしい。"], "長期目標": ["集団の中で適切に行動できるようになる。"], "短期目標": ["ルールを守って活動できるようになる。"]}, "学習": {"本人の生活に対する意向": ["勉強を頑張りながら生活したい。", "学校の授業に参加できるようになりたい。", "できることを増やしたい。"], "家族等の生活に対する意向": ["学校の授業に落ち着いて参加できるようになってほしい。", "自信をもって学習に取り組めるようになってほしい。", "学習習慣を身につけられるようになってほしい。"], "長期目標": ["学習に意欲的に取り組めるようになる。"], "短期目標": ["授業に集中して参加できるようになる。"]}, "身辺自立・生活習慣": {"本人の生活に対する意向": ["自分でできることを増やしながら生活したい。", "身の回りのことを自分でしたい。", "規則正しく生活したい。"], "家族等の生活に対する意向": ["身の回りのことを自分で行えるようになってほしい。", "自立した生活に向けて力をつけてほしい。", "生活習慣を整えられるようになってほしい。"], "長期目標": ["身の回りのことを自分でできるようになる。"], "短期目標": ["持ち物の準備や片付けができるようになる。"]}, "行動面・情緒面": {"本人の生活に対する意向": ["落ち着いて学校生活を送りたい。", "楽しい気持ちで毎日過ごしたい。", "イライラしたときも上手に過ごしたい。"], "家族等の生活に対する意向": ["気持ちをコントロールできるようになってほしい。", "困ったときに適切に対応できるようになってほしい。", "安定した気持ちで生活できるようになってほしい。"], "長期目標": ["気持ちをコントロールできるようになる。"], "短期目標": ["気持ちを切り替えられるようになる。"]}, "将来・自立": {"本人の生活に対する意向": ["自分でできることを増やしながら生活したい。", "将来は自信をもって生活したい。", "いろいろなことに挑戦したい。"], "家族等の生活に対する意向": ["将来に向けて自立する力を身につけてほしい。", "社会の中で安心して生活できるようになってほしい。", "自分らしく生活できるようになってほしい。"], "長期目標": ["自立した生活ができるようになる。"], "短期目標": ["自分でできることを増やせるようになる。"]}}};
+const SP_KEY = "shien_navi_selfplan_v1";
+const SP_FIELDS = [
+  { key: "selfWish", label: "本人の生活に対する意向" },
+  { key: "familyWish", label: "家族等の生活に対する意向" },
+  { key: "longGoal", label: "長期目標（おおむね1年後）" },
+  { key: "shortGoal", label: "短期目標（おおむね3か月から半年）" }
+];
+const SP_BANK_FIELD = {
+  selfWish: "本人の生活に対する意向",
+  familyWish: "家族等の生活に対する意向",
+  longGoal: "長期目標",
+  shortGoal: "短期目標"
+};
+let spDraft = null;
+function spLoad() {
+  try { spDraft = JSON.parse(localStorage.getItem(SP_KEY) || "null"); } catch (e) { spDraft = null; }
+  if (!spDraft) spDraft = { ageGroup: "", fields: { selfWish: "", familyWish: "", longGoal: "", shortGoal: "" }, basics: { handbook: "", kubun: "", using: "", medical: "", family: "" }, services: [], monitorMonth: "" };
+  return spDraft;
+}
+function spSave() { try { localStorage.setItem(SP_KEY, JSON.stringify(spDraft)); } catch (e) {} spRefreshNote(); }
+function spEsc(s) { return (typeof escapeHtml === "function") ? escapeHtml(s == null ? "" : String(s)) : String(s == null ? "" : s).replace(/[&<>"]/g, ""); }
+function spRefreshNote() {
+  const el = document.getElementById("selfPlanNote");
+  if (!el) return;
+  const d = spLoad();
+  const parts = [];
+  if (d.fields && (d.fields.selfWish || d.fields.longGoal || d.services.length)) parts.push("下書きを保存しています（この端末の中だけ）。");
+  if (d.monitorMonth) parts.push("見直しの目安：受給者証の更新は" + d.monitorMonth + "月です。近づいたら計画を見直しましょう。");
+  el.textContent = parts.join(" ");
+}
+function openSelfPlan() {
+  spLoad();
+  document.getElementById("selfPlanModal").classList.remove("hidden");
+  spRenderTop();
+}
+function closeSelfPlan() { document.getElementById("selfPlanModal").classList.add("hidden"); }
+function spGoSoudanSearch() {
+  closeSelfPlan();
+  state.selectedWards.clear();
+  state.selectedServices.clear();
+  state.selectedServices.add("計画相談支援");
+  state.selectedServices.add("障害児相談支援");
+  state.keyword = "";
+  const ki = document.getElementById("keywordInput"); if (ki) ki.value = "";
+  state.started = true;
+  buildFilterChips();
+  render();
+  const v = document.getElementById("cardsView"); if (v) v.scrollIntoView({ behavior: "smooth" });
+}
+function spRenderTop() {
+  const body = document.getElementById("selfPlanBody");
+  const d = spLoad();
+  body.innerHTML = `
+    <section class="sp-block">
+      <h3>計画相談支援とは</h3>
+      <p>障害福祉サービスや障害児のサービスを使うには、サービス等利用計画が要ります。作り方は2つあります。</p>
+      <ul class="sp-list">
+        <li><strong>計画相談</strong>：相談支援事業所の専門員（相談支援専門員）が、本人・家族の話を聞いて計画を作ります。費用はかかりません。困ったときの相談相手にもなります。</li>
+        <li><strong>セルフプラン</strong>：本人や家族が自分で計画を作ります。自分で決めたい人に向いています。</li>
+      </ul>
+      <p>セルフプランで始めても、あとから計画相談に切り替えることができます。まず、どちらが合うか選んでください。</p>
+    </section>
+    <div class="sp-choices">
+      <button type="button" class="btn-primary sp-choice" id="spGoSoudan">計画相談を使いたい（相談支援事業所を探す）</button>
+      <button type="button" class="btn-secondary sp-choice" id="spGoBuild">自分で作りたい（セルフプランの下書きを作る）</button>
+      <button type="button" class="btn-secondary sp-choice" id="spGoWindow">相談できる窓口を知りたい</button>
+    </div>
+    <section class="sp-block">
+      <h3>見直しの目安</h3>
+      <p>計画は、受給者証の更新のときに見直します。使っている事業所の個別支援計画は、6か月ごとの見直しがあります。</p>
+      <label class="sp-label">受給者証の更新月
+        <select id="spMonitorMonth" class="sp-select">
+          <option value="">選ばない</option>
+          ${Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}" ${String(d.monitorMonth) === String(i + 1) ? "selected" : ""}>${i + 1}月</option>`).join("")}
+        </select>
+      </label>
+      <p class="meta-muted">更新月はこの端末の中だけに保存します。</p>
+    </section>`;
+  document.getElementById("spGoSoudan").addEventListener("click", spGoSoudanSearch);
+  document.getElementById("spGoBuild").addEventListener("click", spRenderBuild);
+  document.getElementById("spGoWindow").addEventListener("click", spRenderWindows);
+  document.getElementById("spMonitorMonth").addEventListener("change", (e) => { spDraft.monitorMonth = e.target.value; spSave(); });
+}
+function spRenderWindows() {
+  const body = document.getElementById("selfPlanBody");
+  body.innerHTML = `
+    <section class="sp-block">
+      <h3>相談できる窓口</h3>
+      <p>セルフプランの人でも、相談はできます。困ったときは、ひとりで抱えずに相談してください。</p>
+      <ul class="sp-list">
+        <li><strong>障害者相談支援センター</strong>：神戸市の各区にある相談の窓口です。計画のことも相談できます。</li>
+        <li><strong>区役所の障害福祉の窓口</strong>：受給者証や手続きの相談ができます。</li>
+        <li><strong>相談支援事業所</strong>：計画相談への切り替えも相談できます。</li>
+      </ul>
+      <div class="sp-choices">
+        <button type="button" class="btn-primary sp-choice" id="spWinSoudan">相談支援事業所を探す</button>
+        <button type="button" class="btn-secondary sp-choice" id="spWinBack">もどる</button>
+      </div>
+      <p class="meta-muted">窓口の電話番号は、このナビの「相談・支援計画作成」と「公的機関・窓口」のカードに載っています。</p>
+    </section>`;
+  document.getElementById("spWinSoudan").addEventListener("click", spGoSoudanSearch);
+  document.getElementById("spWinBack").addEventListener("click", spRenderTop);
+}
+function spRenderBuild() {
+  const body = document.getElementById("selfPlanBody");
+  const d = spLoad();
+  const groups = [["preschool", "未就学（就学前）"], ["school", "就学中（小・中・高）"], ["adult", "18歳以上"]];
+  body.innerHTML = `
+    <section class="sp-block">
+      <h3>セルフプランの下書き</h3>
+      <p>神戸市の様式（計画様式4）の「2．今後の計画」に沿って作ります。文の例から選んで入れることも、自分で書くこともできます。下書きはこの端末の中だけに保存します。</p>
+      <div class="sp-choices">
+        ${groups.map(([k, label]) => `<button type="button" class="btn-secondary sp-choice sp-age" data-age="${k}">${label}</button>`).join("")}
+      </div>
+      <div id="spBuildMain"></div>
+      <div class="sp-choices">
+        <button type="button" class="btn-secondary sp-choice" id="spBuildBack">もどる</button>
+      </div>
+    </section>`;
+  document.getElementById("spBuildBack").addEventListener("click", spRenderTop);
+  body.querySelectorAll(".sp-age").forEach((b) => b.addEventListener("click", () => { spDraft.ageGroup = b.dataset.age; spSave(); spRenderBuildMain(); }));
+  if (d.ageGroup) spRenderBuildMain();
+}
+function spRenderBuildMain() {
+  const main = document.getElementById("spBuildMain");
+  if (!main) return;
+  const d = spLoad();
+  const bank = SP_BANK[d.ageGroup] || null;
+  let html = "";
+  if (bank) {
+    html += `<p class="meta-muted">分野を押すと、文の例が出ます。例は「入れる」を押すと下の欄に入ります。あとから直せます。</p><div class="chip-wrap">`;
+    Object.keys(bank).forEach((dom) => { html += `<button type="button" class="filter-chip sp-domain" data-domain="${spEsc(dom)}">${spEsc(dom)}</button>`; });
+    html += `</div><div id="spExamples"></div>`;
+  } else {
+    html += `<p class="meta-muted">18歳以上の文の例は、まだ用意できていません。神戸市の記入例を見ながら、下の欄に書いてください。</p>`;
+  }
+  SP_FIELDS.forEach((f) => {
+    html += `<label class="sp-label">${f.label}<textarea id="spField_${f.key}" class="sp-text" rows="3">${spEsc(d.fields[f.key] || "")}</textarea></label>`;
+  });
+  html += `<div class="sp-choices"><button type="button" class="btn-primary sp-choice" id="spToServices">次へ（使いたいサービス）</button></div>`;
+  main.innerHTML = html;
+  SP_FIELDS.forEach((f) => {
+    document.getElementById("spField_" + f.key).addEventListener("change", (e) => { spDraft.fields[f.key] = e.target.value; spSave(); });
+  });
+  if (bank) {
+    main.querySelectorAll(".sp-domain").forEach((b) => b.addEventListener("click", () => spRenderExamples(b.dataset.domain)));
+  }
+  document.getElementById("spToServices").addEventListener("click", spRenderServices);
+}
+function spRenderExamples(domain) {
+  const box = document.getElementById("spExamples");
+  if (!box) return;
+  const d = spLoad();
+  const bank = SP_BANK[d.ageGroup] || {};
+  const entry = bank[domain] || {};
+  let html = `<div class="sp-examples"><h4>${spEsc(domain)}</h4>`;
+  SP_FIELDS.forEach((f) => {
+    const sentences = entry[SP_BANK_FIELD[f.key]] || [];
+    if (!sentences.length) return;
+    html += `<p class="sp-ex-label">${f.label}</p>`;
+    sentences.forEach((s) => {
+      html += `<div class="sp-ex-row"><span>${spEsc(s)}</span><button type="button" class="btn-secondary sp-ex-add" data-field="${f.key}" data-text="${spEsc(s)}">入れる</button></div>`;
+    });
+  });
+  html += `</div>`;
+  box.innerHTML = html;
+  box.querySelectorAll(".sp-ex-add").forEach((b) => b.addEventListener("click", () => {
+    const ta = document.getElementById("spField_" + b.dataset.field);
+    if (!ta) return;
+    ta.value = ta.value ? ta.value + "\n" + b.dataset.text : b.dataset.text;
+    spDraft.fields[b.dataset.field] = ta.value; spSave();
+  }));
+}
+function spRenderServices() {
+  const body = document.getElementById("selfPlanBody");
+  const d = spLoad();
+  body.innerHTML = `
+    <section class="sp-block">
+      <h3>使いたいサービス</h3>
+      <p>計画に入れたい事業所を、このナビの収載から探して追加できます。支給量（頻度・時間）は、決まっている範囲で書いてください。</p>
+      <div class="sp-search-row">
+        <input id="spSearchInput" type="search" class="sp-search" placeholder="事業所名で探す" />
+        <button type="button" class="btn-secondary" id="spSearchBtn">探す</button>
+      </div>
+      <div id="spSearchResults"></div>
+      <h4>計画に入れる事業所</h4>
+      <div id="spServiceList"></div>
+      <div class="sp-choices">
+        <button type="button" class="btn-secondary sp-choice" id="spSvcBack">もどる</button>
+        <button type="button" class="btn-primary sp-choice" id="spToDraft">下書きを見る</button>
+      </div>
+    </section>`;
+  document.getElementById("spSvcBack").addEventListener("click", spRenderBuild);
+  document.getElementById("spToDraft").addEventListener("click", spRenderDraft);
+  document.getElementById("spSearchBtn").addEventListener("click", spDoSearch);
+  spRenderServiceList();
+}
+function spDoSearch() {
+  const q = (document.getElementById("spSearchInput").value || "").trim();
+  const box = document.getElementById("spSearchResults");
+  if (!q) { box.innerHTML = ""; return; }
+  const hits = (state.facilities || []).filter((f) => (f.name || "").includes(q)).slice(0, 10);
+  if (!hits.length) { box.innerHTML = `<p class="meta-muted">見つかりませんでした。名前の一部でも探せます。</p>`; return; }
+  box.innerHTML = hits.map((f) => `<div class="sp-ex-row"><span>${spEsc(f.name)}（${spEsc(f.service_type || "")}・${spEsc(f.ward || "")}）</span><button type="button" class="btn-secondary sp-hit-add" data-id="${spEsc(f.resource_id)}">追加</button></div>`).join("");
+  box.querySelectorAll(".sp-hit-add").forEach((b) => b.addEventListener("click", () => {
+    const f = (state.facilities || []).find((x) => x.resource_id === b.dataset.id);
+    if (!f) return;
+    const featureTags = (f.tags || []).filter((t) => t !== f.service_type);
+    const hours = f.hours || null;
+    const hoursText = hours ? (hours.weekday || hours.text || "") : "";
+    spDraft.services.push({ name: f.name, type: f.service_type || "", content: featureTags.join("・"), amount: "", hoursText: hoursText, hasHours: !!hoursText });
+    spSave(); spRenderServiceList();
+  }));
+}
+function spRenderServiceList() {
+  const box = document.getElementById("spServiceList");
+  if (!box) return;
+  const d = spLoad();
+  if (!d.services.length) { box.innerHTML = `<p class="meta-muted">まだ追加されていません。</p>`; return; }
+  box.innerHTML = d.services.map((s, i) => `
+    <div class="sp-svc-row">
+      <p><strong>${spEsc(s.name)}</strong>（${spEsc(s.type)}）</p>
+      <p class="meta-muted">${s.hasHours ? "開所時間（ナビ収載）：" + spEsc(s.hoursText) : "開所時間はナビに未収載です。支給量は事業所に確認して書いてください。"}</p>
+      <label class="sp-label">内容<input type="text" class="sp-input" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
+      <label class="sp-label">支給量（頻度・時間）<input type="text" class="sp-input" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" placeholder="例：○日／月" /></label>
+      <button type="button" class="btn-secondary sp-svc-del" data-i="${i}">外す</button>
+    </div>`).join("");
+  box.querySelectorAll(".sp-input").forEach((inp) => inp.addEventListener("change", (e) => {
+    spDraft.services[Number(e.target.dataset.i)][e.target.dataset.k] = e.target.value; spSave();
+  }));
+  box.querySelectorAll(".sp-svc-del").forEach((b) => b.addEventListener("click", () => {
+    spDraft.services.splice(Number(b.dataset.i), 1); spSave(); spRenderServiceList();
+  }));
+}
+function spRenderDraft() {
+  const body = document.getElementById("selfPlanBody");
+  const d = spLoad();
+  body.innerHTML = `
+    <section class="sp-block">
+      <h3>下書き（神戸市の様式に沿った形）</h3>
+      <div class="sp-draft" id="spDraftView">${spDraftHtml(d)}</div>
+      <div class="sp-choices">
+        <button type="button" class="btn-secondary sp-choice" id="spDraftBack">もどる</button>
+        <button type="button" class="btn-secondary sp-choice" id="spCopy">テキストでコピー</button>
+        <button type="button" class="btn-primary sp-choice" id="spPrint">印刷する</button>
+      </div>
+      <p class="meta-muted">提出には神戸市の様式を使ってください。<a href="https://www.city.kobe.lg.jp/a95295/kenko/handicap/sougoushienhou/keikakusoudansien.html" target="_blank" rel="noopener">神戸市「計画相談支援」のページ（様式例・記入例）</a>。この下書きは端末の中だけにあり、送信はされません。</p>
+    </section>`;
+  document.getElementById("spDraftBack").addEventListener("click", spRenderServices);
+  document.getElementById("spCopy").addEventListener("click", () => {
+    const text = document.getElementById("spDraftView").innerText;
+    if (navigator.clipboard) navigator.clipboard.writeText(text);
+  });
+  document.getElementById("spPrint").addEventListener("click", () => {
+    const area = document.getElementById("spPrintArea");
+    area.innerHTML = `<h2>セルフプラン（下書き）</h2>` + spDraftHtml(d);
+    document.body.classList.add("sp-printing");
+    window.print();
+    setTimeout(() => document.body.classList.remove("sp-printing"), 500);
+  });
+}
+function spDraftHtml(d) {
+  const rows = d.services.map((s, i) => `<tr><th>${i + 1}</th><td>${spEsc(s.name)}</td><td>${spEsc(s.type)}</td><td>${spEsc(s.content)}</td><td>${spEsc(s.amount)}</td></tr>`).join("");
+  return `
+  <h4>2．今後の計画</h4>
+  <table class="sp-table">
+    <tr><th>本人の生活に対する意向</th><td>${spEsc(d.fields.selfWish).replace(/\n/g, "<br>")}</td></tr>
+    <tr><th>家族等の生活に対する意向</th><td>${spEsc(d.fields.familyWish).replace(/\n/g, "<br>")}</td></tr>
+    <tr><th>長期目標</th><td>${spEsc(d.fields.longGoal).replace(/\n/g, "<br>")}</td></tr>
+    <tr><th>短期目標</th><td>${spEsc(d.fields.shortGoal).replace(/\n/g, "<br>")}</td></tr>
+  </table>
+  <table class="sp-table">
+    <tr><th>優先順位</th><th>本人の希望・ニーズ（事業所）</th><th>種類</th><th>内容</th><th>支給量（頻度・時間）</th></tr>
+    ${rows || `<tr><td colspan="5">（まだ追加されていません）</td></tr>`}
+  </table>
+  <p class="meta-muted">「1．現在の状況」（手帳の状況、障害又は疾患名、区分、利用中のサービス、医療の状況、家族の状況）は、神戸市の様式に直接書いてください。</p>`;
+}
+document.addEventListener("DOMContentLoaded", () => {
+  const openBtn = document.getElementById("openSelfPlanBtn");
+  if (openBtn) openBtn.addEventListener("click", openSelfPlan);
+  const closeBtn = document.getElementById("closeSelfPlanBtn");
+  if (closeBtn) closeBtn.addEventListener("click", closeSelfPlan);
+  const modal = document.getElementById("selfPlanModal");
+  if (modal) modal.addEventListener("click", (e) => { if (e.target === modal) closeSelfPlan(); });
+  spRefreshNote();
+});
