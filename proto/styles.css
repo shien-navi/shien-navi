@@ -953,3 +953,21 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 }
 .sp-cur-grid { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 8px; align-items: end; }
 @media (max-width: 640px) { .sp-cur-grid { grid-template-columns: 1fr; } }
+
+/* セルフプラン様式（計画様式4）の配置 */
+.sp-form { font-size: 0.92rem; }
+.sp-form-code { text-align: right; margin: 0; }
+.sp-form-head { display: flex; align-items: baseline; justify-content: space-between; }
+.sp-form-head .sp-form-title { flex: 1; text-align: center; }
+.sp-form-date { white-space: nowrap; }
+.sp-form .sp-table th { background: transparent; font-weight: 600; text-align: center; }
+.sp-form .sp-table td { text-align: left; }
+.sp-form .sp-sec { margin: 14px 0 6px; }
+.sp-picked { border: 1.5px solid currentColor; border-radius: 50%; padding: 0 5px; }
+.sp-rel { min-width: 3.2em; }
+.sp-w6 { width: 6%; } .sp-w14 { width: 14%; } .sp-w16 { width: 16%; } .sp-w20 { width: 20%; } .sp-w30 { width: 30%; }
+.sp-form-note { font-size: 0.82rem; }
+.sp-uketori { width: 30%; margin-left: auto; }
+@media print {
+  .sp-print-area .sp-form .sp-table th { background: transparent !important; }
+}
