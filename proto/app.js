@@ -2597,6 +2597,7 @@ function spRenderServices() {
       </div>
       <div id="spSearchResults"></div>
       <h4>計画に入れる事業所</h4>
+      <p><button type="button" class="btn-secondary" id="spFreeAdd">リストから選ばずに書く（空の行を追加）</button></p>
       <div id="spServiceList"></div>
       <div class="sp-choices">
         <button type="button" class="btn-secondary sp-choice" id="spSvcBack">もどる</button>
@@ -2606,6 +2607,10 @@ function spRenderServices() {
   document.getElementById("spSvcBack").addEventListener("click", spRenderBuild);
   document.getElementById("spToDraft").addEventListener("click", spRenderBasics);
   document.getElementById("spSearchBtn").addEventListener("click", spDoSearch);
+  document.getElementById("spFreeAdd").addEventListener("click", () => {
+    spDraft.services.push({ name: "", type: "", content: "", amount: "", need: "", note: "", hoursText: "", hasHours: false, phone: "", capacity: "", fromList: false });
+    spSave(); spRenderServiceList();
+  });
   spRenderServiceList();
 }
 function spDoSearch() {
@@ -2630,7 +2635,7 @@ function spDoSearch() {
     const h = f.hours || {};
     const hoursText = [["平日", h.weekday], ["土曜", h.saturday], ["日曜", h.sunday], ["祝日", h.holiday]]
       .filter(([, v]) => v).map(([k, v]) => k + " " + v).join("／") || h.text || "";
-    spDraft.services.push({ name: f.name, type: f.service_type || "", content: featureTags.join("・"), amount: "", need: "", note: "", hoursText: hoursText, hasHours: !!hoursText, phone: f.phone || "", capacity: f.capacity || "" });
+    spDraft.services.push({ name: f.name, type: f.service_type || "", content: featureTags.join("・"), amount: "", need: "", note: "", hoursText: hoursText, hasHours: !!hoursText, phone: f.phone || "", capacity: f.capacity || "", fromList: true });
     spSave(); spRenderServiceList();
   }));
 }
@@ -2641,9 +2646,11 @@ function spRenderServiceList() {
   if (!d.services.length) { box.innerHTML = `<p class="meta-muted">まだ追加されていません。</p>`; return; }
   box.innerHTML = d.services.map((s, i) => `
     <div class="sp-svc-row">
-      <p><strong>${spEsc(s.name)}</strong>（${spEsc(s.type)}）${s.capacity ? "・定員" + spEsc(s.capacity) : ""}</p>
+      ${s.fromList ? `<p><strong>${spEsc(s.name)}</strong>（${spEsc(s.type)}）${s.capacity ? "・定員" + spEsc(s.capacity) : ""}</p>
       <p class="meta-muted">${s.hasHours ? "開所時間（ナビ収載）：" + spEsc(s.hoursText) : "開所時間はナビに未収載です。支給量は事業所に確認して書いてください。"}</p>
-      <p class="meta-muted">電話で確認：空きがあるか／送迎の範囲（自宅・学校が入るか）／1日の人数と過ごし方${s.phone ? "（" + spEsc(s.phone) + "）" : ""}</p>
+      <p class="meta-muted">電話で確認：空きがあるか／送迎の範囲（自宅・学校が入るか）／1日の人数と過ごし方${s.phone ? "（" + spEsc(s.phone) + "）" : ""}</p>`
+      : `<label class="sp-label">事業所名（未定なら空欄でよい）<input type="text" class="sp-input" data-i="${i}" data-k="name" value="${spEsc(s.name)}" /></label>
+      <label class="sp-label">種類<input type="text" class="sp-input" data-i="${i}" data-k="type" value="${spEsc(s.type)}" placeholder="例：放課後等デイサービス" /></label>`}
       <label class="sp-label">本人の希望・ニーズ<input type="text" class="sp-input" data-i="${i}" data-k="need" value="${spEsc(s.need)}" placeholder="例：放課後を安心して過ごしたい" /></label>
       <label class="sp-label">内容<input type="text" class="sp-input" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
       <label class="sp-label">支給量（頻度・時間）<input type="text" class="sp-input" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" placeholder="例：○日／月" /></label>
@@ -2704,9 +2711,9 @@ function spRenderCurrentList() {
   const box = document.getElementById("spCurrentList");
   if (!box) return;
   const d = spLoad();
-  if (!d.currentServices.length) { box.innerHTML = `<p class="meta-muted">利用中のサービスがなければ、そのままで進めます。</p>`; return; }
+  while (d.currentServices.length < 2) d.currentServices.push({ type: "", content: "", amount: "" });
   box.innerHTML = d.currentServices.map((s, i) => `
-    <div class="sp-svc-row">
+    <div class="sp-svc-row sp-cur-grid">
       <label class="sp-label">種類<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="type" value="${spEsc(s.type)}" /></label>
       <label class="sp-label">内容<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="content" value="${spEsc(s.content)}" /></label>
       <label class="sp-label">支給量<input type="text" class="sp-input sp-cur" data-i="${i}" data-k="amount" value="${spEsc(s.amount)}" /></label>
@@ -2745,7 +2752,10 @@ function spRenderDraft() {
 function spDraftHtml(d) {
   const b = d.basics || {};
   const br = (s) => spEsc(s || "").replace(/\n/g, "<br>");
-  const curRows = (d.currentServices || []).map((s) => `<tr><td>${spEsc(s.type)}</td><td>${spEsc(s.content)}</td><td>${spEsc(s.amount)}</td></tr>`).join("");
+  const curFilled = (d.currentServices || []).filter((s) => s.type || s.content || s.amount);
+  const curRows = curFilled.length
+    ? curFilled.map((s) => `<tr><td>${spEsc(s.type)}</td><td>${spEsc(s.content)}</td><td>${spEsc(s.amount)}</td></tr>`).join("")
+    : `<tr><td>　</td><td>　</td><td>　</td></tr><tr><td>　</td><td>　</td><td>　</td></tr>`;
   const planRows = d.services.map((s, i) => `<tr><th>${i + 1}</th><td>${br(s.need)}</td><td>${spEsc(s.name)}<br>種類：${spEsc(s.type)}<br>内容：${spEsc(s.content)}<br>支給量：${spEsc(s.amount)}</td><td>${br(s.note)}</td></tr>`).join("");
   return `
   <h4 class="sp-form-title">セルフプラン（サービス等利用計画）</h4>
@@ -2764,7 +2774,7 @@ function spDraftHtml(d) {
   <table class="sp-table">
     <tr><th colspan="3">利用中のサービス</th></tr>
     <tr><th>種類</th><th>内容</th><th>支給量</th></tr>
-    ${curRows || `<tr><td colspan="3">（利用中のサービスはありません）</td></tr>`}
+    ${curRows}
   </table>
   <table class="sp-table">
     <tr><th>医療の状況</th><td>${br(b.medical)}</td></tr>
@@ -2785,7 +2795,7 @@ function spDraftHtml(d) {
   <table class="sp-table">
     <tr><th>市受理日</th><td>　</td></tr>
   </table>
-  ${d.services.length ? `<h4>提出前の電話確認（様式には書きません）</h4><ul class="sp-list">${d.services.map((s) => `<li>${spEsc(s.name)}${s.phone ? "（" + spEsc(s.phone) + "）" : ""}：空き／送迎の範囲／1日の人数と過ごし方${s.hasHours ? "" : "／開所時間"}</li>`).join("")}</ul>` : ""}`;
+  ${d.services.some((s) => s.fromList) ? `<h4>提出前の電話確認（様式には書きません）</h4><ul class="sp-list">${d.services.filter((s) => s.fromList).map((s) => `<li>${spEsc(s.name)}${s.phone ? "（" + spEsc(s.phone) + "）" : ""}：空き／送迎の範囲／1日の人数と過ごし方${s.hasHours ? "" : "／開所時間"}</li>`).join("")}</ul>` : ""}`;
 }
 document.addEventListener("DOMContentLoaded", () => {
   const openBtn = document.getElementById("openSelfPlanBtn");
