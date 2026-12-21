@@ -2820,6 +2820,12 @@ function spRenderDraft() {
         <button type="button" class="btn-primary sp-choice" id="spPrint">印刷する</button>
       </div>
       <p class="meta-muted">市の様式の形で印刷できます。提出前に、区役所の窓口で様式が最新のものか確認してください。<a href="https://www.city.kobe.lg.jp/a95295/kenko/handicap/sougoushienhou/keikakusoudansien.html" target="_blank" rel="noopener">神戸市「計画相談支援」のページ（様式例・記入例）</a>。この下書きは端末の中だけにあり、送信はされません。</p>
+      <h4>提出のしかた</h4>
+      <ol class="sp-list">
+        <li>この下書きを印刷します。</li>
+        <li>「障害児相談支援事業者依頼（変更）届出書／セルフプラン届出書」（様式第3号）に、「セルフプランを作成します」へのチェックと、作成者名を書きます。届出書は区役所の窓口でもらえます。記入のときは受給者証を用意してください。</li>
+        <li>下書きと届出書を一緒に、お住まいの区の区役所（保健福祉課の障害担当）へ出します。</li>
+      </ol>
     </section>`;
   document.getElementById("spDraftBack").addEventListener("click", spRenderBasics);
   document.getElementById("spCopy").addEventListener("click", () => {
