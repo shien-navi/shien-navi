@@ -978,3 +978,10 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 .sp-form .sp-join { margin-top: -1px; }
 .sp-form table.sp-uketori { width: 21%; margin-left: auto; }
 .sp-form table.sp-uketori th { width: 40%; }
+
+/* 様式：上下中央寄せ・行の等間隔・見出しの収まり */
+.sp-form .sp-table th, .sp-form .sp-table td { vertical-align: middle; }
+.sp-form .sp-table th { font-size: 0.88em; padding: 4px 2px; }
+.sp-form .sp-combined tr { height: 2.6em; }
+.sp-form .sp-sec2 tr { height: 2.7em; }
+.sp-form .sp-plan tr.sp-plan-row { height: 4em; }
