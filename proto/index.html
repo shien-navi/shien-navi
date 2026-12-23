@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261224a" />
+  <link rel="stylesheet" href="styles.css?v=20261224c" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -134,6 +134,7 @@
       <button type="button" class="tab-btn active" data-tab="list">事業所一覧</button>
       <button type="button" class="tab-btn" data-tab="favorites">お気に入り (<span id="favCount">0</span>)</button>
       <button type="button" class="tab-btn" data-tab="mymap">マイマップKML取込 (<span id="customCount">0</span>)</button>
+      <button type="button" class="tab-btn" id="openPlacesBtn">自宅・学校を登録</button>
     </nav>
   </header>
 
@@ -215,6 +216,7 @@
             <p class="panel-desc">区ごと・種類ごとの掲載件数と、資源の薄い領域（空白）を確認できます。</p>
             <div class="start-actions">
               <button type="button" class="btn-secondary" data-open-stats="1">集計を見る</button>
+              <button type="button" class="btn-secondary" id="exportSearchLogBtn">この端末の検索ログを書き出す</button>
             </div>
           </div>
         </div>
@@ -251,6 +253,10 @@
       <div id="activeCategoryBar" class="active-category-bar hidden">
         <span id="activeCategoryText"></span>
         <button type="button" id="clearCategoryBtn" class="btn-secondary">絞り込みを解除</button>
+      </div>
+      <div id="careLinkBar" class="active-category-bar hidden">
+        <span>介護サービスの詳しい情報と検索は、神戸市の公式情報サイトでも探せます。</span>
+        <a class="btn-secondary" href="https://www.heartpage.jp/kobe" target="_blank" rel="noopener noreferrer">ハートページナビ 神戸市版</a>
       </div>
 
       <!-- 一覧 / お気に入りビュー -->
@@ -462,6 +468,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261224a"></script>
+  <script src="app.js?v=20261224c"></script>
 </body>
 </html>
