@@ -199,6 +199,19 @@ const TROUBLE_HINTS = [
     { stage: "S2", services: ["地域移行支援"] },
     { stage: "S3", services: ["訪問看護"] }
   ] },
+  // 療育（種別名に「療育」の語は無いため、推定で段階順に出す）
+  { words: ["療育"], targets: [
+    { stage: "S1", names: ["療育センター", "こども家庭センター"] },
+    { stage: "S2", services: ["障害児相談支援"] },
+    { stage: "S3", services: ["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "居宅訪問型児童発達支援", "医療型障害児入所支援", "障害児入所支援"] }
+  ] },
+  // 精神（精神障害の相談先・訪問看護・地域の場。対象を「対象」欄や紹介文に
+  // 明記した事業所は、索引の対象キーワード（kw）経由で検索語でも当たる）
+  { words: ["精神"], targets: [
+    { stage: "S1", names: ["障害福祉担当", "保健担当"] },
+    { stage: "S2", services: ["計画相談支援"] },
+    { stage: "S3", services: ["訪問看護", "介護予防訪問看護", "地域活動支援センター"] }
+  ] },
   // 行動障がい（事例3・4）
   { words: ["行動障がい", "問題行動"], targets: [
     { stage: "S1", names: ["障害福祉担当", "こども家庭センター"] },
@@ -557,6 +570,7 @@ function indexItemToFacility_(it) {
   }
   if (it.cap !== undefined && it.cap !== null && it.cap !== "") f.capacity = it.cap;
   if (it.coverage) f.coverage = it.coverage;
+  if (it.kw) f.search_kw = it.kw;
   // acc は「詳細側に受け入れ状況がある」印。詳細統合までは空オブジェクトで
   // 保持し、カード側は従来どおり「―」表示になる。
   if (it.acc) f.acceptance = {};
@@ -1057,6 +1071,8 @@ function hayOf(f) {
     f.ward,
     f.address,
     f.message,
+    f.target_note,
+    f.search_kw,
     ...(f._normalizedServices || []),
     ...(f.tags || []),
     ...getSpecialistTags(f)
@@ -1446,11 +1462,17 @@ function groupByHintStage(list, hinted) {
     buckets.get(key).push(item);
   };
   list.forEach((f, idx) => {
+    const m = facilityHintMatch(f, hinted);
+    // 窓口・相談（S0・S1）は、名前が検索語とそのまま合っても直接ヒットより前に置く
+    // （例：「療育」で療育センターがS1ではなく直接ヒット側に落ちないように）
+    if (m && (m.stage === "S0" || m.stage === "S1")) {
+      push(m.stage, { f, idx, rank: m.rank });
+      return;
+    }
     if (kws.some((w) => strongHay(f).includes(w))) {
       push("direct", { f, idx, rank: 0 });
       return;
     }
-    const m = facilityHintMatch(f, hinted);
     if (m) push(m.stage, { f, idx, rank: m.rank });
     else push("text", { f, idx, rank: 0 });
   });
