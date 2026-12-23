@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261223a" />
+  <link rel="stylesheet" href="styles.css?v=20261224a" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -15,32 +15,70 @@
       <p class="intro-subtitle">― 利用者のニーズに合うサービスを探すための、地域資源ナビゲーション ―</p>
     </div>
 
+    <div class="emergency-strip">
+      <span>急ぐとき・緊急のとき</span>
+      <button type="button" class="btn-secondary" data-goto-category="災害・緊急">福祉避難所・緊急の連絡先を見る</button>
+    </div>
+
     <div class="news-box">
       <h2>新着情報</h2>
       <ul id="newsList">
-        <li>2026-12-18：近所で集える場所のカテゴリ「居場所・交流」を追加しました。福祉の店「はっぴねすコーナー」と王子スポーツセンター（身体障害者体育館）を新たに掲載し、全4,676件になりました。</li>
-        <li>2026-12-18：相談と支援計画づくりの窓口を、カテゴリ「相談・支援計画作成」にまとめました。計画相談支援・障害児相談支援・ケアマネジャー（居宅介護支援）・あんしんすこやかセンターが、合わせて818件あります。</li>
+        <li>2026-12-23：「療育」「精神」などの言葉を組み合わせて探せるようになりました。対象を明記している事業所も、言葉から見つかります。</li>
+        <li>2026-12-22：セルフプランを、項目を選んで自分で作れるようになりました。市の様式に合わせて印刷できます。</li>
+        <li>2026-12-21：お住まいの区の外からも利用できる事業所（神戸市全域・兵庫県全域・全国が対象の事業所）が分かるようになりました。</li>
       </ul>
       <div class="news-list-wrap hidden" id="newsArchiveWrap">
         <ul>
-          <li>2026-12-17：障害福祉サービスが神戸市全区そろいました。お住まいの区から、近くの事業所や相談先を探せます（掲載は全4,674件）。</li>
-          <li>2026-12-17：就労系の事業所は、募集状況や紹介文を直接登録・更新できるようになりました。下の「就労系事業所の方へ」から事業所番号で始められます。</li>
-          <li>2026-12-17：訪問系966件を公開し、全4,674件になりました。お気に入りを地図で見る・書き出す機能も追加しました。</li>
-          <li>2026-12-16：障害福祉サービスの全区化を進め、住まい系・相談系・障害児対象・就労日中系を公開し、全3,708件になりました。</li>
-          <li>2026-12-15：相談と公的機関の区分を見直しました（あんしんすこやかセンターを独立した種別にし、居場所・スポーツ施設は「その他」にまとめました）。</li>
-          <li>2026-12-15：介護保険サービス（居宅介護支援・訪問看護など737事業所）を追加し、全2,023件になりました。あわせてカテゴリを「障害福祉サービス」と「介護保険サービス」に分けました。</li>
-          <li>2026-12-14：当事者団体・家族会（神戸市手をつなぐ育成会、神戸ろうあ協会、神戸市精神障がい者家族会連合会）と社会福祉法人しんじゅを追加しました（掲載は全954件）。</li>
-          <li>2026-12-14：生活にお困りの方への相談窓口「くらし支援窓口」を全区11か所追加しました（掲載は全950件）。あわせて、公的機関・窓口の詳細に自治体ホームページへのリンクを付けました。</li>
-          <li>2026-12-13：紹介文の整備を進め、全939件のうち806件に紹介文を掲載しました。各事業所の公式SNS（231件）の掲載と、「強度行動障害対応」のタグ付け（23件）も進めています。</li>
-          <li>2026-12-12：須磨区・長田区の障害福祉サービスを全種別掲載しました。居宅介護・重度訪問介護・生活介護・就労継続支援など、訪問系・日中活動系のサービスが加わり、全941件になりました（その後、重複していたカードの統合で939件になっています）。</li>
-          <li>2026-12-11：公的機関・窓口や福祉避難所など220件を追加しました（掲載は全513件）。新しいカテゴリ「災害・緊急」を設け、福祉避難所27件と緊急通報の窓口を掲載しました。区の社会福祉協議会、あんしんすこやかセンター、警察署、ハローワーク、年金事務所など、神戸市全域の窓口も加わりました。機関情報は『障害者福祉のあらまし』（2026年度版）などをもとにしています。</li>
-          <li>2026-12-09：計画相談支援・地域移行支援・地域定着支援・共同生活援助など、成人向けサービス87件を追加しました（掲載は全293件）。計画相談支援の受け入れ状況は2026年12月時点の神戸市公表一覧によります。</li>
-          <li>2026-12-08：障害児入所施設7件と、区役所の窓口・相談機関・特別支援学校・居場所など37件を追加しました（掲載は全190件）。機関情報は『すまっこナビ』（令和8年7月版）をもとにしています。</li>
-          <li>2026-12-08：障害児相談支援事業所16件を追加しました（掲載は全146件）。受け入れ状況は2026年12月時点の神戸市公表一覧によります。</li>
-          <li>2026-12-08：掲載データを更新しました（事業所×サービスで130件）。休止・廃止が確認できた事業所を取り下げ、新しく指定された事業所3件を追加しました。</li>
+          <li>2026-12-20：近所で集える場所（地域交流センター、児童館、認知症カフェ、家族会など）を探せるようになりました。</li>
+          <li>2026-12-18：相談と支援計画づくりの窓口（計画相談支援、障害児相談支援、ケアマネジャー、あんしんすこやかセンター）を、まとめて探せるようになりました。</li>
+          <li>2026-12-17：神戸市全区の障害福祉サービスを探せるようになりました。お住まいの区から、近くの事業所や相談先を探せます。</li>
+          <li>2026-12-17：就労系の事業所は、募集状況や紹介文をご自身で登録・更新できるようになりました。下の「事業所の皆さまへ」から事業所番号で始められます。</li>
+          <li>2026-12-17：お気に入りの事業所を、地図で見たり書き出したりできるようになりました。</li>
+          <li>2026-12-15：介護が必要になったときの探し先（ケアマネジャー、訪問看護、あんしんすこやかセンター）を探せるようになりました。</li>
+          <li>2026-12-14：当事者団体・家族会（神戸市手をつなぐ育成会、神戸ろうあ協会、神戸市精神障がい者家族会連合会など）を探せるようになりました。</li>
+          <li>2026-12-14：生活にお困りの方への相談窓口「くらし支援窓口」を、全区で探せるようになりました。</li>
+          <li>2026-12-13：事業所の紹介文と公式SNSを、カードから読めるようになりました。「強度行動障害対応」などの特徴でも探せます。</li>
+          <li>2026-12-11：災害・緊急のときの行き先（福祉避難所、緊急通報の窓口）を探せるようになりました。区の社会福祉協議会、警察署、ハローワーク、年金事務所などの窓口も探せます。</li>
         </ul>
       </div>
       <button type="button" id="newsArchiveBtn" class="btn-secondary news-more-btn">過去のお知らせを見る</button>
+    </div>
+
+    <section class="intro-section intro-needs">
+      <h2>困りごとから探す</h2>
+      <div class="needs-grid">
+        <button type="button" class="needs-item needs-btn" data-goto-category="障害児対象"><strong>子どもの発達・子育て</strong><span>児童発達支援、放課後等デイサービス、保育所等訪問支援、子育ての相談先</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="障害福祉サービス"><strong>障害のある方の暮らし</strong><span>自宅への訪問、日中の活動、グループホームなどの住まい、働く場、計画相談</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="介護保険"><strong>介護が必要になったとき</strong><span>ケアマネジャー（居宅介護支援）、訪問看護、あんしんすこやかセンター</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="相談・支援計画作成"><strong>まず相談したいとき</strong><span>行政の窓口、相談機関、家族会・当事者団体</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="居場所・交流"><strong>近所で集える場所</strong><span>地域の居場所、児童館、サロンなどの交流の場</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="災害・緊急"><strong>災害・緊急のとき</strong><span>福祉避難所、緊急の連絡先</span></button>
+      </div>
+    </section>
+
+    <div class="intro-segment" aria-label="使う人の区分">
+      <p class="intro-segment-lead">使う人に合わせて、表示を変えます。</p>
+      <div class="intro-segment-btns">
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="self">本人・家族</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="pro">専門職・相談員</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="provider">事業所</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="policy">地域づくり・政策</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="ops">運営</button>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegPro">
+        <p>専門職・相談員の表示では、事業所の詳細に運営法人・事業所番号・WAM公表の更新日・情報の出典を先に表示します。候補の根拠まで見て選べます。</p>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegProvider">
+        <p>事業所の方は、掲載中の情報をご自身で登録・更新できます。<a href="#providerInfoTitle">下の「事業所の皆さまへ」</a>から始められます。</p>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegPolicy">
+        <p>地域づくり・政策の表示では、区ごと・種類ごとの掲載件数と、資源の薄い領域（空白）を見る集計が使えます。</p>
+        <p><button type="button" class="btn-secondary" data-open-stats="1">掲載状況の集計を見る</button></p>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegOps">
+        <p>運営の表示では、掲載状況の集計と<a href="./admin.html">管理者画面</a>が使えます。</p>
+        <p><button type="button" class="btn-secondary" data-open-stats="1">掲載状況の集計を見る</button></p>
+      </div>
     </div>
 
     <div class="intro-cta">
@@ -51,14 +89,6 @@
     <section class="intro-section intro-summary">
       <h2>何が載っていて、何ができるか</h2>
       <h3>こんなときに使えます</h3>
-      <div class="needs-grid">
-        <div class="needs-item"><strong>子どもの発達・子育て</strong><span>児童発達支援、放課後等デイサービス、保育所等訪問支援、子育ての相談先</span></div>
-        <div class="needs-item"><strong>障害のある方の暮らし</strong><span>自宅への訪問、日中の活動、グループホームなどの住まい、働く場、計画相談</span></div>
-        <div class="needs-item"><strong>介護が必要になったとき</strong><span>ケアマネジャー（居宅介護支援）、訪問看護、あんしんすこやかセンター</span></div>
-        <div class="needs-item"><strong>まず相談したいとき</strong><span>行政の窓口、相談機関、家族会・当事者団体</span></div>
-        <div class="needs-item"><strong>近所で集える場所</strong><span>地域の居場所、児童館、サロンなどの交流の場</span></div>
-        <div class="needs-item"><strong>災害・緊急のとき</strong><span>福祉避難所、緊急の連絡先</span></div>
-      </div>
       <p>神戸市全域を中心に <span data-intro-count>4,674</span>件を掲載しています（1事業所 × 1サービス種別 ＝ 1件として数えています）。</p>
       <h3>できること</h3>
       <ul>
@@ -67,12 +97,12 @@
         <li>同じ場所のサービスは「併設サービス」、離れた場所の同じ法人のサービスは「同一法人のサービス」から移動する</li>
       </ul>
       <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
-      <h3 class="provider-accordion-title">
-        <button type="button" id="providerInfoToggle" class="provider-accordion-btn" aria-expanded="false" aria-controls="providerInfoBody">事業所の皆さまへ<span class="provider-accordion-marker" aria-hidden="true">▸</span></button>
-      </h3>
-      <div id="providerInfoBody" hidden>
+      <h3 id="providerInfoTitle">事業所の皆さまへ</h3>
+      <p>掲載中の情報を、事業所ご自身で登録・更新できます。</p>
+      <div id="providerInfoBody">
         <h4 class="provider-label">障害児通所支援事業所の皆さまへ</h4>
-        <p>掲載情報の登録・更新は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォーム</a>からお願いします。</p>
+        <p>掲載情報の登録・更新は、フォームからお願いします。</p>
+        <p><a class="btn-secondary provider-form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォームを開く</a></p>
         <div class="form3-lookup">
           <h4 class="provider-label">就労系事業所の皆さまへ</h4>
           <p>募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
@@ -170,6 +200,24 @@
           </div>
           <p id="segmentNote" class="meta-muted"></p>
         </div>
+        <div id="segmentExtras" class="segment-extras hidden">
+          <div id="providerSelfPanel" class="hidden">
+            <h2>自分の事業所を探す</h2>
+            <p class="panel-desc">事業所名の一部を入力すると、掲載中のカードを開けます。情報の登録・更新は、トップ画面の「事業所の皆さまへ」から行えます。</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <input id="providerSelfInput" type="text" autocomplete="off" placeholder="事業所名の一部" size="22" />
+              <button type="button" id="providerSelfBtn" class="btn-secondary">探す</button>
+            </div>
+            <div id="providerSelfResult" aria-live="polite" style="margin-top:8px;"></div>
+          </div>
+          <div id="policyPanel" class="hidden">
+            <h2>掲載状況の集計</h2>
+            <p class="panel-desc">区ごと・種類ごとの掲載件数と、資源の薄い領域（空白）を確認できます。</p>
+            <div class="start-actions">
+              <button type="button" class="btn-secondary" data-open-stats="1">集計を見る</button>
+            </div>
+          </div>
+        </div>
         <div class="selfplan-entry">
           <h2>計画づくり・セルフプラン</h2>
           <p class="panel-desc">サービスを使うための計画（サービス等利用計画）は、相談支援の専門員に作ってもらう方法（計画相談）と、自分や家族で作る方法（セルフプラン）があります。まず、計画相談のことを知ってから選べます。</p>
@@ -200,8 +248,23 @@
         <p class="meta-muted">地図をタップしても、いちばん近い区で探せます。</p>
       </section>
 
+      <div id="activeCategoryBar" class="active-category-bar hidden">
+        <span id="activeCategoryText"></span>
+        <button type="button" id="clearCategoryBtn" class="btn-secondary">絞り込みを解除</button>
+      </div>
+
       <!-- 一覧 / お気に入りビュー -->
       <section id="cardsView" class="cards-grid" aria-live="polite"></section>
+
+      <!-- 政策・集計ビュー -->
+      <section id="statsView" class="panel-card hidden">
+        <h2>掲載状況の集計</h2>
+        <p class="panel-desc">区×カテゴリの掲載件数です。0件・極端に少ないセルが、資源の空白の候補です（掲載件数は需要そのものではありません）。</p>
+        <div id="statsBody"></div>
+        <div class="start-actions">
+          <button type="button" id="closeStatsBtn" class="btn-secondary">集計を閉じる</button>
+        </div>
+      </section>
 
       <!-- マイマップKML取込・独自地域資源ビュー -->
       <section id="myMapView" class="panel-card hidden">
@@ -399,6 +462,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261223a"></script>
+  <script src="app.js?v=20261224a"></script>
 </body>
 </html>
