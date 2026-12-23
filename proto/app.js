@@ -2,8 +2,37 @@ const STORAGE_KEYS = {
   favorites: "shien_navi_favorites_v1",
   customKml: "shien_navi_custom_kml_v1",
   myPlaces: "shien_navi_myplaces_v1",
-  segment: "shien_navi_segment_v1"
+  segment: "shien_navi_segment_v1",
+  searchLog: "shien_navi_searchlog_v1"
 };
+
+// 検索語の蓄積（2026-12-24、ユーザー指示で設計）。
+// 目的：実際に探された言葉、特に0件だった言葉を知り、対応表とタグ付けの改善に使う。
+// 送るのは検索語・結果件数・区分・時刻だけ。個人を特定する情報は送らない。
+// 受け口（GASウェブアプリ）のURLが設定されるまでは端末内にだけ貯める。
+const SEARCH_LOG_ENDPOINT = "";
+let lastSearchLogged_ = { q: "", at: 0 };
+function logSearch_(query, resultCount) {
+  const q = String(query || "").trim();
+  if (!q) return;
+  const now = Date.now();
+  if (lastSearchLogged_.q === q && now - lastSearchLogged_.at < 5000) return;
+  lastSearchLogged_ = { q, at: now };
+  const entry = { q, n: resultCount, seg: state.segment || "self", t: new Date(now).toISOString() };
+  try {
+    const log = JSON.parse(localStorage.getItem(STORAGE_KEYS.searchLog) || "[]");
+    log.push(entry);
+    while (log.length > 300) log.shift();
+    localStorage.setItem(STORAGE_KEYS.searchLog, JSON.stringify(log));
+  } catch (e) { /* 保存できなくても検索は止めない */ }
+  if (SEARCH_LOG_ENDPOINT) {
+    try {
+      const body = JSON.stringify(entry);
+      if (navigator.sendBeacon) navigator.sendBeacon(SEARCH_LOG_ENDPOINT, body);
+      else fetch(SEARCH_LOG_ENDPOINT, { method: "POST", mode: "no-cors", body, keepalive: true }).catch(() => {});
+    } catch (e) { /* 送信できなくても検索は止めない */ }
+  }
+}
 
 const SERVICE_LABEL_MAP = {
   "児": "児童発達支援",
@@ -1757,6 +1786,13 @@ function render() {
     });
     const closeStats = document.getElementById("closeStatsBtn");
     if (closeStats) closeStats.addEventListener("click", () => closeStatsView());
+    const esl = document.getElementById("exportSearchLogBtn");
+    if (esl) esl.addEventListener("click", () => {
+      let log = [];
+      try { log = JSON.parse(localStorage.getItem(STORAGE_KEYS.searchLog) || "[]"); } catch (e) { log = []; }
+      const csv = "時刻,検索語,結果件数,区分\n" + log.map((e) => [e.t, '"' + String(e.q).replace(/"/g, '""') + '"', e.n, e.seg].join(",")).join("\n") + "\n";
+      downloadTextFile("search-log.csv", csv, "text/csv");
+    });
     const provBtn = document.getElementById("providerSelfBtn");
     if (provBtn) provBtn.addEventListener("click", () => {
       const q = (document.getElementById("providerSelfInput").value || "").trim();
@@ -1779,6 +1815,8 @@ function render() {
     catBar.classList.toggle("hidden", !on);
     if (on) document.getElementById("activeCategoryText").textContent = `カテゴリで絞り込み中：${[...state.selectedCategories].join("、")}`;
   }
+  const careBar = document.getElementById("careLinkBar");
+  if (careBar) careBar.classList.toggle("hidden", !state.selectedCategories.has("介護保険"));
 
   const startPanel = document.getElementById("startPanel");
   if (state.activeTab === "list") {
@@ -1795,6 +1833,7 @@ function render() {
   if (startPanel) startPanel.classList.add("hidden");
 
   const list = sortByHintScore(getFilteredFacilities());
+  if (state.activeTab === "list") logSearch_(state.keyword, list.length);
   document.getElementById("resultCountText").textContent = `該当: ${list.length}件`;
   document.getElementById("bottomCountBadge").textContent = `${list.length}件`;
 
@@ -2387,6 +2426,8 @@ function bindEvents() {
   }
 
   // 大きな地図モーダル（自宅・学校の登録）
+  const openPlacesBtn = document.getElementById("openPlacesBtn");
+  if (openPlacesBtn) openPlacesBtn.addEventListener("click", openMapModal);
   const mapModalClose = document.getElementById("mapModalClose");
   if (mapModalClose) mapModalClose.addEventListener("click", closeMapModal);
   const mapModal = document.getElementById("mapModal");
