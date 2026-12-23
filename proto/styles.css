@@ -1006,3 +1006,24 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 .sp-form .sp-plan tr.sp-plan-row { height: 4.2em; }
 .sp-form-note { margin: 4px 0; }
 @media print { @page { margin: 12mm; } }
+
+/* 区分別表示・トップ改修（2026-12-24） */
+.emergency-strip { display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:var(--surface); border:1px solid var(--border); border-left:4px solid #c0392b; border-radius:var(--radius); padding:10px 14px; margin:14px 0 4px; font-weight:600; }
+.intro-segment { margin:18px 0 4px; }
+.intro-segment-lead { color:var(--muted); margin:0 0 8px; }
+.intro-segment-btns { display:flex; gap:8px; flex-wrap:wrap; }
+.intro-segment-btn.segment-active { background:var(--primary); color:var(--on-primary, #fff); border-color:var(--primary); }
+.intro-segment-panel { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:10px 14px; margin-top:10px; }
+.intro-segment-panel p { margin:4px 0; }
+.needs-btn { text-align:left; font:inherit; cursor:pointer; width:100%; }
+.needs-btn:hover, .needs-btn:focus-visible { border-color:var(--primary); }
+.provider-form-btn { display:inline-block; text-decoration:none; }
+.active-category-bar { display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:8px 12px; margin:10px 0; }
+.segment-extras { border-top:1px solid var(--border); margin-top:14px; padding-top:6px; }
+.stats-scroll { overflow-x:auto; }
+.stats-table { border-collapse:collapse; font-size:13px; white-space:nowrap; }
+.stats-table th, .stats-table td { border:1px solid var(--border); padding:4px 8px; text-align:right; }
+.stats-table th { text-align:left; background:var(--surface); }
+.stats-table td.stats-zero { background:#fdecea; font-weight:700; }
+.stats-table td.stats-thin { background:#fff6e0; }
+.stats-types { columns:2; font-size:13.5px; }
