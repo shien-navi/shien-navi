@@ -72,6 +72,7 @@ const state = {
   selectedWards: new Set(),
   selectedServices: new Set(),
   selectedTags: new Set(),
+  selectedCategories: new Set(),
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
   customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
   myPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.myPlaces) || "[]"),
@@ -1038,6 +1039,9 @@ function getFilteredFacilities() {
     if (state.activeTab === "favorites" && !state.favorites.has(f.resource_id)) {
       return false;
     }
+    if (state.selectedCategories.size > 0 && !state.selectedCategories.has(f.category || "その他")) {
+      return false;
+    }
     if (state.selectedWards.size > 0 && f.ward && !f.coverage && !state.selectedWards.has(f.ward)) {
       return false;
     }
@@ -1651,6 +1655,29 @@ function render() {
   function applySegment(justChosen) {
     const seg = state.segment;
     document.body.classList.toggle("segment-self", seg === "self");
+    document.body.classList.toggle("segment-pro", seg === "pro");
+    document.body.classList.toggle("segment-provider", seg === "provider");
+    document.body.classList.toggle("segment-policy", seg === "policy");
+    document.body.classList.toggle("segment-ops", seg === "ops");
+    // 区分ごとの追加表示（開始パネル内と冒頭画面）
+    const extras = document.getElementById("segmentExtras");
+    const provPanel = document.getElementById("providerSelfPanel");
+    const polPanel = document.getElementById("policyPanel");
+    const showProv = seg === "provider";
+    const showPol = seg === "policy" || seg === "ops";
+    if (extras) extras.classList.toggle("hidden", !(showProv || showPol));
+    if (provPanel) provPanel.classList.toggle("hidden", !showProv);
+    if (polPanel) polPanel.classList.toggle("hidden", !showPol);
+    const introPanels = { pro: "introSegPro", provider: "introSegProvider", policy: "introSegPolicy", ops: "introSegOps" };
+    Object.entries(introPanels).forEach(([k, id]) => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle("hidden", seg !== k);
+    });
+    document.querySelectorAll(".intro-segment-btn").forEach((b) => {
+      const on = b.dataset.segment === seg;
+      b.classList.toggle("segment-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
     if (justChosen || !document.body.dataset.segmentInit) {
       document.body.dataset.segmentInit = "1";
       state.largeFont = seg === "self";
@@ -1700,9 +1727,62 @@ function render() {
     }
   }
 
+  // 区分別表示まわりの1回だけの結線（冒頭の区分ボタン／カテゴリ入口／集計／事業所自己検索）
+  if (!document.body.dataset.segmentWire) {
+    document.body.dataset.segmentWire = "1";
+    document.querySelectorAll(".intro-segment-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.segment = b.dataset.segment;
+        localStorage.setItem(STORAGE_KEYS.segment, state.segment);
+        applySegment(true);
+        render();
+      });
+    });
+    document.querySelectorAll("[data-goto-category]").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.selectedCategories = new Set([b.dataset.gotoCategory]);
+        state.started = true;
+        render();
+        const app = document.getElementById("appView");
+        if (app) app.scrollIntoView({ behavior: "smooth" });
+      });
+    });
+    const clearCat = document.getElementById("clearCategoryBtn");
+    if (clearCat) clearCat.addEventListener("click", () => {
+      state.selectedCategories = new Set();
+      render();
+    });
+    document.querySelectorAll("[data-open-stats]").forEach((b) => {
+      b.addEventListener("click", () => openStatsView());
+    });
+    const closeStats = document.getElementById("closeStatsBtn");
+    if (closeStats) closeStats.addEventListener("click", () => closeStatsView());
+    const provBtn = document.getElementById("providerSelfBtn");
+    if (provBtn) provBtn.addEventListener("click", () => {
+      const q = (document.getElementById("providerSelfInput").value || "").trim();
+      const box = document.getElementById("providerSelfResult");
+      if (!q) { box.textContent = "事業所名の一部を入力してください。"; return; }
+      const hits = state.facilities.filter((f) => (f.name || "").includes(q)).slice(0, 8);
+      if (!hits.length) { box.textContent = "見つかりませんでした。名称の表記が登録と異なる場合は、区とサービス種類からも探せます。"; return; }
+      box.innerHTML = hits.map((f) => `<button type="button" class="related-btn" data-self-id="${escapeHtml(f.resource_id)}">${escapeHtml(f.name)}（${escapeHtml(f.service_type || "")}・${escapeHtml(f.ward || "")}）</button>`).join(" ");
+      box.querySelectorAll("[data-self-id]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = state.facilities.find((x) => x.resource_id === btn.dataset.selfId);
+          if (target) openDetailModal(target);
+        });
+      });
+    });
+  }
+  const catBar = document.getElementById("activeCategoryBar");
+  if (catBar) {
+    const on = state.selectedCategories.size > 0;
+    catBar.classList.toggle("hidden", !on);
+    if (on) document.getElementById("activeCategoryText").textContent = `カテゴリで絞り込み中：${[...state.selectedCategories].join("、")}`;
+  }
+
   const startPanel = document.getElementById("startPanel");
   if (state.activeTab === "list") {
-    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0;
+    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0 || state.selectedCategories.size > 0;
     if (hasFilter) state.started = true;
     if (!state.started) {
       if (startPanel) startPanel.classList.remove("hidden");
@@ -1860,6 +1940,55 @@ const MULTIFUNCTION_OFFICES = [
   },
 ];
 
+// 政策・集計ビュー（区×カテゴリの掲載件数と空白の候補）
+function buildStatsHtml() {
+  const cats = ["障害児対象", "障害福祉サービス", "介護保険", "相談・支援計画作成", "教育", "公的機関・窓口", "災害・緊急", "居場所・交流", "その他"];
+  const wards = ["東灘区", "灘区", "中央区", "兵庫区", "北区", "長田区", "須磨区", "垂水区", "西区"];
+  const cell = new Map();
+  const typeCount = new Map();
+  state.facilities.forEach((f) => {
+    const c = f.category || "その他";
+    const w = f.ward || "";
+    const key = `${w}|${c}`;
+    cell.set(key, (cell.get(key) || 0) + 1);
+    const t = f.service_type || c;
+    typeCount.set(t, (typeCount.get(t) || 0) + 1);
+  });
+  const head = `<tr><th>区</th>${cats.map((c) => `<th>${escapeHtml(c)}</th>`).join("")}<th>計</th></tr>`;
+  const rows = wards.map((w) => {
+    let sum = 0;
+    const tds = cats.map((c) => {
+      const n = cell.get(`${w}|${c}`) || 0;
+      sum += n;
+      return `<td class="${n === 0 ? "stats-zero" : n < 10 ? "stats-thin" : ""}">${n}</td>`;
+    }).join("");
+    return `<tr><th>${escapeHtml(w)}</th>${tds}<td>${sum}</td></tr>`;
+  }).join("");
+  const noWard = state.facilities.filter((f) => !f.ward).length;
+  const types = [...typeCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 15)
+    .map(([t, n]) => `<li>${escapeHtml(t)}：${n}件</li>`).join("");
+  return `<p>全${state.facilities.length}件（区の無い掲載 ${noWard}件）</p>
+    <div class="stats-scroll"><table class="stats-table">${head}${rows}</table></div>
+    <h3>サービス種類の上位</h3><ul class="stats-types">${types}</ul>`;
+}
+function openStatsView() {
+  const v = document.getElementById("statsView");
+  if (!v) return;
+  document.getElementById("statsBody").innerHTML = buildStatsHtml();
+  v.classList.remove("hidden");
+  document.getElementById("cardsView").classList.add("hidden");
+  const sp = document.getElementById("startPanel");
+  if (sp) sp.classList.add("hidden");
+  v.scrollIntoView({ behavior: "smooth" });
+}
+function closeStatsView() {
+  const v = document.getElementById("statsView");
+  if (!v) return;
+  v.classList.add("hidden");
+  document.getElementById("cardsView").classList.remove("hidden");
+  render();
+}
+
 async function openDetailModal(f) {
   // 索引モードでは、そのカテゴリの詳細を取得・統合してから描く。
   f = (await ensureDetailFor_(f)) || f;
@@ -1887,6 +2016,12 @@ async function openDetailModal(f) {
     ["平日", hours.weekday], ["土曜", hours.saturday], ["日曜", hours.sunday], ["祝日", hours.holiday],
   ].filter(([, v]) => v).map(([k, v]) => `${k} ${v}`).join(" / ");
   document.getElementById("modalBody").innerHTML = `
+    ${state.segment === "pro" ? `<span class="comment-heading">専門職向け情報</span><dl class="detail-dl">
+      ${f.corporation_name ? `<dt>運営法人</dt><dd>${escapeHtml(f.corporation_name)}</dd>` : ""}
+      <dt>事業所番号</dt><dd>${f.facility_no ? escapeHtml(String(f.facility_no).slice(-10)) : "—"}</dd>
+      <dt>WAM公表</dt><dd>${official.wam_url ? `更新: ${escapeHtml(official.wam_updated_at || "—")}` : "掲載なし"}</dd>
+      ${f.message_source_note ? `<dt>紹介文の出典</dt><dd>${escapeHtml(f.message_source_note)}</dd>` : ""}
+    </dl>` : ""}
     ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
     <p>${escapeHtml(f.message || "")}</p>
     ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
@@ -1898,6 +2033,7 @@ async function openDetailModal(f) {
       <a href="${buildLineShareUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">💬 LINE共有</a>
     </div>
     <dl class="detail-dl">
+      ${f.corporation_name ? `<dt>運営法人</dt><dd>${escapeHtml(f.corporation_name)}</dd>` : ""}
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
       <dt>電話番号</dt><dd>${escapeHtml(f.phone || "—")}</dd>
       ${f.email ? `<dt>メール</dt><dd><a href="mailto:${escapeHtml(f.email)}">${escapeHtml(f.email)}</a></dd>` : ""}
