@@ -172,7 +172,7 @@ const TROUBLE_HINTS = [
   { words: ["発達", "子育て"], targets: [
     { stage: "S1", names: ["保健担当", "こども家庭センター"] },
     { stage: "S2", services: ["障害児相談支援"] },
-    { stage: "S3", services: ["児童発達支援", "放課後等デイサービス", "保育所等訪問支援"] }
+    { stage: "S3", services: ["児童発達支援", "放課後等デイサービス", "保育所等訪問支援", "保育園・幼稚園（受け入れを掲げている園）"] }
   ] },
   { words: ["放課後"], targets: [
     { stage: "S1", names: ["保健担当", "こども家庭センター"] },
