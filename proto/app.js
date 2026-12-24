@@ -1709,7 +1709,7 @@ function render() {
     });
     if (justChosen || !document.body.dataset.segmentInit) {
       document.body.dataset.segmentInit = "1";
-      state.largeFont = seg === "self";
+      state.largeFont = false;
       document.body.classList.toggle("font-large", state.largeFont);
       const fontBtn = document.getElementById("fontSizeBtn");
       if (fontBtn) {
