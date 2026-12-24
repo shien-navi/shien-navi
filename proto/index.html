@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261225c" />
+  <link rel="stylesheet" href="styles.css?v=20261225d" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -196,6 +196,35 @@
               <button type="button" id="providerSelfBtn" class="btn-secondary">探す</button>
             </div>
             <div id="providerSelfResult" aria-live="polite" style="margin-top:8px;"></div>
+          </div>
+          <div id="proTrialPanel" class="hidden">
+            <h2>合い具合の試算（専門職向け・試作）</h2>
+            <p class="panel-desc">本人の特性と条件を選ぶと、検索結果に「合い具合」の内訳（基本適合・支援内容・利用者希望）が付きます。重みは仮置き（基本計画書の試案）で、点数は候補を比べる材料です。必須の根拠が無い事業所は、落とさず「確認が必要」に分けて出します。</p>
+            <div class="trial-form">
+              <label>特性プロファイル
+                <select id="trialProfile">
+                  <option value="gengo">言語課題</option>
+                  <option value="undo">運動課題</option>
+                  <option value="asd">ASD・社会性の課題</option>
+                  <option value="jushin">重症心身・医療的ケア</option>
+                </select>
+              </label>
+              <label>起点（距離の計算）
+                <select id="trialBase"></select>
+              </label>
+              <fieldset class="trial-checks"><legend>必須条件（根拠が無い場合は「確認が必要」に分ける）</legend>
+                <label><input type="checkbox" id="trialNeedMedical"> 医療的ケア</label>
+                <label><input type="checkbox" id="trialNeedJushin"> 重症心身障害</label>
+                <label><input type="checkbox" id="trialNeedWheel"> 車いす対応</label>
+              </fieldset>
+              <fieldset class="trial-checks"><legend>利用者の希望（挙げた項目だけを計算に入れる）</legend>
+                <label><input type="checkbox" id="trialWantSat"> 土日に通いたい</label>
+                <label><input type="checkbox" id="trialWantBath"> 入浴</label>
+                <label><input type="checkbox" id="trialWantSmall"> 小集団・個別</label>
+              </fieldset>
+              <button type="button" id="trialToggleBtn" class="btn-secondary">試算を始める</button>
+              <p class="meta-muted">試算は児童系（児童発達支援・放課後等デイサービス等）のタグを前提にしています。他の種類では根拠カバー率が低く出ます。</p>
+            </div>
           </div>
           <div id="policyPanel" class="hidden">
             <h2>掲載状況の集計</h2>
@@ -456,6 +485,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261225c"></script>
+  <script src="app.js?v=20261225d"></script>
 </body>
 </html>

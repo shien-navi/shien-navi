@@ -1027,3 +1027,21 @@ body.segment-self .segment-btn { font-size:1.15em; padding:16px 18px; }
 .stats-table td.stats-zero { background:#fdecea; font-weight:700; }
 .stats-table td.stats-thin { background:#fff6e0; }
 .stats-types { columns:2; font-size:13.5px; }
+
+/* 合い具合の試算（Phase 1・専門職区分） */
+.trial-form { display: grid; gap: 10px; margin-top: 8px; }
+.trial-form label { font-size: 13px; display: grid; gap: 4px; }
+.trial-form select { padding: 6px 8px; border: 1px solid #d8d2c9; border-radius: 8px; font-size: 13px; }
+.trial-checks { border: 1px solid #e8e2da; border-radius: 10px; padding: 8px 10px; display: flex; gap: 14px; flex-wrap: wrap; }
+.trial-checks legend { font-size: 12px; padding: 0 4px; }
+.trial-checks label { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; }
+.trial-chip { background: #f6fbf3; border: 1px solid #cfe3c2; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
+.trial-chip.check { background: #fff8e6; border-color: #f0dfa8; font-size: 12px; }
+.trial-chip-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
+.trial-cov { font-size: 11px; background: #eef4e8; border-radius: 99px; padding: 2px 8px; }
+.trial-cov.low { background: #fdecea; }
+.trial-minis { display: grid; gap: 3px; }
+.trial-mini { display: grid; grid-template-columns: 64px 1fr 44px; gap: 8px; align-items: center; font-size: 11px; }
+.trial-mini i { font-style: normal; color: #55504a; }
+.trial-bar { height: 7px; background: #e9e4da; border-radius: 99px; overflow: hidden; display: block; }
+.trial-bar > span { display: block; height: 100%; background: #2a7a3a; }

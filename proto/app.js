@@ -108,6 +108,7 @@ const state = {
   myPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.myPlaces) || "[]"),
   largeFont: false,
   segment: localStorage.getItem(STORAGE_KEYS.segment) || "",
+  trial: { on: false, profile: "gengo", base: "須磨区", needs: { medicalCare: false, jushin: false, wheelchair: false }, wants: { saturday: false, bathing: false, small: false } },
   started: false,
   dismissedHints: new Set(),
   // 3系統データ（索引／カテゴリ別詳細／目次）の読み込み状態。
@@ -1064,6 +1065,129 @@ function renderChipGroup(containerId, items, targetSet) {
   });
 }
 
+
+// ===== 合い具合の試算（Phase 1・専門職区分）2026-12-25 =====
+// 必須条件フィルタ → 適合度100点（基本適合40／支援内容40／利用者希望20、特性プロファイル別）。
+// 重みは基本計画書（汎用版Ver.1.0）§11の試案の仮置き v0.1。本決めは相談支援部会の合議。
+// 根拠のない項目・領域は点数を付けず分母から外し、根拠カバー率を併せて出す。
+// 計算の正は phase0/matching.js（単体テスト済み）と同一ロジック。
+const TRIAL_WEIGHTS_ = {
+  mandatory: [
+    { key: "medicalCare", label: "医療的ケアに対応", tag: "医療的ケア" },
+    { key: "jushin", label: "重症心身障害に対応", tag: "重症心身障害" },
+    { key: "wheelchair", label: "車いす対応", tag: "車いす対応" }
+  ],
+  basePoints: 40, contentPoints: 40, hopePoints: 20,
+  pickup: { label: "送迎あり", points: 15, tag: "送迎あり" },
+  distance: { label: "距離", points: 10, bands: [[1, 10], [2, 8], [3, 6], [5, 4], [8, 2], [999, 1]] },
+  staffPoints: 15,
+  staffTags: ["ST", "OT", "PT", "看護師", "保育士", "児童指導員", "心理士", "精神保健福祉士"],
+  hopeItems: [
+    { key: "saturday", label: "土日利用", points: 10, tags: ["土日祝開所", "土曜開所"] },
+    { key: "bathing", label: "入浴", points: 5, tags: ["入浴支援", "入浴"] },
+    { key: "small", label: "小集団・個別", points: 5, tags: ["少人数", "個別療育"] }
+  ],
+  profiles: {
+    gengo: { label: "言語課題", staff: { ST: 8, OT: 3, "心理士": 2, "保育士": 2 }, content: { "言語支援": 20, "学習支援": 12, "個別療育": 8 } },
+    undo: { label: "運動課題", staff: { PT: 8, OT: 4, "保育士": 2, ST: 1 }, content: { "運動療育": 20, "感覚統合": 12, "個別療育": 8 } },
+    asd: { label: "ASD・社会性の課題", staff: { "心理士": 6, "保育士": 4, "児童指導員": 3, ST: 2 }, content: { SST: 16, "学習支援": 10, "集団療育": 8, "音楽療法": 6 } },
+    jushin: { label: "重症心身・医療的ケア", staff: { "看護師": 8, PT: 4, "保育士": 3 }, content: { "入浴支援": 14, "運動療育": 10, "個別療育": 8, "音楽療法": 8 } }
+  }
+};
+const TRIAL_BASES_ = {
+  "東灘区": [34.7206, 135.2679], "灘区": [34.7119, 135.2388], "中央区": [34.6948, 135.1980],
+  "兵庫区": [34.6686, 135.1682], "北区": [34.7247, 135.1964], "長田区": [34.6643, 135.1490],
+  "須磨区": [34.6597, 135.1296], "垂水区": [34.6289, 135.0566], "西区": [34.7218, 135.0813]
+};
+function trialHaversineKm_(aLat, aLng, bLat, bLng) {
+  const R = 6371, rad = Math.PI / 180;
+  const dLat = (bLat - aLat) * rad, dLng = (bLng - aLng) * rad;
+  const s = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(aLat * rad) * Math.cos(bLat * rad) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+  return 2 * R * Math.asin(Math.sqrt(s));
+}
+function trialDomain_(items, domainPoints) {
+  let denom = 0, earned = 0;
+  const total = items.reduce((x, it) => x + it.points, 0);
+  const detail = items.map((it) => {
+    if (it.earned === null || typeof it.earned === "undefined") return { label: it.label, points: it.points, earned: null, note: "根拠なし（計算から外す）" };
+    denom += it.points; earned += Math.min(it.earned, it.points);
+    return { label: it.label, points: it.points, earned: Math.min(it.earned, it.points), note: it.note || "" };
+  });
+  if (denom === 0) return { score: null, availablePoints: 0, detail };
+  return { score: domainPoints * (earned / denom), availablePoints: domainPoints * (denom / total), detail };
+}
+function trialScore_(f) {
+  const t = state.trial;
+  const W = TRIAL_WEIGHTS_;
+  const profile = W.profiles[t.profile];
+  const tags = f.tags || [];
+  const has = (tag) => tags.indexOf(tag) >= 0;
+  const needsCheck = [];
+  W.mandatory.forEach((m) => { if (t.needs[m.key] && !has(m.tag)) needsCheck.push(m.label); });
+  const baseItems = [];
+  baseItems.push({ label: W.pickup.label, points: W.pickup.points, earned: has(W.pickup.tag) ? W.pickup.points : null, note: has(W.pickup.tag) ? "タグ「送迎あり」" : "" });
+  const baseCoord = TRIAL_BASES_[t.base];
+  const km = (baseCoord && f.geo && typeof f.geo.lat === "number") ? trialHaversineKm_(baseCoord[0], baseCoord[1], f.geo.lat, f.geo.lng) : null;
+  let distEarned = null;
+  if (km !== null) { for (const b of W.distance.bands) { if (km <= b[0]) { distEarned = b[1]; break; } } }
+  baseItems.push({ label: W.distance.label, points: W.distance.points, earned: distEarned, note: km !== null ? km.toFixed(1) + "km（" + t.base + "役所付近から）" : "" });
+  const staffPresent = W.staffTags.filter((x) => tags.indexOf(x) >= 0);
+  let staffEarned = null;
+  if (staffPresent.length) { staffEarned = 0; Object.keys(profile.staff).forEach((x) => { if (tags.indexOf(x) >= 0) staffEarned += profile.staff[x]; }); }
+  baseItems.push({ label: "専門職", points: W.staffPoints, earned: staffEarned, note: staffPresent.length ? "在籍タグ: " + staffPresent.join("・") : "" });
+  const base = trialDomain_(baseItems, W.basePoints);
+  const contentKeys = Object.keys(profile.content);
+  const anyContent = contentKeys.some((x) => tags.indexOf(x) >= 0);
+  const content = trialDomain_(contentKeys.map((x) => ({ label: x, points: profile.content[x], earned: anyContent ? (tags.indexOf(x) >= 0 ? profile.content[x] : 0) : null, note: tags.indexOf(x) >= 0 ? "タグあり" : "" })), W.contentPoints);
+  const hopeItemsAll = W.hopeItems.filter((it) => t.wants[it.key]);
+  const hope = trialDomain_(hopeItemsAll.map((it) => { const hit = it.tags.some((x) => tags.indexOf(x) >= 0); return { label: it.label, points: it.points, earned: hit ? it.points : 0, note: hit ? "タグあり" : "タグなし（0点）" }; }), W.hopePoints);
+  const parts = [
+    { label: "基本適合", points: W.basePoints, result: base },
+    { label: "支援内容", points: W.contentPoints, result: content },
+    { label: "利用者希望", points: W.hopePoints, result: hope }
+  ];
+  let total = 0, covered = 0;
+  parts.forEach((p) => { p.score = p.result.score; p.detail = p.result.detail; if (p.score !== null) { total += p.score; covered += p.result.availablePoints; } });
+  return { total: Math.round(total * 10) / 10, coverage: Math.round((covered / 100) * 100) / 100, parts, needsCheck, distanceKm: km, profileLabel: profile.label };
+}
+function trialActive_() { return state.trial && state.trial.on && state.segment === "pro"; }
+function trialChipHtml_(r) {
+  const bar = (p) => p.score === null ? `<span class="trial-mini"><i>${escapeHtml(p.label)}</i>根拠なし</span>` : `<span class="trial-mini"><i>${escapeHtml(p.label)}</i><span class="trial-bar"><span style="width:${p.points ? Math.min(100, p.score / p.points * 100) : 0}%"></span></span>${p.score.toFixed(0)}/${p.points}</span>`;
+  return `<div class="trial-chip"><div class="trial-chip-head"><span>合い具合 <b>${r.total.toFixed(0)}点</b>（仮置き）</span><span class="trial-cov${r.coverage < 0.6 ? " low" : ""}">根拠カバー率 ${Math.round(r.coverage * 100)}%</span></div><div class="trial-minis">${r.parts.map(bar).join("")}</div></div>`;
+}
+function trialDetailHtml_(f) {
+  if (!trialActive_()) return "";
+  const r = trialScore_(f);
+  const rows = r.parts.map((p) => `<dt>${escapeHtml(p.label)}</dt><dd>${p.score === null ? "根拠なし（計算から外す）" : p.score.toFixed(1) + "／" + p.points + "点"}<br>` + p.detail.map((d) => `・${escapeHtml(d.label)}：${d.earned === null ? "根拠なし" : d.earned + "／" + d.points + "点"}${d.note ? "（" + escapeHtml(d.note) + "）" : ""}`).join("<br>") + "</dd>").join("");
+  const check = r.needsCheck.length ? `<p class="message-source-note">確認が必要な必須条件：${r.needsCheck.map(escapeHtml).join("、")}（根拠のタグがまだありません。対応していないということではありません）</p>` : "";
+  return `<span class="comment-heading">合い具合の試算（重みは仮置き・特性：${escapeHtml(r.profileLabel)}）</span><dl class="detail-dl"><dt>合計</dt><dd>${r.total.toFixed(0)}点／100点（根拠カバー率 ${Math.round(r.coverage * 100)}%）</dd>${rows}</dl>${check}`;
+}
+
+
+function wireTrialPanel_() {
+  const panel = document.getElementById("proTrialPanel");
+  if (!panel || panel.dataset.bound) return;
+  panel.dataset.bound = "1";
+  const t = state.trial;
+  try { const saved = JSON.parse(localStorage.getItem("shien_navi_trial_v1") || "null"); if (saved) { Object.assign(t.needs, saved.needs || {}); Object.assign(t.wants, saved.wants || {}); if (saved.profile) t.profile = saved.profile; if (saved.base) t.base = saved.base; } } catch (e) { /* noop */ }
+  const baseSel = document.getElementById("trialBase");
+  if (baseSel) { baseSel.innerHTML = Object.keys(TRIAL_BASES_).map((w) => `<option value="${w}">${w}役所付近</option>`).join(""); baseSel.value = t.base; }
+  const profSel = document.getElementById("trialProfile");
+  if (profSel) profSel.value = t.profile;
+  const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = !!v; };
+  setChk("trialNeedMedical", t.needs.medicalCare); setChk("trialNeedJushin", t.needs.jushin); setChk("trialNeedWheel", t.needs.wheelchair);
+  setChk("trialWantSat", t.wants.saturday); setChk("trialWantBath", t.wants.bathing); setChk("trialWantSmall", t.wants.small);
+  const save = () => { try { localStorage.setItem("shien_navi_trial_v1", JSON.stringify({ profile: t.profile, base: t.base, needs: t.needs, wants: t.wants })); } catch (e) { /* noop */ } };
+  const upd = () => { save(); if (t.on) render(); };
+  if (profSel) profSel.addEventListener("change", () => { t.profile = profSel.value; upd(); });
+  if (baseSel) baseSel.addEventListener("change", () => { t.base = baseSel.value; upd(); });
+  const bind = (id, obj, key) => { const el = document.getElementById(id); if (el) el.addEventListener("change", () => { obj[key] = el.checked; upd(); }); };
+  bind("trialNeedMedical", t.needs, "medicalCare"); bind("trialNeedJushin", t.needs, "jushin"); bind("trialNeedWheel", t.needs, "wheelchair");
+  bind("trialWantSat", t.wants, "saturday"); bind("trialWantBath", t.wants, "bathing"); bind("trialWantSmall", t.wants, "small");
+  const btn = document.getElementById("trialToggleBtn");
+  if (btn) { btn.textContent = t.on ? "試算をやめる" : "試算を始める"; btn.addEventListener("click", () => { t.on = !t.on; btn.textContent = t.on ? "試算をやめる" : "試算を始める"; state.started = true; render(); }); }
+}
+
 function getFilteredFacilities() {
   const kws = searchTokens();
   return state.facilities.filter((f) => {
@@ -1694,11 +1818,15 @@ function render() {
     const extras = document.getElementById("segmentExtras");
     const provPanel = document.getElementById("providerSelfPanel");
     const polPanel = document.getElementById("policyPanel");
+    const proPanel = document.getElementById("proTrialPanel");
     const showProv = seg === "provider";
     const showPol = seg === "policy" || seg === "ops";
-    if (extras) extras.classList.toggle("hidden", !(showProv || showPol));
+    const showPro = seg === "pro";
+    if (extras) extras.classList.toggle("hidden", !(showProv || showPol || showPro));
     if (provPanel) provPanel.classList.toggle("hidden", !showProv);
     if (polPanel) polPanel.classList.toggle("hidden", !showPol);
+    if (proPanel) proPanel.classList.toggle("hidden", !showPro);
+    wireTrialPanel_();
     const introPanels = { pro: "introSegPro", provider: "introSegProvider", policy: "introSegPolicy", ops: "introSegOps" };
     Object.entries(introPanels).forEach(([k, id]) => {
       const el = document.getElementById(id);
@@ -1852,7 +1980,37 @@ function render() {
     cardsView.appendChild(buildFavoritesExportPanel());
   }
   const hinted = state.activeTab === "list" ? activeHintWords() : [];
-  if (hinted.length > 0) {
+  if (trialActive_() && state.activeTab === "list") {
+    const scored = [], checks = [];
+    getFilteredFacilities().forEach((f) => {
+      const r = trialScore_(f);
+      (r.needsCheck.length ? checks : scored).push({ f, r });
+    });
+    scored.sort((x, y) => y.r.total - x.r.total);
+    scored.forEach(({ f, r }) => {
+      const card = buildFacilityCard(f);
+      const chip = document.createElement("div");
+      chip.innerHTML = trialChipHtml_(r);
+      card.insertBefore(chip.firstChild, card.firstChild);
+      cardsView.appendChild(card);
+    });
+    if (checks.length) {
+      const head = document.createElement("div");
+      head.className = "panel-card";
+      head.innerHTML = `<b>確認が必要（必須条件の根拠がまだ無い ${checks.length}件）</b><br>根拠のタグが無いだけで、対応していないということではありません。確認のうえ候補に入れてください。`;
+      cardsView.appendChild(head);
+      checks.forEach(({ f, r }) => {
+        const card = buildFacilityCard(f);
+        const chip = document.createElement("div");
+        chip.className = "trial-chip check";
+        chip.textContent = "確認が必要：" + r.needsCheck.join("、");
+        card.insertBefore(chip, card.firstChild);
+        cardsView.appendChild(card);
+      });
+    }
+    document.getElementById("resultCountText").textContent = `該当: ${scored.length + checks.length}件（試算つき）`;
+    document.getElementById("bottomCountBadge").textContent = `${scored.length + checks.length}件`;
+  } else if (hinted.length > 0) {
     renderHintGroups(cardsView, groupByHintStage(list, hinted));
   } else {
     list.forEach((f) => {
@@ -2063,6 +2221,7 @@ async function openDetailModal(f) {
       <dt>WAM公表</dt><dd>${official.wam_url ? `更新: ${escapeHtml(official.wam_updated_at || "—")}` : "掲載なし"}</dd>
       ${f.message_source_note ? `<dt>紹介文の出典</dt><dd>${escapeHtml(f.message_source_note)}</dd>` : ""}
     </dl>` : ""}
+    ${trialDetailHtml_(f)}
     ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
     <p>${escapeHtml(f.message || "")}</p>
     ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
