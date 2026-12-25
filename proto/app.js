@@ -102,6 +102,8 @@ const state = {
   selectedWards: new Set(),
   selectedServices: new Set(),
   selectedTags: new Set(),
+  excludedServices: new Set(),
+  excludedTags: new Set(),
   selectedCategories: new Set(),
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.favorites) || "[]")),
   customPlaces: JSON.parse(localStorage.getItem(STORAGE_KEYS.customKml) || "[]"),
@@ -942,6 +944,35 @@ function makeChip(item, targetSet) {
   return btn;
 }
 
+// 三状態チップ（2026-12-26、ユーザー決定）：タップで「含む→外す→解除」と切り替わる。
+// サービスと特徴タグに使う。「外す」は、その条件が付いていると分かっている事業所を外す指定。
+function makeTriChip(item, includeSet, excludeSet, family) {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.dataset.chipValue = item;
+  btn.dataset.chipFamily = family;
+  const paint = (el) => {
+    el.className = "filter-chip" + (includeSet.has(item) ? " selected" : "") + (excludeSet.has(item) ? " excluded" : "");
+    el.textContent = excludeSet.has(item) ? `− ${item}（外す）` : item;
+  };
+  paint(btn);
+  btn.addEventListener("click", () => {
+    if (includeSet.has(item)) {
+      includeSet.delete(item);
+      excludeSet.add(item);
+    } else if (excludeSet.has(item)) {
+      excludeSet.delete(item);
+    } else {
+      includeSet.add(item);
+    }
+    document.querySelectorAll("#serviceChips .filter-chip, #tagChips .filter-chip, #quickTagChips .filter-chip").forEach((el) => {
+      if (el.dataset.chipValue === item && el.dataset.chipFamily === family) paint(el);
+    });
+    render();
+  });
+  return btn;
+}
+
 function makeSubhead(text) {
   const el = document.createElement("div");
   el.className = "filter-subhead";
@@ -1015,7 +1046,7 @@ function renderServiceChips(services) {
     head.setAttribute("aria-expanded", idx === 0 ? "true" : "false");
     const wrap = document.createElement("div");
     wrap.className = "chip-wrap" + (idx === 0 ? "" : " hidden");
-    items.forEach((s) => wrap.appendChild(makeChip(s, state.selectedServices)));
+    items.forEach((s) => wrap.appendChild(makeTriChip(s, state.selectedServices, state.excludedServices, "service")));
     head.addEventListener("click", () => {
       const nowHidden = wrap.classList.toggle("hidden");
       head.setAttribute("aria-expanded", nowHidden ? "false" : "true");
@@ -1027,7 +1058,7 @@ function renderServiceChips(services) {
   if (rest.length) {
     const wrap = document.createElement("div");
     wrap.className = "chip-wrap";
-    rest.forEach((s) => wrap.appendChild(makeChip(s, state.selectedServices)));
+    rest.forEach((s) => wrap.appendChild(makeTriChip(s, state.selectedServices, state.excludedServices, "service")));
     el.appendChild(wrap);
   }
 }
@@ -1037,7 +1068,7 @@ function renderTagChips(tags, specialistSet) {
     quickEl.innerHTML = "";
     (state.config.quickTags || [])
       .filter((t) => tags.includes(t))
-      .forEach((t) => quickEl.appendChild(makeChip(t, state.selectedTags)));
+      .forEach((t) => quickEl.appendChild(makeTriChip(t, state.selectedTags, state.excludedTags, "tag")));
   }
   const el = document.getElementById("tagChips");
   el.innerHTML = "";
@@ -1059,7 +1090,7 @@ function renderTagChips(tags, specialistSet) {
     head.setAttribute("aria-expanded", idx === 0 ? "true" : "false");
     const wrap = document.createElement("div");
     wrap.className = "chip-wrap" + (idx === 0 ? "" : " hidden");
-    group.items.forEach((t) => wrap.appendChild(makeChip(t, state.selectedTags)));
+    group.items.forEach((t) => wrap.appendChild(makeTriChip(t, state.selectedTags, state.excludedTags, "tag")));
     head.addEventListener("click", () => {
       const nowHidden = wrap.classList.toggle("hidden");
       head.setAttribute("aria-expanded", nowHidden ? "false" : "true");
@@ -1263,6 +1294,15 @@ function getFilteredFacilities() {
       const fTags = new Set([...(f.tags || []), ...getSpecialistTags(f), ...getConditionTags(f)]);
       const matchesAll = [...state.selectedTags].every((t) => fTags.has(t));
       if (!matchesAll) return false;
+    }
+    if (state.excludedServices.size > 0) {
+      const hasEx = (f._normalizedServices || []).some((s) => state.excludedServices.has(s));
+      if (hasEx) return false;
+    }
+    if (state.excludedTags.size > 0) {
+      const fTags = new Set([...(f.tags || []), ...getSpecialistTags(f), ...getConditionTags(f)]);
+      const hasEx = [...state.excludedTags].some((t) => fTags.has(t));
+      if (hasEx) return false;
     }
     if (kws.length > 0) {
       const hay = hayOf(f);
@@ -1976,6 +2016,13 @@ function render() {
       state.selectedCategories = new Set();
       render();
     });
+    const clearEx = document.getElementById("clearExcludeBtn");
+    if (clearEx) clearEx.addEventListener("click", () => {
+      state.excludedServices.clear();
+      state.excludedTags.clear();
+      buildFilterChips();
+      render();
+    });
     document.querySelectorAll("[data-open-stats]").forEach((b) => {
       b.addEventListener("click", () => openStatsView());
     });
@@ -2010,12 +2057,18 @@ function render() {
     catBar.classList.toggle("hidden", !on);
     if (on) document.getElementById("activeCategoryText").textContent = `カテゴリで絞り込み中：${[...state.selectedCategories].map(catLabel_).join("、")}`;
   }
+  const exBar = document.getElementById("activeExcludeBar");
+  if (exBar) {
+    const ex = [...state.excludedServices, ...state.excludedTags];
+    exBar.classList.toggle("hidden", ex.length === 0);
+    if (ex.length) document.getElementById("activeExcludeText").textContent = `外している条件：${ex.join("、")}（この条件が付いていると分かっている事業所を外します）`;
+  }
   const careBar = document.getElementById("careLinkBar");
   if (careBar) careBar.classList.toggle("hidden", !state.selectedCategories.has("介護保険"));
 
   const startPanel = document.getElementById("startPanel");
   if (state.activeTab === "list") {
-    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0 || state.selectedCategories.size > 0;
+    const hasFilter = Boolean(state.keyword.trim()) || state.selectedWards.size > 0 || state.selectedServices.size > 0 || state.selectedTags.size > 0 || state.selectedCategories.size > 0 || state.excludedServices.size > 0 || state.excludedTags.size > 0;
     if (hasFilter) state.started = true;
     if (!state.started) {
       if (startPanel) startPanel.classList.remove("hidden");
@@ -2156,6 +2209,8 @@ function goToRelated(targetId) {
     state.selectedWards.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
+    state.excludedServices.clear();
+    state.excludedTags.clear();
     state.dismissedHints.clear();
     state.started = true; // 関連先カードを見せるため一覧表示にする
     document.getElementById("keywordInput").value = "";
@@ -2492,6 +2547,8 @@ function bindEvents() {
     state.selectedWards.clear();
     state.selectedServices.clear();
     state.selectedTags.clear();
+    state.excludedServices.clear();
+    state.excludedTags.clear();
     state.dismissedHints.clear();
     state.started = false; // リセット後は全件表示せず、開始パネルに戻す
     document.getElementById("keywordInput").value = "";
