@@ -657,6 +657,31 @@ function mergeDetailPayload_(payload) {
   _officeGroups = null; // 住所が完全になったので事業所グループを作り直す
 }
 
+// カテゴリ詳細ファイル1本を、未取得なら取得（IndexedDB→fetch）して全レコードへ統合する。
+async function loadDetailFile_(file) {
+  if (state.detailLoaded.has(file)) return;
+  if (!state.detailLoading[file]) {
+    state.detailLoading[file] = (async () => {
+      let payload = await idbGetSafe_("detail:" + file);
+      if (!payload) {
+        const res = await fetch("./data/" + file, { cache: "no-cache" });
+        if (!res.ok) throw new Error(file + ": HTTP " + res.status);
+        payload = await res.json();
+        await idbSetSafe_("detail:" + file, payload);
+        const savedCatalog = await idbGetSafe_("catalog");
+        if (savedCatalog) {
+          const files = new Set(savedCatalog.detailFiles || []);
+          files.add(file);
+          await idbSetSafe_("catalog", { ...savedCatalog, detailFiles: [...files] });
+        }
+      }
+      mergeDetailPayload_(payload);
+      state.detailLoaded.add(file);
+    })();
+  }
+  await state.detailLoading[file];
+}
+
 // その事業所のカテゴリ詳細を、未取得なら取得（IndexedDB→fetch）して
 // 統合し、統合後のレコードを返す。失敗しても索引レコードのまま返す。
 async function ensureDetailFor_(f) {
@@ -1083,7 +1108,7 @@ const TRIAL_WEIGHTS_ = {
   staffPoints: 15,
   staffTags: ["ST", "OT", "PT", "看護師", "保育士", "児童指導員", "心理士", "精神保健福祉士"],
   hopeItems: [
-    { key: "saturday", label: "土日利用", points: 10, tags: ["土日祝開所", "土曜開所"] },
+    { key: "saturday", label: "土日利用", points: 10, tags: ["土日祝開所", "土曜開所", "日曜開所"] },
     { key: "bathing", label: "入浴", points: 5, tags: ["入浴支援", "入浴"] },
     { key: "small", label: "小集団・個別", points: 5, tags: ["少人数", "個別療育"] }
   ],
@@ -1122,19 +1147,33 @@ function trialScore_(f) {
   const profile = W.profiles[t.profile];
   const tags = f.tags || [];
   const has = (tag) => tags.indexOf(tag) >= 0;
+  const qi = f.quick_info || {};
+  const qiAri = (v) => typeof v === "string" && v.indexOf("あり") === 0;
   const needsCheck = [];
-  W.mandatory.forEach((m) => { if (t.needs[m.key] && !has(m.tag)) needsCheck.push(m.label); });
+  const excluded = [];
+  W.mandatory.forEach((m) => {
+    if (!t.needs[m.key] || has(m.tag)) return;
+    if (m.key === "wheelchair") {
+      if (qiAri(qi.wheelchair)) return;
+      if (qi.wheelchair === "なし") { excluded.push(m.label); return; }
+    }
+    needsCheck.push(m.label);
+  });
   const baseItems = [];
-  baseItems.push({ label: W.pickup.label, points: W.pickup.points, earned: has(W.pickup.tag) ? W.pickup.points : null, note: has(W.pickup.tag) ? "タグ「送迎あり」" : "" });
+  const pickupHit = has(W.pickup.tag) || qiAri(qi.transport);
+  baseItems.push({ label: W.pickup.label, points: W.pickup.points, earned: pickupHit ? W.pickup.points : null, note: has(W.pickup.tag) ? "タグ「送迎あり」" : (pickupHit ? "送迎の記録あり" : "") });
   const baseCoord = TRIAL_BASES_[t.base];
   const km = (baseCoord && f.geo && typeof f.geo.lat === "number") ? trialHaversineKm_(baseCoord[0], baseCoord[1], f.geo.lat, f.geo.lng) : null;
   let distEarned = null;
   if (km !== null) { for (const b of W.distance.bands) { if (km <= b[0]) { distEarned = b[1]; break; } } }
   baseItems.push({ label: W.distance.label, points: W.distance.points, earned: distEarned, note: km !== null ? km.toFixed(1) + "km（" + t.base + "役所付近から）" : "" });
-  const staffPresent = W.staffTags.filter((x) => tags.indexOf(x) >= 0);
+  const staffText = typeof qi.staff === "string" ? qi.staff : "";
+  const staffWords = { "ST": ["ST", "言語聴覚士"], "OT": ["OT", "作業療法士"], "PT": ["PT", "理学療法士"], "看護師": ["看護師"], "保育士": ["保育士"], "児童指導員": ["児童指導員"], "心理士": ["心理士"], "精神保健福祉士": ["精神保健福祉士"] };
+  const staffHas = (x) => tags.indexOf(x) >= 0 || (staffWords[x] || []).some((w) => staffText.indexOf(w) >= 0);
+  const staffPresent = W.staffTags.filter((x) => staffHas(x));
   let staffEarned = null;
-  if (staffPresent.length) { staffEarned = 0; Object.keys(profile.staff).forEach((x) => { if (tags.indexOf(x) >= 0) staffEarned += profile.staff[x]; }); }
-  baseItems.push({ label: "専門職", points: W.staffPoints, earned: staffEarned, note: staffPresent.length ? "在籍タグ: " + staffPresent.join("・") : "" });
+  if (staffPresent.length) { staffEarned = 0; Object.keys(profile.staff).forEach((x) => { if (staffHas(x)) staffEarned += profile.staff[x]; }); }
+  baseItems.push({ label: "専門職", points: W.staffPoints, earned: staffEarned, note: staffPresent.length ? "在籍: " + staffPresent.join("・") : "" });
   const base = trialDomain_(baseItems, W.basePoints);
   const contentKeys = Object.keys(profile.content);
   const anyContent = contentKeys.some((x) => tags.indexOf(x) >= 0);
@@ -1148,7 +1187,7 @@ function trialScore_(f) {
   ];
   let total = 0, covered = 0;
   parts.forEach((p) => { p.score = p.result.score; p.detail = p.result.detail; if (p.score !== null) { total += p.score; covered += p.result.availablePoints; } });
-  return { total: Math.round(total * 10) / 10, coverage: Math.round((covered / 100) * 100) / 100, parts, needsCheck, distanceKm: km, profileLabel: profile.label };
+  return { total: Math.round(total * 10) / 10, coverage: Math.round((covered / 100) * 100) / 100, parts, needsCheck, excluded, distanceKm: km, profileLabel: profile.label };
 }
 function trialActive_() { return state.trial && state.trial.on && state.segment === "pro"; }
 function trialChipHtml_(r) {
@@ -1160,7 +1199,8 @@ function trialDetailHtml_(f) {
   const r = trialScore_(f);
   const rows = r.parts.map((p) => `<dt>${escapeHtml(p.label)}</dt><dd>${p.score === null ? "根拠なし（計算から外す）" : p.score.toFixed(1) + "／" + p.points + "点"}<br>` + p.detail.map((d) => `・${escapeHtml(d.label)}：${d.earned === null ? "根拠なし" : d.earned + "／" + d.points + "点"}${d.note ? "（" + escapeHtml(d.note) + "）" : ""}`).join("<br>") + "</dd>").join("");
   const check = r.needsCheck.length ? `<p class="message-source-note">確認が必要な必須条件：${r.needsCheck.map(escapeHtml).join("、")}（根拠のタグがまだありません。対応していないということではありません）</p>` : "";
-  return `<span class="comment-heading">合い具合の試算（重みは仮置き・特性：${escapeHtml(r.profileLabel)}）</span><dl class="detail-dl"><dt>合計</dt><dd>${r.total.toFixed(0)}点／100点（根拠カバー率 ${Math.round(r.coverage * 100)}%）</dd>${rows}</dl>${check}`;
+  const excl = (r.excluded && r.excluded.length) ? `<p class="message-source-note">対象外の必須条件：${r.excluded.map(escapeHtml).join("、")}（公表情報に「なし」と記録されています）</p>` : "";
+  return `<span class="comment-heading">合い具合の試算（重みは仮置き・特性：${escapeHtml(r.profileLabel)}）</span><dl class="detail-dl"><dt>合計</dt><dd>${r.total.toFixed(0)}点／100点（根拠カバー率 ${Math.round(r.coverage * 100)}%）</dd>${rows}</dl>${check}${excl}`;
 }
 
 
@@ -1185,7 +1225,22 @@ function wireTrialPanel_() {
   bind("trialNeedMedical", t.needs, "medicalCare"); bind("trialNeedJushin", t.needs, "jushin"); bind("trialNeedWheel", t.needs, "wheelchair");
   bind("trialWantSat", t.wants, "saturday"); bind("trialWantBath", t.wants, "bathing"); bind("trialWantSmall", t.wants, "small");
   const btn = document.getElementById("trialToggleBtn");
-  if (btn) { btn.textContent = t.on ? "試算をやめる" : "試算を始める"; btn.addEventListener("click", () => { t.on = !t.on; btn.textContent = t.on ? "試算をやめる" : "試算を始める"; state.started = true; render(); }); }
+  if (btn) { btn.textContent = t.on ? "試算をやめる" : "試算を始める"; btn.addEventListener("click", async () => {
+    t.on = !t.on;
+    state.started = true;
+    if (t.on && state.dataMode === "index") {
+      // 試算の根拠（送迎・車いす・在籍職種の記録）は詳細データ側にあるため、開始時に全カテゴリの詳細を読み込んで統合する
+      btn.textContent = "詳細データを読み込んでいます…";
+      btn.disabled = true;
+      const files = [...new Set([...Object.values(DETAIL_FILE_BY_CATEGORY), DETAIL_FILE_FALLBACK])];
+      for (const file of files) {
+        try { await loadDetailFile_(file); } catch (e) { console.warn("試算用の詳細取得に失敗:", file, e); }
+      }
+      btn.disabled = false;
+    }
+    btn.textContent = t.on ? "試算をやめる" : "試算を始める";
+    render();
+  }); }
 }
 
 function getFilteredFacilities() {
@@ -1981,10 +2036,11 @@ function render() {
   }
   const hinted = state.activeTab === "list" ? activeHintWords() : [];
   if (trialActive_() && state.activeTab === "list") {
-    const scored = [], checks = [];
+    const scored = [], checks = [], excludedList = [];
     getFilteredFacilities().forEach((f) => {
       const r = trialScore_(f);
-      (r.needsCheck.length ? checks : scored).push({ f, r });
+      if (r.excluded && r.excluded.length) excludedList.push({ f, r });
+      else (r.needsCheck.length ? checks : scored).push({ f, r });
     });
     scored.sort((x, y) => y.r.total - x.r.total);
     scored.forEach(({ f, r }) => {
@@ -2008,8 +2064,22 @@ function render() {
         cardsView.appendChild(card);
       });
     }
-    document.getElementById("resultCountText").textContent = `該当: ${scored.length + checks.length}件（試算つき）`;
-    document.getElementById("bottomCountBadge").textContent = `${scored.length + checks.length}件`;
+    if (excludedList.length) {
+      const head = document.createElement("div");
+      head.className = "panel-card";
+      head.innerHTML = `<b>対象外（必須条件の記録が「なし」の ${excludedList.length}件）</b><br>必須条件について、公表情報に「なし」と記録されている事業所です。`;
+      cardsView.appendChild(head);
+      excludedList.forEach(({ f, r }) => {
+        const card = buildFacilityCard(f);
+        const chip = document.createElement("div");
+        chip.className = "trial-chip check";
+        chip.textContent = "対象外：" + r.excluded.join("、") + "（記録では「なし」）";
+        card.insertBefore(chip, card.firstChild);
+        cardsView.appendChild(card);
+      });
+    }
+    document.getElementById("resultCountText").textContent = `該当: ${scored.length + checks.length + excludedList.length}件（試算つき）`;
+    document.getElementById("bottomCountBadge").textContent = `${scored.length + checks.length + excludedList.length}件`;
   } else if (hinted.length > 0) {
     renderHintGroups(cardsView, groupByHintStage(list, hinted));
   } else {
