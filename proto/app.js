@@ -1859,6 +1859,13 @@ function render() {
   // 初期表示：条件が選ばれるまでは全件カードを出さず、開始パネル（エリア選択）を出す。
   // 位置情報ベース初期表示＋区空欄（全域対象）の常時表示は2026-12-13の表示設計の決定。
 
+  // カテゴリの表示名：本人・家族区分では「障害児対象」を入口の言葉にそろえて
+  // 「子どもの発達・子育て」と出す（2026-12-26、ユーザー決定）。データ側の値は変えない。
+  function catLabel_(cat) {
+    if (state.segment === "self" && cat === "障害児対象") return "子どもの発達・子育て";
+    return cat;
+  }
+
   // 使う人の区分（全体設計方針§2-1）：端末内にだけ保存し、画面の出し方を変える。
   // 文字の大きさは区分を選んだ瞬間だけ合わせる（renderのたびに強制すると、
   // 本人が「文字：標準」に戻しても次の描画で大きめに戻ってしまうため）。
@@ -1891,6 +1898,9 @@ function render() {
       const on = b.dataset.segment === seg;
       b.classList.toggle("segment-active", on);
       b.setAttribute("aria-pressed", String(on));
+    });
+    document.querySelectorAll("[data-cat-label]").forEach((el) => {
+      el.textContent = catLabel_(el.getAttribute("data-cat-label"));
     });
     if (justChosen || !document.body.dataset.segmentInit) {
       document.body.dataset.segmentInit = "1";
@@ -1998,7 +2008,7 @@ function render() {
   if (catBar) {
     const on = state.selectedCategories.size > 0;
     catBar.classList.toggle("hidden", !on);
-    if (on) document.getElementById("activeCategoryText").textContent = `カテゴリで絞り込み中：${[...state.selectedCategories].join("、")}`;
+    if (on) document.getElementById("activeCategoryText").textContent = `カテゴリで絞り込み中：${[...state.selectedCategories].map(catLabel_).join("、")}`;
   }
   const careBar = document.getElementById("careLinkBar");
   if (careBar) careBar.classList.toggle("hidden", !state.selectedCategories.has("介護保険"));
@@ -2915,7 +2925,7 @@ function spRenderTop() {
   body.innerHTML = `
     <section class="sp-block">
       <h3>計画相談支援とは</h3>
-      <p>障害福祉サービスや障害児のサービスを使うには、サービス等利用計画が要ります。作り方は2つあります。</p>
+      <p>障害福祉サービスやお子さんのサービスを使うには、サービス等利用計画が要ります。作り方は2つあります。</p>
       <ul class="sp-list">
         <li><strong>計画相談</strong>：相談支援事業所の専門員（相談支援専門員）が、本人・家族の話を聞いて計画を作ります。費用はかかりません。困ったときの相談相手にもなります。</li>
         <li><strong>セルフプラン</strong>：本人や家族が自分で計画を作ります。自分で決めたい人に向いています。</li>
