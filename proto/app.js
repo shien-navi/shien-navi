@@ -2364,7 +2364,6 @@ async function openDetailModal(f) {
       <dt>WAM公表</dt><dd>${official.wam_url ? `更新: ${escapeHtml(official.wam_updated_at || "—")}` : "掲載なし"}</dd>
       ${f.message_source_note ? `<dt>紹介文の出典</dt><dd>${escapeHtml(f.message_source_note)}</dd>` : ""}
     </dl>` : ""}
-    ${trialDetailHtml_(f)}
     ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
     <p>${escapeHtml(f.message || "")}</p>
     ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
@@ -2427,6 +2426,7 @@ async function openDetailModal(f) {
           }</dd>`
       }
     </dl>
+    ${trialDetailHtml_(f)}
   `;
 
   document.querySelectorAll("#modalBody .svc-help-btn").forEach((btn) => {
