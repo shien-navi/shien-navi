@@ -253,23 +253,35 @@ const TROUBLE_HINTS = [
   ] },
   // 暴力・虐待（事例1・2・3・4。危機の言葉は緊急の窓口を最上位にする）
   { words: ["暴力", "他害", "殴られる", "叩かれる", "dv"], targets: [
-    { stage: "S0", categories: ["公的機関・窓口"] },
+    { stage: "S0", names: ["虐待防止センター", "こども家庭センター", "配偶者暴力", "女性家庭センター", "DV相談プラス"] },
     { stage: "S3", services: ["短期入所", "施設入所支援"] }
   ] },
   { words: ["虐待"], targets: [
-    { stage: "S0", categories: ["公的機関・窓口"] }
+    { stage: "S0", names: ["虐待防止センター", "こども家庭センター", "高齢者虐待"] },
+    { stage: "S1", services: ["地域包括支援センター・介護予防支援事業所"] }
   ] },
   // 自傷・緊急（事例2・5）
   { words: ["自傷", "リストカット", "死にたい", "消えたい", "過剰摂取"], targets: [
-    { stage: "S0", categories: ["公的機関・窓口", "災害・緊急"] },
+    { stage: "S0", names: ["こころといのち", "いのちと心のサポートダイヤル", "よりそいホットライン", "いのちの電話", "いのちSOS"] },
     { stage: "S3", services: ["訪問看護"] }
   ] },
   { words: ["警察", "通報", "救急"], targets: [
-    { stage: "S0", categories: ["災害・緊急", "公的機関・窓口"] }
+    { stage: "S0", services: ["緊急通報・災害情報"], names: ["救急安心センター", "精神科救急", "警察署", "警察本部", "虐待防止センター", "こども家庭センター"] }
   ] },
   { words: ["夜間", "緊急時"], targets: [
-    { stage: "S0", categories: ["災害・緊急"] },
+    { stage: "S0", services: ["緊急通報・災害情報"], names: ["救急安心センター", "精神科救急"] },
     { stage: "S3", services: ["訪問看護", "地域定着支援"] }
+  ] },
+  // 緊急（2026-12-26新設。S0はカテゴリ丸ごとでなく名指しにする。
+  // 帯のボタンもこの検索へつなぐ）
+  { words: ["緊急", "急ぐ", "助けて", "倒れている", "行き倒れ", "急病", "けが", "ケガ", "意識がない"], targets: [
+    { stage: "S0", services: ["緊急通報・災害情報"], names: ["救急安心センター", "精神科救急", "警察署", "警察本部", "虐待防止センター", "こども家庭センター", "お問い合わせセンター"] },
+    { stage: "S3", services: ["短期入所"] }
+  ] },
+  // 行方不明（2026-12-26新設）
+  { words: ["行方不明", "迷子", "徘徊", "いなくなった", "帰ってこない"], targets: [
+    { stage: "S0", names: ["警察署", "警察本部", "行方不明者相談", "高齢者安心登録事業", "みまもりシール"] },
+    { stage: "S1", services: ["地域包括支援センター・介護予防支援事業所"] }
   ] }
 ];
 
@@ -2018,6 +2030,15 @@ function render() {
         const app = document.getElementById("appView");
         if (app) app.scrollIntoView({ behavior: "smooth" });
       });
+    });
+    const emBtn = document.getElementById("emergencyStripBtn");
+    if (emBtn) emBtn.addEventListener("click", () => {
+      const ki = document.getElementById("keywordInput");
+      if (ki) { ki.value = "緊急"; ki.dispatchEvent(new Event("input", { bubbles: true })); }
+      state.started = true;
+      render();
+      const app = document.getElementById("appView");
+      if (app) app.scrollIntoView({ behavior: "smooth" });
     });
     const clearCat = document.getElementById("clearCategoryBtn");
     if (clearCat) clearCat.addEventListener("click", () => {
