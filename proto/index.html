@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261225e" />
+  <link rel="stylesheet" href="styles.css?v=20261225f" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -100,7 +100,8 @@
       <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
       <h3 id="providerInfoTitle">事業所の皆さまへ</h3>
       <p>掲載中の情報を、事業所ご自身で登録・更新できます。</p>
-      <div id="providerInfoBody">
+      <p><button type="button" id="providerInfoToggle" class="btn-secondary" aria-expanded="false">登録・更新のしかたを開く</button></p>
+      <div id="providerInfoBody" hidden>
         <h4 class="provider-label">障害児通所支援事業所の皆さまへ</h4>
         <p>掲載情報の登録・更新は、フォームからお願いします。</p>
         <p><a class="btn-secondary provider-form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォームを開く</a></p>
@@ -485,6 +486,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261225e"></script>
+  <script src="app.js?v=20261225f"></script>
 </body>
 </html>
