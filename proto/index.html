@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261226a" />
+  <link rel="stylesheet" href="styles.css?v=20261226b" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -163,6 +163,8 @@
         <div id="wardChips" class="chip-groups"></div>
       </div>
 
+      <p class="meta-muted">支援の種類と特徴タグのチップは、タップするたびに「含む → 外す → 解除」と切り替わります。「外す」は、その条件が付いていると分かっている事業所を外す指定です。</p>
+
       <div class="filter-group">
         <span class="filter-label">支援の種類</span>
         <div id="serviceChips" class="chip-groups"></div>
@@ -269,6 +271,10 @@
       <div id="activeCategoryBar" class="active-category-bar hidden">
         <span id="activeCategoryText"></span>
         <button type="button" id="clearCategoryBtn" class="btn-secondary">絞り込みを解除</button>
+      </div>
+      <div id="activeExcludeBar" class="active-category-bar hidden">
+        <span id="activeExcludeText"></span>
+        <button type="button" id="clearExcludeBtn" class="btn-secondary">外すのをやめる</button>
       </div>
       <div id="careLinkBar" class="active-category-bar hidden">
         <span>介護サービスの詳しい情報と検索は、神戸市の公式情報サイトでも探せます。</span>
@@ -486,6 +492,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261226a"></script>
+  <script src="app.js?v=20261226b"></script>
 </body>
 </html>
