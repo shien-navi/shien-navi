@@ -1221,6 +1221,14 @@ function trialScore_(f) {
   return { total: Math.round(total * 10) / 10, coverage: Math.round((covered / 100) * 100) / 100, parts, needsCheck, excluded, distanceKm: km, profileLabel: profile.label };
 }
 function trialActive_() { return state.trial && state.trial.on && state.segment === "pro"; }
+// 試算チップはカードの末尾（アクション行の直前）に置く（2026-12-26、ユーザー指摘：
+// カードトップではなく下の方が見やすい）。候補・確認が必要・対象外の3区分共通。
+function placeTrialChip_(card, chipEl) {
+  const actions = card.querySelector(".card-actions");
+  if (actions) card.insertBefore(chipEl, actions);
+  else card.appendChild(chipEl);
+}
+
 function trialChipHtml_(r) {
   const bar = (p) => p.score === null ? `<span class="trial-mini"><i>${escapeHtml(p.label)}</i>根拠なし</span>` : `<span class="trial-mini"><i>${escapeHtml(p.label)}</i><span class="trial-bar"><span style="width:${p.points ? Math.min(100, p.score / p.points * 100) : 0}%"></span></span>${p.score.toFixed(0)}/${p.points}</span>`;
   return `<div class="trial-chip"><div class="trial-chip-head"><span>合い具合 <b>${r.total.toFixed(0)}点</b>（仮置き）</span><span class="trial-cov${r.coverage < 0.6 ? " low" : ""}">根拠カバー率 ${Math.round(r.coverage * 100)}%</span></div><div class="trial-minis">${r.parts.map(bar).join("")}</div></div>`;
@@ -2110,7 +2118,7 @@ function render() {
       const card = buildFacilityCard(f);
       const chip = document.createElement("div");
       chip.innerHTML = trialChipHtml_(r);
-      card.insertBefore(chip.firstChild, card.firstChild);
+      placeTrialChip_(card, chip.firstChild);
       cardsView.appendChild(card);
     });
     if (checks.length) {
@@ -2123,7 +2131,7 @@ function render() {
         const chip = document.createElement("div");
         chip.className = "trial-chip check";
         chip.textContent = "確認が必要：" + r.needsCheck.join("、");
-        card.insertBefore(chip, card.firstChild);
+        placeTrialChip_(card, chip);
         cardsView.appendChild(card);
       });
     }
@@ -2137,7 +2145,7 @@ function render() {
         const chip = document.createElement("div");
         chip.className = "trial-chip check";
         chip.textContent = "対象外：" + r.excluded.join("、") + "（記録では「なし」）";
-        card.insertBefore(chip, card.firstChild);
+        placeTrialChip_(card, chip);
         cardsView.appendChild(card);
       });
     }
