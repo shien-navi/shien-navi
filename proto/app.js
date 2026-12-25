@@ -2358,30 +2358,24 @@ async function openDetailModal(f) {
     ["平日", hours.weekday], ["土曜", hours.saturday], ["日曜", hours.sunday], ["祝日", hours.holiday],
   ].filter(([, v]) => v).map(([k, v]) => `${k} ${v}`).join(" / ");
   document.getElementById("modalBody").innerHTML = `
-    ${state.segment === "pro" ? `<span class="comment-heading">専門職向け情報</span><dl class="detail-dl">
-      ${f.corporation_name ? `<dt>運営法人</dt><dd>${escapeHtml(f.corporation_name)}</dd>` : ""}
-      <dt>事業所番号</dt><dd>${f.facility_no ? escapeHtml(String(f.facility_no).slice(-10)) : "—"}</dd>
-      <dt>WAM公表</dt><dd>${official.wam_url ? `更新: ${escapeHtml(official.wam_updated_at || "—")}` : "掲載なし"}</dd>
-      ${f.message_source_note ? `<dt>紹介文の出典</dt><dd>${escapeHtml(f.message_source_note)}</dd>` : ""}
-    </dl>` : ""}
-    ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
-    <p>${escapeHtml(f.message || "")}</p>
-    ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
-    ${f.service_type === "保育園・幼稚園（受け入れを掲げている園）" ? `<p class="message-source-note">受け入れは、お子さんの状況と園の空きで決まります。まずは園に電話で相談してください。ここに載っていない園が、受け入れていないということではありません。掲げている園だけを集めています。</p>` : ""}
-    ${officeNote ? `<span class="comment-heading">多機能型事業所</span><p>${escapeHtml(officeNote.note)}</p><p class="message-source-note">${escapeHtml(officeNote.source)}</p>` : ""}
+    <div class="card-service-line">
+      <span class="service-label">サービス種類</span>
+      <span class="service-names">${serviceNames.length ? serviceNames.map((s) => `${escapeHtml(s)}${SERVICE_DESCRIPTIONS[s] ? ` <button type="button" class="svc-help-btn" data-svc="${escapeHtml(s)}" aria-label="${escapeHtml(s)}の説明">?</button>` : ""}`).join("、") : "—"}</span>
+    </div>
+    <p class="svc-help-text hidden" id="svcHelpText"></p>
     <div class="modal-actions-row">
       ${telHref ? `<a href="${telHref}" class="action-btn action-call"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
       <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ</a>
       <a href="${buildStreetViewUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">👁 ストリートビュー</a>
       <a href="${buildLineShareUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">💬 LINE共有</a>
     </div>
+    ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
+    <p>${escapeHtml(f.message || "")}</p>
+    ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
+    ${f.service_type === "保育園・幼稚園（受け入れを掲げている園）" ? `<p class="message-source-note">受け入れは、お子さんの状況と園の空きで決まります。まずは園に電話で相談してください。ここに載っていない園が、受け入れていないということではありません。掲げている園だけを集めています。</p>` : ""}
+    ${officeNote ? `<span class="comment-heading">多機能型事業所</span><p>${escapeHtml(officeNote.note)}</p><p class="message-source-note">${escapeHtml(officeNote.source)}</p>` : ""}
     <dl class="detail-dl">
-      ${f.corporation_name ? `<dt>運営法人</dt><dd>${escapeHtml(f.corporation_name)}</dd>` : ""}
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
-      <dt>電話番号</dt><dd>${escapeHtml(f.phone || "—")}</dd>
-      ${f.email ? `<dt>メール</dt><dd><a href="mailto:${escapeHtml(f.email)}">${escapeHtml(f.email)}</a></dd>` : ""}
-      ${f.fax ? `<dt>FAX</dt><dd>${escapeHtml(f.fax)}</dd>` : ""}
-      <dt>サービス種類</dt><dd>${serviceNames.length ? serviceNames.map((s) => `${escapeHtml(s)}${SERVICE_DESCRIPTIONS[s] ? ` <button type="button" class="svc-help-btn" data-svc="${escapeHtml(s)}" aria-label="${escapeHtml(s)}の説明">?</button>` : ""}`).join("、") : "—"}<p class="svc-help-text hidden" id="svcHelpText"></p></dd>
       ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
       ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
@@ -2402,7 +2396,7 @@ async function openDetailModal(f) {
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
       ${!["児童発達支援", "放課後等デイサービス", "保育所等訪問支援"].includes(f.service_type) ? "" : `<dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
       <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>`}
-      <dt>タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
+      <dt>特徴タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
       ${
         Array.isArray(f.related_services) && f.related_services.length > 0
           ? `<dt>他サービス</dt><dd><div class="related-buttons">${f.related_services.map((rel) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(rel.resource_id)}">${escapeHtml(rel.service_type)}</button>`).join("")}</div></dd>`
@@ -2413,6 +2407,10 @@ async function openDetailModal(f) {
           ? `<dt>同じ事業所のサービス</dt><dd><div class="related-buttons">${siblings.map((s) => `<button type="button" class="related-btn" data-target-id="${escapeHtml(s.resource_id)}">${escapeHtml(s.name !== f.name ? `${s.service_type}（${s.name}）` : s.service_type)}</button>`).join("")}</div></dd>`
           : ""
       }
+      ${f.corporation_name ? `<dt>運営法人</dt><dd>${escapeHtml(f.corporation_name)}</dd>` : ""}
+      <dt>電話番号</dt><dd>${escapeHtml(f.phone || "—")}</dd>
+      ${f.email ? `<dt>メール</dt><dd><a href="mailto:${escapeHtml(f.email)}">${escapeHtml(f.email)}</a></dd>` : ""}
+      ${f.fax ? `<dt>FAX</dt><dd>${escapeHtml(f.fax)}</dd>` : ""}
       ${f.url ? `<dt>ホームページ</dt><dd>${(Array.isArray(f.url) ? f.url : [f.url]).map((u) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)}</a>`).join("<br>")}</dd>` : ""}
       ${Array.isArray(f.sns) && f.sns.length > 0 ? `<dt>SNS</dt><dd>${f.sns.map((s) => s.url ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.type)}</a>` : `${escapeHtml(s.type)}（${escapeHtml(s.label || "")}）`).join(" / ")}</dd>` : ""}
       ${f.category === "公的機関・窓口" || f.service_type === "保育園・幼稚園（受け入れを掲げている園）"
