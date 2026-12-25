@@ -1041,7 +1041,7 @@ button.hint-group-head { cursor: pointer; }
 .trial-checks { border: 1px solid #e8e2da; border-radius: 10px; padding: 8px 10px; display: flex; gap: 14px; flex-wrap: wrap; }
 .trial-checks legend { font-size: 12px; padding: 0 4px; }
 .trial-checks label { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; }
-.trial-chip { background: #f6fbf3; border: 1px solid #cfe3c2; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
+.trial-chip { background: #f6fbf3; border: 1px solid #cfe3c2; border-radius: 10px; padding: 8px 10px; margin-top: 8px; }
 .trial-chip.check { background: #fff8e6; border-color: #f0dfa8; font-size: 12px; }
 .trial-chip-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
 .trial-cov { font-size: 11px; background: #eef4e8; border-radius: 99px; padding: 2px 8px; }
