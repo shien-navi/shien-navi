@@ -341,6 +341,13 @@ input[type="search"] {
   color: #ffffff;
 }
 
+.filter-chip.excluded {
+  background: var(--surface-muted, #f3f3f3);
+  border-style: dashed;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
 .drawer-footer {
   display: flex;
   gap: 8px;
