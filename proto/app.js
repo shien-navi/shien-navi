@@ -1949,7 +1949,7 @@ function render() {
     if (polPanel) polPanel.classList.toggle("hidden", !showPol);
     if (proPanel) proPanel.classList.toggle("hidden", !showPro);
     wireTrialPanel_();
-    const introPanels = { pro: "introSegPro", provider: "introSegProvider", policy: "introSegPolicy", ops: "introSegOps" };
+    const introPanels = { self: "introSegSelf", pro: "introSegPro", provider: "introSegProvider", policy: "introSegPolicy", ops: "introSegOps" };
     Object.entries(introPanels).forEach(([k, id]) => {
       const el = document.getElementById(id);
       if (el) el.classList.toggle("hidden", seg !== k);
@@ -2357,6 +2357,11 @@ async function openDetailModal(f) {
   f = (await ensureDetailFor_(f)) || f;
   const qi = f.quick_info || {};
   const official = f.official || {};
+  const WAM_TARGET_TYPES = ["計画相談支援", "障害児相談支援", "地域移行支援", "地域定着支援"];
+  const isWamTarget =
+    f.category === "障害福祉サービス" ||
+    f.category === "障害児対象" ||
+    (f.category === "相談・支援計画作成" && WAM_TARGET_TYPES.includes(f.service_type));
   const serviceNames = f._normalizedServices || [];
   const specialistTags = getSpecialistTags(f);
   const officeGroup = officeGroupOf(f);
@@ -2438,11 +2443,15 @@ async function openDetailModal(f) {
         ? (official.wam_url
             ? `<dt>自治体ホームページ</dt><dd><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">自治体ホームページを開く</a></dd>`
             : "")
-        : `<dt>WAM情報</dt><dd>${
-            official.wam_url
-              ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
-              : "掲載なし"
-          }</dd>`
+        : isWamTarget
+          ? `<dt>WAM情報</dt><dd>${
+              official.wam_url
+                ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
+                : "掲載なし"
+            }</dd>`
+          : (official.wam_url
+              ? `<dt>情報源</dt><dd><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">情報源のページを開く</a></dd>`
+              : "")
       }
     </dl>
     ${trialDetailHtml_(f)}
