@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261226f" />
+  <link rel="stylesheet" href="styles.css?v=20261226g" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -19,6 +19,78 @@
       <span>急ぐとき・緊急のとき</span>
       <button type="button" class="btn-secondary" id="emergencyStripBtn">緊急の窓口・連絡先を見る</button>
     </div>
+
+    <div class="intro-segment" aria-label="使う人の区分">
+      <p class="intro-segment-lead">使う人に合わせて、表示を変えます。</p>
+      <div class="intro-segment-btns">
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="self">本人・家族</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="pro">専門職・相談員</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="provider">事業所</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="policy">地域づくり・政策</button>
+        <button type="button" class="btn-secondary intro-segment-btn" data-segment="ops">運営</button>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegPro">
+        <p>専門職・相談員の表示では、事業所の詳細に運営法人・事業所番号・WAM公表の更新日・情報の出典を先に表示します。候補の根拠まで見て選べます。</p>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegProvider">
+        <p>事業所の方は、掲載中の情報をご自身で登録・更新できます。</p>
+      <h3 id="providerInfoTitle">事業所の皆さまへ</h3>
+      <p>掲載中の情報を、事業所ご自身で登録・更新できます。</p>
+      <p><button type="button" id="providerInfoToggle" class="btn-secondary" aria-expanded="false">登録・更新のしかたを開く</button></p>
+      <div id="providerInfoBody" hidden>
+        <h4 class="provider-label">障害児通所支援事業所の皆さまへ</h4>
+        <p>掲載情報の登録・更新は、フォームからお願いします。</p>
+        <p><a class="btn-secondary provider-form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォームを開く</a></p>
+        <div class="form3-lookup">
+          <h4 class="provider-label">就労系事業所の皆さまへ</h4>
+          <p>募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <input id="form3NumberInput" type="text" inputmode="numeric" autocomplete="off" placeholder="事業所番号（10桁）" size="18" />
+            <button type="button" id="form3SearchBtn" class="btn-secondary">事業所を探す</button>
+          </div>
+          <div id="form3Result" aria-live="polite" style="margin-top:8px;"></div>
+        </div>
+      </div>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegPolicy">
+        <p>地域づくり・政策の表示では、区ごと・種類ごとの掲載件数と、資源の薄い領域（空白）を見る集計が使えます。</p>
+        <p><button type="button" class="btn-secondary" data-open-stats="1">掲載状況の集計を見る</button></p>
+      </div>
+      <div class="intro-segment-panel hidden" id="introSegOps">
+        <p>運営の表示では、掲載状況の集計が使えます。</p>
+        <p><button type="button" class="btn-secondary" data-open-stats="1">掲載状況の集計を見る</button></p>
+      </div>
+    </div>
+
+    <div class="intro-cta">
+      <a class="btn-primary btn-large" href="#appView">支援先を探す</a>
+      <p class="intro-note">掲載中の支援先一覧へ進みます</p>
+    </div>
+
+    <section class="intro-section intro-needs">
+      <h2>困りごとから探す</h2>
+      <div class="needs-grid">
+        <button type="button" class="needs-item needs-btn" data-goto-category="障害児対象"><strong>子どもの発達・子育て</strong><span>児童発達支援、放課後等デイサービス、保育所等訪問支援、子育ての相談先</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="障害福祉サービス"><strong>障害のある方の暮らし</strong><span>自宅への訪問、日中の活動、グループホームなどの住まい、働く場、計画相談</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="介護保険"><strong>介護が必要になったとき</strong><span>ケアマネジャー（居宅介護支援）、訪問看護、あんしんすこやかセンター</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="相談・支援計画作成"><strong>まず相談したいとき</strong><span>行政の窓口、相談機関、家族会・当事者団体</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="居場所・交流"><strong>近所で集える場所</strong><span>地域の居場所、児童館、サロンなどの交流の場</span></button>
+        <button type="button" class="needs-item needs-btn" data-goto-category="災害・緊急"><strong>災害・緊急のとき</strong><span>福祉避難所、緊急の連絡先</span></button>
+      </div>
+    </section>
+
+    <section class="intro-section intro-summary">
+      <h2>何が載っていて、何ができるか</h2>
+      <h3>こんなときに使えます</h3>
+      <p>神戸市全域を中心に <span data-intro-count>4,674</span>件を掲載しています（1事業所 × 1サービス種別 ＝ 1件として数えています）。</p>
+      <h3>できること</h3>
+      <ul>
+        <li>キーワード・区・支援の種類・タグ（送迎／車いす／専門職／医療的ケアなど）で絞り込む</li>
+        <li>カードで特徴を比べ、開くと住所・電話・利用時間・定員などを確認する</li>
+        <li>同じ場所のサービスは「併設サービス」、離れた場所の同じ法人のサービスは「同一法人のサービス」から移動する</li>
+      </ul>
+      <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
+    </section>
 
     <div class="news-box">
       <h2>新着情報</h2>
@@ -45,79 +117,7 @@
       <button type="button" id="newsArchiveBtn" class="btn-secondary news-more-btn">過去のお知らせを見る</button>
     </div>
 
-    <section class="intro-section intro-needs">
-      <h2>困りごとから探す</h2>
-      <div class="needs-grid">
-        <button type="button" class="needs-item needs-btn" data-goto-category="障害児対象"><strong>子どもの発達・子育て</strong><span>児童発達支援、放課後等デイサービス、保育所等訪問支援、子育ての相談先</span></button>
-        <button type="button" class="needs-item needs-btn" data-goto-category="障害福祉サービス"><strong>障害のある方の暮らし</strong><span>自宅への訪問、日中の活動、グループホームなどの住まい、働く場、計画相談</span></button>
-        <button type="button" class="needs-item needs-btn" data-goto-category="介護保険"><strong>介護が必要になったとき</strong><span>ケアマネジャー（居宅介護支援）、訪問看護、あんしんすこやかセンター</span></button>
-        <button type="button" class="needs-item needs-btn" data-goto-category="相談・支援計画作成"><strong>まず相談したいとき</strong><span>行政の窓口、相談機関、家族会・当事者団体</span></button>
-        <button type="button" class="needs-item needs-btn" data-goto-category="居場所・交流"><strong>近所で集える場所</strong><span>地域の居場所、児童館、サロンなどの交流の場</span></button>
-        <button type="button" class="needs-item needs-btn" data-goto-category="災害・緊急"><strong>災害・緊急のとき</strong><span>福祉避難所、緊急の連絡先</span></button>
-      </div>
-    </section>
-
-    <div class="intro-segment" aria-label="使う人の区分">
-      <p class="intro-segment-lead">使う人に合わせて、表示を変えます。</p>
-      <div class="intro-segment-btns">
-        <button type="button" class="btn-secondary intro-segment-btn" data-segment="self">本人・家族</button>
-        <button type="button" class="btn-secondary intro-segment-btn" data-segment="pro">専門職・相談員</button>
-        <button type="button" class="btn-secondary intro-segment-btn" data-segment="provider">事業所</button>
-        <button type="button" class="btn-secondary intro-segment-btn" data-segment="policy">地域づくり・政策</button>
-        <button type="button" class="btn-secondary intro-segment-btn" data-segment="ops">運営</button>
-      </div>
-      <div class="intro-segment-panel hidden" id="introSegPro">
-        <p>専門職・相談員の表示では、事業所の詳細に運営法人・事業所番号・WAM公表の更新日・情報の出典を先に表示します。候補の根拠まで見て選べます。</p>
-      </div>
-      <div class="intro-segment-panel hidden" id="introSegProvider">
-        <p>事業所の方は、掲載中の情報をご自身で登録・更新できます。<a href="#providerInfoTitle">下の「事業所の皆さまへ」</a>から始められます。</p>
-      </div>
-      <div class="intro-segment-panel hidden" id="introSegPolicy">
-        <p>地域づくり・政策の表示では、区ごと・種類ごとの掲載件数と、資源の薄い領域（空白）を見る集計が使えます。</p>
-        <p><button type="button" class="btn-secondary" data-open-stats="1">掲載状況の集計を見る</button></p>
-      </div>
-      <div class="intro-segment-panel hidden" id="introSegOps">
-        <p>運営の表示では、掲載状況の集計と<a href="./admin.html">管理者画面</a>が使えます。</p>
-        <p><button type="button" class="btn-secondary" data-open-stats="1">掲載状況の集計を見る</button></p>
-      </div>
-    </div>
-
-    <div class="intro-cta">
-      <a class="btn-primary btn-large" href="#appView">支援先を探す</a>
-      <p class="intro-note">掲載中の支援先一覧へ進みます</p>
-    </div>
-
-    <section class="intro-section intro-summary">
-      <h2>何が載っていて、何ができるか</h2>
-      <h3>こんなときに使えます</h3>
-      <p>神戸市全域を中心に <span data-intro-count>4,674</span>件を掲載しています（1事業所 × 1サービス種別 ＝ 1件として数えています）。</p>
-      <h3>できること</h3>
-      <ul>
-        <li>キーワード・区・支援の種類・タグ（送迎／車いす／専門職／医療的ケアなど）で絞り込む</li>
-        <li>カードで特徴を比べ、開くと住所・電話・利用時間・定員などを確認する</li>
-        <li>同じ場所のサービスは「併設サービス」、離れた場所の同じ法人のサービスは「同一法人のサービス」から移動する</li>
-      </ul>
-      <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
-      <h3 id="providerInfoTitle">事業所の皆さまへ</h3>
-      <p>掲載中の情報を、事業所ご自身で登録・更新できます。</p>
-      <p><button type="button" id="providerInfoToggle" class="btn-secondary" aria-expanded="false">登録・更新のしかたを開く</button></p>
-      <div id="providerInfoBody" hidden>
-        <h4 class="provider-label">障害児通所支援事業所の皆さまへ</h4>
-        <p>掲載情報の登録・更新は、フォームからお願いします。</p>
-        <p><a class="btn-secondary provider-form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォームを開く</a></p>
-        <div class="form3-lookup">
-          <h4 class="provider-label">就労系事業所の皆さまへ</h4>
-          <p>募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-            <input id="form3NumberInput" type="text" inputmode="numeric" autocomplete="off" placeholder="事業所番号（10桁）" size="18" />
-            <button type="button" id="form3SearchBtn" class="btn-secondary">事業所を探す</button>
-          </div>
-          <div id="form3Result" aria-live="polite" style="margin-top:8px;"></div>
-        </div>
-      </div>
-    </section>
-
-    <p class="intro-footer"><a href="./terms.html">利用規約</a>　<a href="./admin.html">管理者画面</a></p>
+    <p class="intro-footer"><a href="./terms.html">利用規約</a></p>
   </section>
 
   <header class="app-header" id="appView">
@@ -492,6 +492,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261226f"></script>
+  <script src="app.js?v=20261226h"></script>
 </body>
 </html>
