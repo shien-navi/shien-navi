@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261226g" />
+  <link rel="stylesheet" href="styles.css?v=20261226i" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -15,11 +15,6 @@
       <p class="intro-subtitle">― 利用者のニーズに合うサービスを探すための、地域資源ナビゲーション ―</p>
     </div>
 
-    <div class="emergency-strip">
-      <span>急ぐとき・緊急のとき</span>
-      <button type="button" class="btn-secondary" id="emergencyStripBtn">緊急の窓口・連絡先を見る</button>
-    </div>
-
     <div class="intro-segment" aria-label="使う人の区分">
       <p class="intro-segment-lead">使う人に合わせて、表示を変えます。</p>
       <div class="intro-segment-btns">
@@ -28,6 +23,16 @@
         <button type="button" class="btn-secondary intro-segment-btn" data-segment="provider">事業所</button>
         <button type="button" class="btn-secondary intro-segment-btn" data-segment="policy">地域づくり・政策</button>
         <button type="button" class="btn-secondary intro-segment-btn" data-segment="ops">運営</button>
+      </div>
+      <p class="intro-usage"><button type="button" id="openAboutBtn" class="btn-secondary">くわしい使い方（このナビについて・タグの凡例）</button></p>
+      <div class="intro-segment-panel hidden" id="introSegSelf">
+        <p><strong>このナビでできること</strong></p>
+        <ul>
+          <li><ruby>困<rt>こま</rt></ruby>りごとから、<ruby>相談<rt>そうだん</rt></ruby>できる<ruby>窓口<rt>まどぐち</rt></ruby>やサービスを<ruby>探<rt>さが</rt></ruby>せます。</li>
+          <li><ruby>送迎<rt>そうげい</rt></ruby>がある、土曜日に開いているなど、<ruby>条件<rt>じょうけん</rt></ruby>で絞れます。</li>
+          <li>気になる<ruby>事業所<rt>じぎょうしょ</rt></ruby>には、そのまま電話をかけられます。</li>
+          <li>自分で<ruby>計画<rt>けいかく</rt></ruby>を作る「セルフプラン」の<ruby>案内<rt>あんない</rt></ruby>もあります。</li>
+        </ul>
       </div>
       <div class="intro-segment-panel hidden" id="introSegPro">
         <p>専門職・相談員の表示では、事業所の詳細に運営法人・事業所番号・WAM公表の更新日・情報の出典を先に表示します。候補の根拠まで見て選べます。</p>
@@ -67,6 +72,11 @@
       <p class="intro-note">掲載中の支援先一覧へ進みます</p>
     </div>
 
+    <div class="emergency-strip">
+      <span>急ぐとき・緊急のとき</span>
+      <button type="button" class="btn-secondary" id="emergencyStripBtn">緊急の窓口・連絡先を見る</button>
+    </div>
+
     <section class="intro-section intro-needs">
       <h2>困りごとから探す</h2>
       <div class="needs-grid">
@@ -77,19 +87,6 @@
         <button type="button" class="needs-item needs-btn" data-goto-category="居場所・交流"><strong>近所で集える場所</strong><span>地域の居場所、児童館、サロンなどの交流の場</span></button>
         <button type="button" class="needs-item needs-btn" data-goto-category="災害・緊急"><strong>災害・緊急のとき</strong><span>福祉避難所、緊急の連絡先</span></button>
       </div>
-    </section>
-
-    <section class="intro-section intro-summary">
-      <h2>何が載っていて、何ができるか</h2>
-      <h3>こんなときに使えます</h3>
-      <p>神戸市全域を中心に <span data-intro-count>4,674</span>件を掲載しています（1事業所 × 1サービス種別 ＝ 1件として数えています）。</p>
-      <h3>できること</h3>
-      <ul>
-        <li>キーワード・区・支援の種類・タグ（送迎／車いす／専門職／医療的ケアなど）で絞り込む</li>
-        <li>カードで特徴を比べ、開くと住所・電話・利用時間・定員などを確認する</li>
-        <li>同じ場所のサービスは「併設サービス」、離れた場所の同じ法人のサービスは「同一法人のサービス」から移動する</li>
-      </ul>
-      <p><button type="button" id="openAboutBtn" class="btn-secondary">詳しく見る（このナビについて・タグの凡例）</button></p>
     </section>
 
     <div class="news-box">
@@ -492,6 +489,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261226h"></script>
+  <script src="app.js?v=20261226i"></script>
 </body>
 </html>
