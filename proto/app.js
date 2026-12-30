@@ -915,6 +915,100 @@ const TAG_GROUPS = [
 
 // 特徴タグの絞り込みに出さないタグ（2026-12-30、タグ整理）：種別名は種別側で扱い、汎用・運営側のタグは利用者の判断材料に対応しない。「その他（○○）」型の自由記述タグも出さない。
 const TAG_HIDDEN = new Set(["居宅介護支援", "訪問看護", "介護予防訪問看護", "地域交流センター", "児童館", "こどもっとひろば", "知的障害者施設", "身体障害者施設", "身体障害者施設（視覚）", "保育所", "保育所・保育園", "幼稚園", "公民館", "診療所", "児童発達支援センター", "療養介護", "自立訓練（機能訓練）", "在宅障害者福祉センター", "地域型保育事業", "認定こども園", "相談", "啓発", "自立支援", "総合案内", "地域貢献", "全国共通", "オンライン", "地域ネットワーク", "自立支援協議会", "監査指導", "運営適正化", "福祉サービス", "障害福祉サービス"]);
+// 種別ブロックの枠（2026-12-30、カード表示設計）：項目の値は詳細データの type_info（キー→文字列）から読む。値が無い項目は表示しない。dash の項目だけは未設定を「―」で出す。データ取得は、この枠の項目に合わせて行う。
+const TYPE_BLOCKS = [
+  { types: ["就労継続支援Ｂ型", "就労継続支援Ａ型"], items: [
+    { key: "wage_calc", label: "工賃の計算の仕方" },
+    { key: "work_detail", label: "作業内容" },
+    { key: "home_work", label: "在宅の可否" },
+    { key: "actual_cost", label: "実費" } ] },
+  { types: ["就労移行支援"], items: [
+    { key: "job_seekers", label: "年間の就職者数", list: true },
+    { key: "retention", label: "6か月定着率" },
+    { key: "program_type", label: "型の違い" },
+    { key: "program", label: "プログラムの内容" } ] },
+  { types: ["生活介護"], items: [
+    { key: "care_scope", label: "医療的ケアの範囲" },
+    { key: "bath", label: "入浴" },
+    { key: "meal_form", label: "食事の形態" },
+    { key: "end_time", label: "終了時刻" },
+    { key: "activities", label: "日中活動の中身" },
+    { key: "quiet_space", label: "静かなスペース" } ] },
+  { types: ["居宅介護", "重度訪問介護", "同行援護", "行動援護"], items: [
+    { key: "time_slots", label: "対応できる時間帯" },
+    { key: "support_menu", label: "できる支援の内容" },
+    { key: "staff_qual", label: "職員の資格" },
+    { key: "service_area", label: "サービス提供地域" } ] },
+  { types: ["共同生活援助"], items: [
+    { key: "room_type", label: "居室の形", list: true },
+    { key: "night_system", label: "夜間体制", list: true },
+    { key: "fee_total", label: "費用の総額" },
+    { key: "daily_support", label: "日常生活の支援の範囲" },
+    { key: "trial_stay", label: "体験入居" } ] },
+  { types: ["短期入所"], items: [
+    { key: "vacancy", label: "空き状況", dash: true },
+    { key: "care_scope", label: "医療的ケアの範囲" } ] },
+  { types: ["児童発達支援", "居宅訪問型児童発達支援"], items: [
+    { key: "plan_support", label: "個別支援計画に沿った支援" },
+    { key: "actual_cost", label: "実費" } ] },
+  { types: ["放課後等デイサービス"], items: [
+    { key: "program", label: "プログラムの中身" },
+    { key: "homework", label: "宿題の時間" },
+    { key: "actual_cost", label: "実費" } ] },
+  { types: ["計画相談支援", "障害児相談支援", "保育所等訪問支援", "居宅介護支援", "地域移行支援", "地域定着支援"], items: [
+    { key: "team", label: "担当の体制" },
+    { key: "scope", label: "対応できる相談の範囲" } ] },
+  { types: ["訪問看護", "介護予防訪問看護", "地域包括支援センター・介護予防支援事業所"], items: [
+    { key: "fees_extra", label: "費用と追加費用" },
+    { key: "medical_link", label: "医療連携・医療処置" },
+    { key: "transport_range", label: "送迎の範囲" },
+    { key: "jurisdiction", label: "所管地区" } ] },
+  { types: ["保育園・幼稚園（受け入れを掲げている園）"], items: [
+    { key: "nearest", label: "最寄り駅・バス停", list: true },
+    { key: "hours_ext", label: "延長・土曜保育" },
+    { key: "lunch", label: "給食" },
+    { key: "allergy", label: "アレルギー対応" },
+    { key: "belongings", label: "持ち物・保護者参加の負担" },
+    { key: "care_scope", label: "対応できるケアの範囲" },
+    { key: "nurse", label: "看護師の配置と時間帯" },
+    { key: "kasei", label: "加配の可能性" } ] },
+  { cats: ["居場所・交流"], items: [
+    { key: "can_do", label: "どんなことができるか", list: true },
+    { key: "facilitator", label: "進行役・世話役" },
+    { key: "apply", label: "申込み" },
+    { key: "drop_in", label: "途中入退場" } ] },
+  { cats: ["公的機関・窓口"], items: [
+    { key: "what", label: "何をする機関か", list: true },
+    { key: "who", label: "対象", list: true },
+    { key: "phone_ok", label: "電話相談" },
+    { key: "apply", label: "申込み" },
+    { key: "fee", label: "費用" } ] },
+  { cats: ["教育"], items: [
+    { key: "content", label: "内容", list: true },
+    { key: "class_size", label: "学級の人数・体制" } ] }
+];
+function typeBlockOf_(f) {
+  return TYPE_BLOCKS.find((b) => (b.types && b.types.includes(f.service_type)) || (b.cats && b.cats.includes(f.category))) || null;
+}
+function typeInfoRowsHtml_(f) {
+  const block = typeBlockOf_(f);
+  if (!block) return "";
+  const ti = f.type_info || {};
+  return block.items.map((it) => {
+    const v = ti[it.key];
+    if (v) return `<dt>${escapeHtml(it.label)}</dt><dd>${escapeHtml(String(v))}</dd>`;
+    if (it.dash) return `<dt>${escapeHtml(it.label)}</dt><dd>―</dd>`;
+    return "";
+  }).join("");
+}
+function typeInfoLineHtml_(f) {
+  const block = typeBlockOf_(f);
+  if (!block) return "";
+  const ti = f.type_info || {};
+  const parts = block.items.filter((it) => it.list && ti[it.key]).map((it) => `${it.label}：${String(ti[it.key])}`);
+  if (!parts.length) return "";
+  return `<div class="card-service-line"><span>${escapeHtml(parts.join("／"))}</span></div>`;
+}
 
 function buildFilterChips() {
   const presentWards = [...new Set(state.facilities.map((f) => f.ward).filter(Boolean))];
@@ -1862,6 +1956,7 @@ function renderHintGroups(cardsView, groups) {
               </div>`
             : ""
         }
+        ${typeInfoLineHtml_(f)}
         <span class="comment-heading">特徴</span>
         <div class="card-tags-row">
           ${needTags.map((t) => `<span class="tag-pill tag-need">${escapeHtml(t)}</span>`).join("")}
@@ -2433,6 +2528,7 @@ async function openDetailModal(f) {
       <dt>在籍専門職</dt><dd>${escapeHtml(specialistTags.join("、") || "—")}</dd>
       ${!["児童発達支援", "放課後等デイサービス", "保育所等訪問支援"].includes(f.service_type) ? "" : `<dt>開所曜日</dt><dd>${escapeHtml((qi.open_days || []).join("・") || "—")}</dd>
       <dt>空き目安</dt><dd>${escapeHtml(qi.vacancy_status || "—")}</dd>`}
+      ${typeInfoRowsHtml_(f)}
       <dt>特徴タグ</dt><dd>${escapeHtml((f.tags || []).join(" / ") || "—")}</dd>
       ${
         Array.isArray(f.related_services) && f.related_services.length > 0
