@@ -92,6 +92,8 @@
 - `push-files` の作法：`--source-dir` 配下に repo 相対パスと同じ構造でステージングし、パスファイルは **NUL区切り・末尾NUL**。
 - push はユーザーの承認カード待ちになることがある（数十分かかることもある）。結果不明のまま再送しない。rawファイル（`https://raw.githubusercontent.com/shien-navi/shien-navi/main/...`）で着地を確認してから次へ進む。
 - 変更は小さく分けて push する（データ／画面／正本を分ける）。1 push ごとに raw で検証する。
+- パスは repo 側の格納先で書く（`--source-dir publish` ＋パス `proto/app.js` の形。`--source-dir proto` ＋ `app.js` とすると repo ルートに投入され、ルートの転送 index.html を上書きする。2026-12-25 の事故）。ルートには転送 index.html しか置かない。
+- push-files は1ファイルずつ送る。複数ファイルの一括pushは「成功」を返しながら一部が旧版のまま残ることがある（2026-12-26 の事故）。全ファイルの repo 側 SHA 照合までが公開完了。
 
 ## 7. ハマりどころ集
 
