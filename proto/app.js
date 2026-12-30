@@ -907,8 +907,8 @@ const TAG_GROUPS = [
   { title: "相談・手続き", tags: ["発達相談", "子育て相談", "保育相談", "手帳申請", "手当申請", "受給者証", "利用相談", "就学相談", "教育相談", "療育手帳判定", "施設入所相談", "児童相談所", "すこやか保育", "電話相談", "不登校", "いじめ", "生活相談", "生活困窮", "家族支援", "健康相談", "看護相談", "こころの相談", "自殺予防", "DV", "配偶者暴力", "成年後見", "権利擁護", "法律相談", "人権相談", "苦情"] },
   { title: "公的機関・手続き", tags: ["警察署", "国民健康保険", "後期高齢者医療", "医療費助成", "くらし支援窓口", "要介護認定", "介護保険", "障害者手帳", "児童手当", "年金事務所", "障害年金", "日本年金機構", "国民年金", "駐車禁止除外指定車標章"] },
   { title: "学校・学級", tags: ["特別支援学校", "特別支援学級", "通級指導教室", "院内学級", "訪問教育", "小学校", "中学校", "高等部", "分教室", "幼・小・中・高", "保・幼・小・中・高", "小・中・高", "神戸大学"] },
-  { title: "居場所・地域", tags: ["居場所", "遊び場", "保護者", "保護者向け講習", "就学前", "一時預かり", "ボランティア", "有償ボランティア", "ピアカウンセリング", "社協", "木曜開催", "認知症カフェ", "家族会", "当事者団体", "地域活動", "まちづくり", "地域福祉", "社会福祉協議会", "ボランティアセンター", "交流", "親子", "子育て"] },
-  { title: "住まい", tags: ["小規模ホーム", "複数住居"] },
+  { title: "居場所・地域", tags: ["居場所", "遊び場", "保護者", "保護者向け講習", "就学前", "一時預かり", "ボランティア", "有償ボランティア", "ピアカウンセリング", "社協", "木曜開催", "認知症カフェ", "家族会", "当事者団体", "地域活動", "まちづくり", "地域福祉", "社会福祉協議会", "ボランティアセンター", "交流", "親子", "子育て", "生涯学習", "障害者スポーツ"] },
+  { title: "住まい", tags: ["小規模ホーム", "複数住居", "介護サービス包括型", "日中サービス支援型", "外部サービス利用型"] },
   { title: "高齢者・地域包括", tags: ["あんしんすこやかセンター", "地域包括支援センター", "高齢者相談"] },
   { title: "災害・緊急", tags: ["福祉避難所", "災害・緊急", "緊急通報・災害情報", "緊急通報", "防災情報", "避難情報", "24時間受付", "通報", "児童虐待通報", "行方不明", "精神科救急", "救急相談", "高齢者虐待", "障害者虐待", "虐待防止", "女性相談", "性被害", "警察相談", "コールセンター", "189"] }
 ];
@@ -944,7 +944,9 @@ const TYPE_BLOCKS = [
     { key: "night_system", label: "夜間体制", list: true },
     { key: "fee_total", label: "費用の総額" },
     { key: "daily_support", label: "日常生活の支援の範囲" },
-    { key: "trial_stay", label: "体験入居" } ] },
+    { key: "trial_stay", label: "体験入居" },
+    { key: "resident_types", label: "入居者の障害種別" },
+    { key: "gender", label: "男女別・男女比" } ] },
   { types: ["短期入所"], items: [
     { key: "vacancy", label: "空き状況", dash: true },
     { key: "care_scope", label: "医療的ケアの範囲" } ] },
@@ -1474,6 +1476,13 @@ function sortByHintScore(list) {
     .map((x) => x.f);
 }
 
+// 情報源リンクのラベルは、URLの向き先で出し分ける（自治体／WAM／事業所）。
+function sourceLinkLabel_(url) {
+  if (!url) return "情報源のページを開く";
+  if (url.includes(".lg.jp")) return "自治体ホームページを開く";
+  if (url.includes("wam.go.jp")) return "WAM公表ページを開く";
+  return "事業所ホームページを開く";
+}
 function buildMapUrl(f) {
   // 事業所名＋住所で検索し、Googleマップの事業所ページ（クチコミを含む）を開く。座標だけではピンの位置になるため、名前と住所を優先する（2026-12-30、ユーザー決定）。
   const q = [f.name, f.address].filter(Boolean).join(" ");
@@ -2489,6 +2498,18 @@ async function openDetailModal(f) {
   const hoursText = [
     ["平日", hours.weekday], ["土曜", hours.saturday], ["日曜", hours.sunday], ["祝日", hours.holiday],
   ].filter(([, v]) => v).map(([k, v]) => `${k} ${v}`).join(" / ");
+  const sourceParts = [];
+  if (f.message_source_note) sourceParts.push(`<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>`);
+  if (f.category === "公的機関・窓口" || f.service_type === "保育園・幼稚園（受け入れを掲げている園）") {
+    if (official.wam_url) sourceParts.push(`<p><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">自治体ホームページを開く</a></p>`);
+  } else if (isWamTarget) {
+    sourceParts.push(official.wam_url
+      ? `<p><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）</p>`
+      : `<p>WAM情報：掲載なし</p>`);
+  } else if (official.wam_url) {
+    sourceParts.push(`<p><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceLinkLabel_(official.wam_url))}</a></p>`);
+  }
+  const sourceHtml = sourceParts.join("");
   document.getElementById("modalBody").innerHTML = `
     <div class="card-service-line">
       <span class="service-label">サービス種類</span>
@@ -2497,18 +2518,18 @@ async function openDetailModal(f) {
     <p class="svc-help-text hidden" id="svcHelpText"></p>
     <div class="modal-actions-row">
       ${telHref ? `<a href="${telHref}" class="action-btn action-call"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>電話をかける（${escapeHtml(f.phone)}）</a>` : ""}
-      <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ（クチコミも見られます）</a>
+      <a href="${buildMapUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">📍 Googleマップ</a>
       <a href="${buildStreetViewUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">👁 ストリートビュー</a>
       <a href="${buildLineShareUrl(f)}" target="_blank" rel="noopener noreferrer" class="action-btn">💬 LINE共有</a>
     </div>
     ${f.message ? `<span class="comment-heading">事業所紹介</span>` : ""}
     <p>${escapeHtml(f.message || "")}</p>
-    ${f.message_source_note ? `<p class="message-source-note">${escapeHtml(f.message_source_note)}</p>` : ""}
+    
     ${f.service_type === "保育園・幼稚園（受け入れを掲げている園）" ? `<p class="message-source-note">受け入れは、お子さんの状況と園の空きで決まります。まずは園に電話で相談してください。ここに載っていない園が、受け入れていないということではありません。掲げている園だけを集めています。</p>` : ""}
     ${officeNote ? `<span class="comment-heading">多機能型事業所</span><p>${escapeHtml(officeNote.note)}</p><p class="message-source-note">${escapeHtml(officeNote.source)}</p>` : ""}
     <dl class="detail-dl">
       <dt>所在地</dt><dd>${escapeHtml(f.address || "—")}</dd>
-      ${hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : ""}
+      ${["施設入所支援", "障害児入所支援", "医療型障害児入所支援", "療養介護", "共同生活援助"].includes(f.service_type) ? (hoursText ? `<dt>利用時間</dt><dd>${escapeHtml(hoursText)}</dd>` : "") : `<dt>利用時間</dt><dd>${escapeHtml(hoursText || "―")}</dd>`}
       ${f.closed_days ? `<dt>定休日</dt><dd>${escapeHtml(f.closed_days)}</dd>` : ""}
       ${f.capacity ? `<dt>定員</dt><dd>${escapeHtml(String(f.capacity))}名</dd>` : ""}
       ${f.wage && f.wage.amount != null ? `<dt>${f.service_type === "就労継続支援Ａ型" ? "平均賃金" : "平均工賃"}</dt><dd>${escapeHtml(Number(f.wage.amount).toLocaleString("ja-JP"))}円（${escapeHtml(String(f.wage.source || "").replace("（", "・").replace("）", ""))}）${f.wage.note ? `／${escapeHtml(f.wage.note)}の実績` : ""}</dd>` : ""}
@@ -2546,21 +2567,8 @@ async function openDetailModal(f) {
       ${f.fax ? `<dt>FAX</dt><dd>${escapeHtml(f.fax)}</dd>` : ""}
       ${f.url ? `<dt>ホームページ</dt><dd>${(Array.isArray(f.url) ? f.url : [f.url]).map((u) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)}</a>`).join("<br>")}</dd>` : ""}
       ${Array.isArray(f.sns) && f.sns.length > 0 ? `<dt>SNS</dt><dd>${f.sns.map((s) => s.url ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.type)}</a>` : `${escapeHtml(s.type)}（${escapeHtml(s.label || "")}）`).join(" / ")}</dd>` : ""}
-      ${f.category === "公的機関・窓口" || f.service_type === "保育園・幼稚園（受け入れを掲げている園）"
-        ? (official.wam_url
-            ? `<dt>自治体ホームページ</dt><dd><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">自治体ホームページを開く</a></dd>`
-            : "")
-        : isWamTarget
-          ? `<dt>WAM情報</dt><dd>${
-              official.wam_url
-                ? `<a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">WAM公表ページを開く</a>（更新: ${escapeHtml(official.wam_updated_at || "—")}）`
-                : "掲載なし"
-            }</dd>`
-          : (official.wam_url
-              ? `<dt>情報源</dt><dd><a href="${escapeHtml(official.wam_url)}" target="_blank" rel="noopener noreferrer">情報源のページを開く</a></dd>`
-              : "")
-      }
     </dl>
+    ${sourceHtml ? `<div class="source-toggle-wrap"><button type="button" class="source-toggle-btn" id="sourceToggleBtn" aria-expanded="false">出典・情報源を見る</button><div class="source-block hidden" id="sourceBlock">${sourceHtml}</div></div>` : ""}
     ${trialDetailHtml_(f)}
   `;
 
@@ -2579,6 +2587,15 @@ async function openDetailModal(f) {
     });
   });
 
+  const srcBtn = document.getElementById("sourceToggleBtn");
+  if (srcBtn) {
+    srcBtn.addEventListener("click", () => {
+      const block = document.getElementById("sourceBlock");
+      const nowHidden = block.classList.toggle("hidden");
+      srcBtn.setAttribute("aria-expanded", nowHidden ? "false" : "true");
+      srcBtn.textContent = nowHidden ? "出典・情報源を見る" : "出典・情報源を閉じる";
+    });
+  }
   document.querySelectorAll("#modalBody .related-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.getElementById("detailModal").classList.add("hidden");
