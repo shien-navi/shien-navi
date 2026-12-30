@@ -1051,3 +1051,9 @@ button.hint-group-head { cursor: pointer; }
 .trial-mini i { font-style: normal; color: #55504a; }
 .trial-bar { height: 7px; background: #e9e4da; border-radius: 99px; overflow: hidden; display: block; }
 .trial-bar > span { display: block; height: 100%; background: #2a7a3a; }
+
+/* 出典・情報源の折りたたみ（20261230d） */
+.source-toggle-wrap { margin-top: 10px; }
+.source-toggle-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; font-size: 0.85em; cursor: pointer; color: inherit; }
+.source-block { margin-top: 8px; }
+.source-block p { margin: 4px 0; }
