@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>地域支援ナビ</title>
-  <link rel="stylesheet" href="styles.css?v=20261230d" />
+  <link rel="stylesheet" href="styles.css?v=20261231a" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 </head>
 <body>
@@ -49,8 +49,8 @@
         <p>掲載情報の登録・更新は、フォームからお願いします。</p>
         <p><a class="btn-secondary provider-form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQnviFQLWMCYUDUTZ9yUNKoD9D0tIDql72YqNuB8EKGx8glA/viewform" target="_blank" rel="noopener">事業所情報 登録・更新フォームを開く</a></p>
         <div class="form3-lookup">
-          <h4 class="provider-label">就労系事業所の皆さまへ</h4>
-          <p>募集状況・紹介文の登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。掲載済みの事業所は、基本情報が入ったフォームが開きます。</p>
+          <h4 class="provider-label">事業所番号で探す（すべての事業所）</h4>
+          <p>登録・更新は、まず事業所番号（指定通知書に記載の10桁）を入力してください。就労・日中・訪問・居住・児童通所・相談・介護の、すべての事業所が対象です。掲載済みの事業所は、現在の掲載内容が入ったフォームが開きます。</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <input id="form3NumberInput" type="text" inputmode="numeric" autocomplete="off" placeholder="事業所番号（10桁）" size="18" />
             <button type="button" id="form3SearchBtn" class="btn-secondary">事業所を探す</button>
@@ -425,7 +425,7 @@
           <ul>
             <li>掲載情報は時点のもので、最新の受け入れ状況とは異なる場合があります。</li>
             <li>情報の誤りに気づかれた場合は、管理者までお知らせください。</li>
-            <li>事業所の皆さまへ：掲載情報の登録・更新は、トップ画面の案内からお願いします（障害児通所支援は「事業所情報 登録・更新フォーム」、就労系は事業所番号の入力から）。</li>
+            <li>事業所の皆さまへ：掲載情報の登録・更新は、トップ画面の案内からお願いします（障害児通所支援は「事業所情報 登録・更新フォーム」、その他の事業所は事業所番号の入力から、種別ごとのフォームが開きます）。</li>
             <li>運営主体・管理責任は個人（武藤 剛）です。詳しくは<a href="./terms.html">利用規約</a>をご覧ください。</li>
           </ul>
         </section>
@@ -491,6 +491,6 @@
 
   <button type="button" id="toTopBtn" class="to-top-btn" aria-label="ページトップへ戻る">↑</button>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=20261230d"></script>
+  <script src="app.js?v=20261231a"></script>
 </body>
 </html>
