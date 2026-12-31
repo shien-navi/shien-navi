@@ -2569,6 +2569,7 @@ async function openDetailModal(f) {
       ${Array.isArray(f.sns) && f.sns.length > 0 ? `<dt>SNS</dt><dd>${f.sns.map((s) => s.url ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.type)}</a>` : `${escapeHtml(s.type)}（${escapeHtml(s.label || "")}）`).join(" / ")}</dd>` : ""}
     </dl>
     ${sourceHtml ? `<div class="source-toggle-wrap"><button type="button" class="source-toggle-btn" id="sourceToggleBtn" aria-expanded="false">出典・情報源を見る</button><div class="source-block hidden" id="sourceBlock">${sourceHtml}</div></div>` : ""}
+    <div class="update-link-wrap"><a href="./update.html${(f.facility_no || f.fno) ? `?no=${escapeHtml(String(f.facility_no || f.fno).replace(/[^0-9]/g, ""))}` : ""}" target="_blank" rel="noopener">事業所の方へ：掲載内容の変更・更新はこちら</a></div>
     ${trialDetailHtml_(f)}
   `;
 
