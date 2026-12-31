@@ -1054,6 +1054,7 @@ button.hint-group-head { cursor: pointer; }
 
 /* 出典・情報源の折りたたみ（20261230d） */
 .source-toggle-wrap { margin-top: 10px; }
+.update-link-wrap { margin-top: 10px; font-size: 0.9em; }
 .source-toggle-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; font-size: 0.85em; cursor: pointer; color: inherit; }
 .source-block { margin-top: 8px; }
 .source-block p { margin: 4px 0; }
