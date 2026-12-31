@@ -2727,22 +2727,6 @@ function bindEvents() {
     document.getElementById("detailModal").classList.add("hidden");
   });
 
-  // フォーム3（就労系自己登録）の事前入力：事業所番号→掲載データ検索→基本情報入りフォームを開く。
-  // entry ID は2026-12-17にApps Scriptの createResponse().toPrefilledUrl() で取得した実ID
-  // （item.getId() の値とは別物なので注意）。
-  const FORM3 = {
-    base: "https://docs.google.com/forms/d/e/1FAIpQLSfQToIbWO9n1AEEMQhQI5SKBE1eg0SnEDcYlt2MdeoY_RfPpg/viewform",
-    entries: { kind: "entry.971996080", name: "entry.1500992571", number: "entry.238346372", type: "entry.145835260" },
-    kindExisting: "掲載済み（募集状況・紹介文などの追加や変更）",
-    kindNew: "新規登録（まだ掲載されていない）",
-  };
-  const form3Url = (pairs) => {
-    const qs = pairs
-      .filter(([k, v]) => k && v)
-      .map(([k, v]) => `${k}=${encodeURIComponent(v)}`)
-      .join("&");
-    return FORM3.base + "?usp=pp_url" + (qs ? "&" + qs : "");
-  };
   // 「事業所の皆さまへ」アコーディオン（初期状態は閉じる）
   const providerInfoToggle = document.getElementById("providerInfoToggle");
   const providerInfoBody = document.getElementById("providerInfoBody");
@@ -2753,51 +2737,31 @@ function bindEvents() {
       providerInfoBody.hidden = expanded;
     });
   }
+  // 「事業所の皆さまへ」の番号検索：全系共通の入口ページ（update.html）へ渡し、
+  // 入口側で番号を自動検索して系別フォームを事前入力で開く。
+  // （旧・就労系専用フォーム3の仕組みは、2026-12-31に系別8本＋入口へ移行した）
   const form3SearchBtn = document.getElementById("form3SearchBtn");
   if (form3SearchBtn) {
     form3SearchBtn.addEventListener("click", () => {
       const result = document.getElementById("form3Result");
       const raw = document.getElementById("form3NumberInput").value.replace(/[^0-9]/g, "");
-      if (raw.length !== 10) {
+      if (raw.length !== 10 && raw.length !== 11) {
         result.innerHTML = "<p>事業所番号は10桁で入力してください。</p>";
         return;
       }
+      const no = raw.length === 11 ? raw.slice(1) : raw;
       const hits = state.facilities.filter(
-        (f) => String(f.facility_no || "").slice(-10) === raw
+        (f) => String(f.facility_no || "").slice(-10) === no
       );
       if (hits.length === 0) {
-        result.innerHTML = `<p>事業所番号 ${raw} の掲載は見つかりませんでした。まだ掲載されていない事業所は、新規登録のフォームからご入力ください。</p>
-          <p><a class="action-btn" href="${form3Url([[FORM3.entries.kind, FORM3.kindNew], [FORM3.entries.number, raw]])}" target="_blank" rel="noopener">新規登録のフォームを開く</a></p>`;
+        result.innerHTML = `<p>事業所番号 ${no} の掲載は見つかりませんでした。まだ掲載されていない事業所は、開いたページの下にある空のフォームから新規登録できます。</p>
+          <p><a class="action-btn" href="./update.html?no=${no}" target="_blank" rel="noopener">登録・更新のページを開く</a></p>`;
         return;
       }
       const office = hits[0];
-      const KIDS_TSUUSHO = ["児童発達支援", "医療型児童発達支援", "放課後等デイサービス", "居宅訪問型児童発達支援", "保育所等訪問支援"];
-      const guidanceFor = (types) => {
-        const kids = types.filter((t) => KIDS_TSUUSHO.includes(t));
-        const rest = types.filter((t) => !KIDS_TSUUSHO.includes(t));
-        const notes = [];
-        if (kids.length) notes.push(`障害児通所支援（${kids.map(escapeHtml).join("、")}）の登録・更新は、ページ上部の「事業所情報 登録・更新フォーム」からお願いします。`);
-        if (rest.length) notes.push(`${rest.map(escapeHtml).join("、")}の登録・更新フォームは準備中です。`);
-        return notes.join("");
-      };
-      const shuroHits = hits.filter((f) => SHURO_TYPES.includes(f.service_type));
-      if (shuroHits.length === 0) {
-        const otherTypesAll = [...new Set(hits.map((f) => f.service_type))];
-        result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。このフォームは就労系サービス専用です。${guidanceFor(otherTypesAll)}</p>`;
-        return;
-      }
-      const links = shuroHits
-        .map(
-          (f) =>
-            `<a class="action-btn" href="${form3Url([[FORM3.entries.kind, FORM3.kindExisting], [FORM3.entries.name, f.name], [FORM3.entries.number, raw], [FORM3.entries.type, f.service_type]])}" target="_blank" rel="noopener">${escapeHtml(f.service_type)}の更新フォームを開く</a>`
-        )
-        .join(" ");
-      const otherTypes = [...new Set(hits.filter((f) => !SHURO_TYPES.includes(f.service_type)).map((f) => f.service_type))];
-      const otherNote = otherTypes.length
-        ? `<p>この事業所の就労系以外のサービスについて：${guidanceFor(otherTypes)}</p>`
-        : "";
-      result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています。更新するサービスのフォームを開いてください。基本情報は入力済みです。</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">${links}</div>${otherNote}`;
+      const types = [...new Set(hits.map((f) => f.service_type))].map(escapeHtml).join("、");
+      result.innerHTML = `<p><strong>${escapeHtml(office.name)}</strong>（${escapeHtml(office.address || "")}）が掲載されています（${types}）。登録・更新のページで、現在の掲載内容が入ったフォームが開きます。</p>
+        <p><a class="action-btn" href="./update.html?no=${no}" target="_blank" rel="noopener">登録・更新のページを開く</a></p>`;
     });
   }
 
