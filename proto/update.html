@@ -68,7 +68,6 @@
       var f = formsDef.forms[key];
       html += '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.title.replace('地域支援ナビ 掲載情報の登録・変更フォーム', 'フォーム')) + '</a></li>';
     });
-    html += '<li><a href="' + esc(formsDef.form1.url) + '" target="_blank" rel="noopener">フォーム（汎用：その他の種別）</a></li>';
     ul.innerHTML = html;
     document.getElementById('ibashoLink').href = formsDef.forms.ibasho.url;
   }
@@ -93,8 +92,8 @@
     });
     if (grouped.unmapped.length) {
       var names = grouped.unmapped.map(function (r) { return r.service_type; }).join('／');
-      html += '<div class="card"><div class="types">' + esc(names) + ' は、汎用フォームからお送りください。</div>' +
-        '<a class="open" href="' + esc(formsDef.form1.url) + '" target="_blank" rel="noopener">フォーム（汎用）を開く</a></div>';
+      html += '<div class="card"><div class="types">' + esc(names) + ' は、まだ専用フォームがありません。お手数ですが、運営者までメールでご連絡ください。</div>' +
+        '<a class="open" href="mailto:rresourcenavi@gmail.com">運営者に連絡する</a></div>';
     }
     statusEl.textContent = records[0].name + ' の掲載が ' + records.length + ' 件見つかりました。';
     resultsEl.innerHTML = html;
