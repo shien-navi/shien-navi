@@ -100,7 +100,7 @@
     resultsEl.innerHTML = html;
   }
 
-  document.getElementById('go').addEventListener('click', function () {
+  function doSearch() {
     var fno = document.getElementById('fno').value.replace(/[^0-9]/g, '');
     if (fno.length !== 10 && fno.length !== 11) {
       statusEl.textContent = '事業所番号は10桁の数字で入れてください。';
@@ -111,11 +111,18 @@
     findRecords(fno).then(renderResults).catch(function () {
       statusEl.textContent = '読み込みに失敗しました。通信環境をご確認のうえ、もう一度お試しください。';
     });
-  });
+  }
+  document.getElementById('go').addEventListener('click', doSearch);
 
   loadJson('./forms.json').then(function (def) {
     formsDef = def;
     renderPlainLinks();
+    // 本体（index.html）の「事業所の皆さまへ」から ?no=<事業所番号> で来た場合は自動検索する
+    var no = new URLSearchParams(location.search).get('no');
+    if (no && /[0-9]/.test(no)) {
+      document.getElementById('fno').value = no;
+      doSearch();
+    }
   }).catch(function () {
     statusEl.textContent = 'フォーム情報の読み込みに失敗しました。';
   });
